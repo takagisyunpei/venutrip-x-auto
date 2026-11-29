@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-23",
-      "category": "event",
-      "title": "嵐山渓谷紅葉まつり2026",
-      "area": "埼玉県比企郡嵐山町・嵐山渓谷バーベキュー場",
-      "source_url": "https://www.ranzan-kanko.jp/autumnleavesevent"
-    },
-    {
-      "date": "2026-10-23",
-      "category": "destination",
-      "title": "奥入瀬渓流の紅葉さんぽ",
-      "area": "青森県十和田市・奥入瀬渓流",
-      "source_url": "https://aomori-tourism.com/spot/detail_339.html"
-    },
-    {
-      "date": "2026-10-23",
-      "category": "event",
-      "title": "ヨルノヨ2026",
-      "area": "神奈川県横浜市・横浜都心臨海部",
-      "source_url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9092"
-    },
-    {
-      "date": "2026-10-23",
-      "category": "food",
-      "title": "広島かきの土手鍋",
-      "area": "広島県広島市・広島湾沿岸の牡蠣料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_4_hiroshima.html"
-    },
-    {
-      "date": "2026-10-23",
-      "category": "destination",
-      "title": "耶馬溪の紅葉と渓谷ドライブ",
-      "area": "大分県中津市・耶馬溪町、深耶馬溪周辺",
-      "source_url": "https://www.visit-oita.jp/topics/detail/416"
-    },
-    {
       "date": "2026-10-24",
       "category": "event",
       "title": "紅葉まつり",
@@ -1259,6 +1224,41 @@
       "title": "遠野の冬とひっつみ・遠野ラムしゃぶの旅",
       "area": "岩手県遠野市・遠野盆地、遠野駅周辺",
       "source_url": "https://tonojikan.jp/feature/2026-winter-tour/"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "event",
+      "title": "2026 SENDAI光のページェント",
+      "area": "宮城県仙台市・定禅寺通",
+      "source_url": "https://miyagi-kankou.or.jp/calendar/?d=2&ymd=20261205"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "destination",
+      "title": "森吉山の樹氷と阿仁ゴンドラ",
+      "area": "秋田県北秋田市・森吉山阿仁スキー場",
+      "source_url": "https://visitakita.com/tourist-guide/guide03/"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "event",
+      "title": "テイスト・オブ・九州〜冬〜",
+      "area": "長崎県佐世保市・ハウステンボス",
+      "source_url": "https://www.huistenbosch.co.jp/htb-news/757"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "food",
+      "title": "べか鍋",
+      "area": "石川県能登地方・郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/bekanabe_ishikawa.html"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "destination",
+      "title": "石垣島の冬の透明な海と星空",
+      "area": "沖縄県石垣市・川平湾、玉取崎展望台、石垣市街地",
+      "source_url": "https://cruise.visitokinawa.jp/ishigakiport/course05/"
     }
   ]
 }
