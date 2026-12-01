@@ -1,130 +1,130 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "第29回 鹿教湯温泉 氷灯ろう夢祈願",
-      "area": "長野県上田市・鹿教湯温泉 文殊堂、薬師堂周辺",
-      "date_info": "2026年12月25日〜2027年1月31日",
-      "post_text": "温泉街に約200個の氷灯ろうが灯る、鹿教湯温泉の冬の風物詩。湯上がりに五台橋や文殊堂周辺を歩けば、雪国らしい静かな夜の景色に出会えます。開催は2026年12月25日〜2027年1月31日。#長野旅行 #冬旅",
-      "source_url": "https://db.go-nagano.net/topics_detail11/",
-      "source_title": "第29回 鹿教湯温泉 氷灯ろう夢祈願｜Go NAGANO",
+      "title": "THE YOKOHAMA ILLUMINATION",
+      "area": "神奈川県横浜市・横浜都心臨海部",
+      "date_info": "2026年12月5日〜2027年3月31日",
+      "post_text": "港町・横浜が光に包まれる冬の風物詩。みなとみらいから山下公園まで、エリアごとに趣の異なるイルミネーションを巡れます。開催は2026年12月5日〜2027年3月31日。#横浜イルミネーション #冬旅",
+      "source_url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12691",
+      "source_title": "THE YOKOHAMA ILLUMINATION（ザ ヨコハマ イルミネーション）｜公式・横浜市観光情報サイト",
       "pexels_queries": [
-        "Kakeyu Onsen Ueda Nagano Japan winter ice lanterns hot spring town"
+        "Yokohama Minato Mirai waterfront illumination night Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-11-30/upcoming_event_1_1.png"
+        "generated_media/2026-12-01/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-11-30/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-01/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-11-30/upcoming_event_1_1.png",
-      "generated_date": "2026-11-30"
+      "image_path": "generated_media/2026-12-01/upcoming_event_1_1.png",
+      "generated_date": "2026-12-01"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "沖縄本島のホエールウォッチングと冬の海",
-      "area": "沖縄県・那覇、北谷、慶良間諸島周辺",
-      "date_info": "ホエールウォッチングの目安：2027年1月〜3月",
-      "post_text": "冬の沖縄は、海の透明度が上がり、ザトウクジラに出会える季節。那覇や北谷から船に乗り、青い海を進む時間も旅のハイライトです。夏とは違う、静かで力強い沖縄へ。#沖縄旅行 #ホエールウォッチング",
-      "source_url": "https://cruise.visitokinawa.jp/faq/",
-      "source_title": "よくある質問｜ENJOY! CRUISE OKINAWA",
+      "title": "あたみ桜と冬の熱海さんぽ",
+      "area": "静岡県熱海市・糸川遊歩道、熱海梅園、十国峠",
+      "date_info": "2027年1月〜2月ごろ",
+      "post_text": "冬の熱海は、ひと足早い春に出会える季節。あたみ桜や梅を眺め、温泉で温まり、十国峠からの panoramasを楽しむ小旅行はいかが？穏やかな冬の日差しも魅力です。#熱海 #冬旅",
+      "source_url": "https://atami-tb.com/press-release/pdf/202611_03.pdf",
+      "source_title": "2027年1月の熱海旅おすすめ情報｜熱海観光局",
       "pexels_queries": [
-        "Okinawa Japan winter whale watching blue ocean humpback whale"
+        "Atami cherry blossoms winter seaside town Shizuoka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-11-30/destination_1_1.png"
+        "generated_media/2026-12-01/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-11-30/destination_1_1.png"
+          "path": "generated_media/2026-12-01/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-11-30/destination_1_1.png",
-      "generated_date": "2026-11-30"
+      "image_path": "generated_media/2026-12-01/destination_1_1.png",
+      "generated_date": "2026-12-01"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "福岡タワークリスマスイルミネーション2026",
-      "area": "福岡県福岡市・福岡タワー",
-      "date_info": "2026年11月20日〜12月25日",
-      "post_text": "高さ108mの福岡タワーが、巨大なクリスマスツリーに変身。雪やオーナメントがきらめく演出を、冬の百道浜から眺めてみませんか。開催期間は2026年11月20日〜12月25日、点灯は17時〜23時です。#福岡旅行 #イルミネーション",
-      "source_url": "https://www.fukuokatower.co.jp/event/archives/284",
-      "source_title": "福岡タワークリスマスイルミネーション2026",
+      "title": "2026さっぽろホワイトイルミネーション",
+      "area": "北海道札幌市・大通公園ほか",
+      "date_info": "2026年11月20日〜2027年3月14日",
+      "post_text": "雪の街・札幌を彩る光の芸術。大通公園を中心に、白い息とイルミネーションが織りなす幻想的な夜景を楽しめます。開催は2026年11月20日〜2027年3月14日。#札幌 #イルミネーション",
+      "source_url": "https://www.city.sapporo.jp/city/mayor/interview/text/2026/documents/20261110_whiteillumi.pdf",
+      "source_title": "2026さっぽろホワイトイルミネーション｜札幌市公式資料",
       "pexels_queries": [
-        "Fukuoka Tower Momochi Fukuoka Japan Christmas illumination night"
+        "Sapporo Odori Park white illumination snow night Hokkaido Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-11-30/upcoming_event_2_1.png"
+        "generated_media/2026-12-01/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-11-30/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-01/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-11-30/upcoming_event_2_1.png",
-      "generated_date": "2026-11-30"
+      "image_path": "generated_media/2026-12-01/upcoming_event_2_1.png",
+      "generated_date": "2026-12-01"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "治部煮",
-      "area": "石川県金沢市・金沢市内の郷土料理店",
-      "date_info": "冬に食べたい金沢の郷土料理",
-      "post_text": "鴨肉や鶏肉に小麦粉をまぶし、すだれ麩や季節の野菜と煮込む金沢の郷土料理・治部煮。とろみのあるだしが体を温めてくれる、冬の金沢で味わいたい一椀です。#金沢グルメ #郷土料理",
-      "source_url": "https://www.kanazawa-kankoukyoukai.or.jp/plan/detail_142.html",
-      "source_title": "金澤の郷土料理「じぶ煮」作り体験｜金沢旅物語",
+      "title": "どんがら汁",
+      "area": "山形県庄内地方・鶴岡市、酒田市など",
+      "date_info": "冬が旬",
+      "post_text": "寒い冬の庄内で味わいたい、どんがら汁。寒鱈の身やアラを味噌仕立てで煮込む、魚の旨みたっぷりの郷土料理です。雪旅の夜に、湯気ごと楽しみたい一杯。#山形グルメ #郷土料理",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
+      "source_title": "冬の郷土料理｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "Jibu-ni Kanazawa Ishikawa Japan traditional simmered duck dish"
+        "Dondara jiru cod fish miso soup Tsuruoka Yamagata Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-11-30/local_food_1_1.png"
+        "generated_media/2026-12-01/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-11-30/local_food_1_1.png"
+          "path": "generated_media/2026-12-01/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-11-30/local_food_1_1.png",
-      "generated_date": "2026-11-30"
+      "image_path": "generated_media/2026-12-01/local_food_1_1.png",
+      "generated_date": "2026-12-01"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "福岡・東峰村のめがね橋ライトアップと冬の里山",
-      "area": "福岡県朝倉郡東峰村・日田彦山線BRTひこぼしライン沿線",
-      "date_info": "ライトアップ：2026年12月4日〜2027年1月11日",
-      "post_text": "冬の夜、東峰村の石造りのめがね橋が幻想的に浮かび上がります。BRTひこぼしラインが橋を渡る瞬間は、この場所ならではの風景。昼は里山、夜は光の橋を訪ねる小さな旅へ。#福岡旅行 #冬の絶景",
-      "source_url": "https://www.crossroadfukuoka.jp/feature/illumination",
-      "source_title": "2026-2027 福岡イルミネーション・ライトアップスポット｜クロスロードふくおか",
+      "title": "奄美大島の冬クジラ旅",
+      "area": "鹿児島県奄美市・奄美大島近海、奄美自然観察の森",
+      "date_info": "2026年12月〜2027年3月",
+      "post_text": "奄美大島の冬は、ザトウクジラに出会える季節。海上からのホエールウォッチングに加え、1〜2月は緋寒桜も見頃を迎えます。南の島で楽しむ、冬限定の自然旅へ。#奄美大島 #冬旅",
+      "source_url": "https://www.amami-tourism.org/news/21281/",
+      "source_title": "おすすめコース：奄美の冬ならではのスポット！｜あまみの",
       "pexels_queries": [
-        "Hoshuyama Bridge Toho Fukuoka Japan winter illumination BRT railway bridge"
+        "Amami Oshima whale watching winter ocean Kagoshima Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-11-30/destination_2_1.png"
+        "generated_media/2026-12-01/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-11-30/destination_2_1.png"
+          "path": "generated_media/2026-12-01/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-11-30/destination_2_1.png",
-      "generated_date": "2026-11-30"
+      "image_path": "generated_media/2026-12-01/destination_2_1.png",
+      "generated_date": "2026-12-01"
     }
   ]
 }

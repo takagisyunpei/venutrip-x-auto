@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-25",
-      "category": "event",
-      "title": "円通院 紅葉ライトアップ2026",
-      "area": "宮城県宮城郡松島町・円通院",
-      "source_url": "https://www.entuuin.or.jp/lightup/2026/"
-    },
-    {
-      "date": "2026-10-25",
-      "category": "destination",
-      "title": "奥津渓の紅葉と奥津温泉",
-      "area": "岡山県苫田郡鏡野町・奥津渓、奥津温泉",
-      "source_url": "https://www.kagamino.holiday/special/season/entry-1118.html"
-    },
-    {
-      "date": "2026-10-25",
-      "category": "event",
-      "title": "九年庵 秋の一般公開2026",
-      "area": "佐賀県神埼市・九年庵",
-      "source_url": "https://www.asobo-saga.jp/events/"
-    },
-    {
-      "date": "2026-10-25",
-      "category": "food",
-      "title": "鮭の焼漬け",
-      "area": "新潟県村上市・新潟県北部",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/sakeno_yakizuke_niigata.html"
-    },
-    {
-      "date": "2026-10-25",
-      "category": "destination",
-      "title": "兼六園と金沢城公園の秋景色",
-      "area": "石川県金沢市・兼六園、金沢城公園",
-      "source_url": "https://visitkanazawa.jp/en/feature/detail_152.html"
-    },
-    {
       "date": "2026-10-26",
       "category": "event",
       "title": "大阪・光の饗宴2026",
@@ -1259,6 +1224,41 @@
       "title": "福岡・東峰村のめがね橋ライトアップと冬の里山",
       "area": "福岡県朝倉郡東峰村・日田彦山線BRTひこぼしライン沿線",
       "source_url": "https://www.crossroadfukuoka.jp/feature/illumination"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "event",
+      "title": "THE YOKOHAMA ILLUMINATION",
+      "area": "神奈川県横浜市・横浜都心臨海部",
+      "source_url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12691"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "destination",
+      "title": "あたみ桜と冬の熱海さんぽ",
+      "area": "静岡県熱海市・糸川遊歩道、熱海梅園、十国峠",
+      "source_url": "https://atami-tb.com/press-release/pdf/202611_03.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "event",
+      "title": "2026さっぽろホワイトイルミネーション",
+      "area": "北海道札幌市・大通公園ほか",
+      "source_url": "https://www.city.sapporo.jp/city/mayor/interview/text/2026/documents/20261110_whiteillumi.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "food",
+      "title": "どんがら汁",
+      "area": "山形県庄内地方・鶴岡市、酒田市など",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "destination",
+      "title": "奄美大島の冬クジラ旅",
+      "area": "鹿児島県奄美市・奄美大島近海、奄美自然観察の森",
+      "source_url": "https://www.amami-tourism.org/news/21281/"
     }
   ]
 }
