@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-26",
-      "category": "event",
-      "title": "大阪・光の饗宴2026",
-      "area": "大阪府大阪市・御堂筋、中之島周辺ほか",
-      "source_url": "https://hikari-kyoen.com/information/235/"
-    },
-    {
-      "date": "2026-10-26",
-      "category": "destination",
-      "title": "日光の社寺と紅葉めぐり",
-      "area": "栃木県日光市・日光山内、いろは坂、中禅寺湖周辺",
-      "source_url": "https://visitnikko.jp/en/plan-your-trip/faqs/"
-    },
-    {
-      "date": "2026-10-26",
-      "category": "event",
-      "title": "クリスマスアドベント2026",
-      "area": "福岡県福岡市・博多、天神、旧福岡県公会堂貴賓館前ほか",
-      "source_url": "https://www.crossroadfukuoka.jp/feature/advent"
-    },
-    {
-      "date": "2026-10-26",
-      "category": "food",
-      "title": "越前がに",
-      "area": "福井県福井市・越前海岸、越前港周辺",
-      "source_url": "https://www.echizenkani.jp/cuisine-kani/"
-    },
-    {
-      "date": "2026-10-26",
-      "category": "destination",
-      "title": "耶馬溪の一目八景と紅葉ドライブ",
-      "area": "大分県中津市・深耶馬溪、一目八景、耶馬溪ダム周辺",
-      "source_url": "https://www.visit-oita.jp/topics/detail/416"
-    },
-    {
       "date": "2026-10-27",
       "category": "event",
       "title": "成相寺紅葉祭ライトアップ",
@@ -1259,6 +1224,41 @@
       "title": "奄美大島の冬クジラ旅",
       "area": "鹿児島県奄美市・奄美大島近海、奄美自然観察の森",
       "source_url": "https://www.amami-tourism.org/news/21281/"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "event",
+      "title": "第32回神戸ルミナリエ",
+      "area": "兵庫県神戸市・メリケンパーク、東遊園地、旧居留地",
+      "source_url": "https://kobe-luminarie.jp/"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "destination",
+      "title": "屈斜路湖の冬景色と砂湯温泉",
+      "area": "北海道川上郡弟子屈町・屈斜路湖、砂湯温泉",
+      "source_url": "https://www.visit-hokkaido.jp/spa/spot/detail_12084.html"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "event",
+      "title": "国宝松本城氷彫フェスティバル2027",
+      "area": "長野県松本市・国宝松本城、花時計公園、松本駅前広場ほか",
+      "source_url": "https://visitmatsumoto.com/event/detail_3002.html"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "food",
+      "title": "たらの子つけ",
+      "area": "石川県金沢市・加賀地方の郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "destination",
+      "title": "別府温泉の湯けむりと冬の地獄めぐり",
+      "area": "大分県別府市・別府八湯、鉄輪温泉、地獄めぐり",
+      "source_url": "https://beppu-tourism.com/"
     }
   ]
 }

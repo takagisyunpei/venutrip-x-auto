@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "THE YOKOHAMA ILLUMINATION",
-      "area": "神奈川県横浜市・横浜都心臨海部",
-      "date_info": "2026年12月5日〜2027年3月31日",
-      "post_text": "港町・横浜が光に包まれる冬の風物詩。みなとみらいから山下公園まで、エリアごとに趣の異なるイルミネーションを巡れます。開催は2026年12月5日〜2027年3月31日。#横浜イルミネーション #冬旅",
-      "source_url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12691",
-      "source_title": "THE YOKOHAMA ILLUMINATION（ザ ヨコハマ イルミネーション）｜公式・横浜市観光情報サイト",
+      "title": "第32回神戸ルミナリエ",
+      "area": "兵庫県神戸市・メリケンパーク、東遊園地、旧居留地",
+      "date_info": "2027年1月29日（金）〜2月7日（日）",
+      "post_text": "神戸の冬を象徴する光の祭典「第32回神戸ルミナリエ」。メリケンパークや旧居留地が、祈りと希望を込めた光の作品で彩られます。開催は2027年1月29日〜2月7日。港町の夜を歩きながら、特別な冬旅を。 #神戸ルミナリエ #神戸旅",
+      "source_url": "https://kobe-luminarie.jp/",
+      "source_title": "第32回神戸ルミナリエ 公式サイト",
       "pexels_queries": [
-        "Yokohama Minato Mirai waterfront illumination night Japan"
+        "Kobe Luminarie illumination Meriken Park Kobe Hyogo Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-01/upcoming_event_1_1.png"
+        "generated_media/2026-12-03/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-01/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-03/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-01/upcoming_event_1_1.png",
-      "generated_date": "2026-12-01"
+      "image_path": "generated_media/2026-12-03/upcoming_event_1_1.png",
+      "generated_date": "2026-12-03"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "あたみ桜と冬の熱海さんぽ",
-      "area": "静岡県熱海市・糸川遊歩道、熱海梅園、十国峠",
-      "date_info": "2027年1月〜2月ごろ",
-      "post_text": "冬の熱海は、ひと足早い春に出会える季節。あたみ桜や梅を眺め、温泉で温まり、十国峠からの panoramasを楽しむ小旅行はいかが？穏やかな冬の日差しも魅力です。#熱海 #冬旅",
-      "source_url": "https://atami-tb.com/press-release/pdf/202611_03.pdf",
-      "source_title": "2027年1月の熱海旅おすすめ情報｜熱海観光局",
+      "title": "屈斜路湖の冬景色と砂湯温泉",
+      "area": "北海道川上郡弟子屈町・屈斜路湖、砂湯温泉",
+      "date_info": "冬季（12月〜2月）",
+      "post_text": "凍てつく屈斜路湖で、冬だけの景色に出会う旅。湖畔の砂湯では温泉の熱で水面が凍らず、オオハクチョウが羽を休めます。温かな足湯と白銀の湖畔を一緒に楽しめる、道東ならではの冬の destination。 #屈斜路湖 #冬の北海道",
+      "source_url": "https://www.visit-hokkaido.jp/spa/spot/detail_12084.html",
+      "source_title": "屈斜路砂湯温泉｜HOKKAIDO LOVE！",
       "pexels_queries": [
-        "Atami cherry blossoms winter seaside town Shizuoka Japan"
+        "Kussharo Lake winter swans Sunayu Teshikaga Hokkaido Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-01/destination_1_1.png"
+        "generated_media/2026-12-03/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-01/destination_1_1.png"
+          "path": "generated_media/2026-12-03/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-01/destination_1_1.png",
-      "generated_date": "2026-12-01"
+      "image_path": "generated_media/2026-12-03/destination_1_1.png",
+      "generated_date": "2026-12-03"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "2026さっぽろホワイトイルミネーション",
-      "area": "北海道札幌市・大通公園ほか",
-      "date_info": "2026年11月20日〜2027年3月14日",
-      "post_text": "雪の街・札幌を彩る光の芸術。大通公園を中心に、白い息とイルミネーションが織りなす幻想的な夜景を楽しめます。開催は2026年11月20日〜2027年3月14日。#札幌 #イルミネーション",
-      "source_url": "https://www.city.sapporo.jp/city/mayor/interview/text/2026/documents/20261110_whiteillumi.pdf",
-      "source_title": "2026さっぽろホワイトイルミネーション｜札幌市公式資料",
+      "title": "国宝松本城氷彫フェスティバル2027",
+      "area": "長野県松本市・国宝松本城、花時計公園、松本駅前広場ほか",
+      "date_info": "2027年1月22日（金）〜1月24日（日）",
+      "post_text": "松本城下に、氷の芸術が集結。全国から集まった氷彫師が、夜を徹して制作する迫力の氷彫フェスティバルです。開催は2027年1月22日〜24日。冬の城下町を散策しながら、朝日に輝く氷の作品を楽しんで。 #松本城 #氷彫フェスティバル",
+      "source_url": "https://visitmatsumoto.com/event/detail_3002.html",
+      "source_title": "国宝松本城氷彫フェスティバル2027｜松本市公式観光サイト",
       "pexels_queries": [
-        "Sapporo Odori Park white illumination snow night Hokkaido Japan"
+        "Matsumoto Castle ice sculpture festival Matsumoto Nagano Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-01/upcoming_event_2_1.png"
+        "generated_media/2026-12-03/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-01/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-03/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-01/upcoming_event_2_1.png",
-      "generated_date": "2026-12-01"
+      "image_path": "generated_media/2026-12-03/upcoming_event_2_1.png",
+      "generated_date": "2026-12-03"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "どんがら汁",
-      "area": "山形県庄内地方・鶴岡市、酒田市など",
-      "date_info": "冬が旬",
-      "post_text": "寒い冬の庄内で味わいたい、どんがら汁。寒鱈の身やアラを味噌仕立てで煮込む、魚の旨みたっぷりの郷土料理です。雪旅の夜に、湯気ごと楽しみたい一杯。#山形グルメ #郷土料理",
+      "title": "たらの子つけ",
+      "area": "石川県金沢市・加賀地方の郷土料理店",
+      "date_info": "冬の味覚（12月〜2月）",
+      "post_text": "石川の冬に味わいたい、たらの子つけ。冬に旬を迎える真鱈の身に、たらこをまぶして仕上げる郷土料理です。煮付けや焼き物で楽しめば、海の恵みと家庭料理の温かさを感じられます。金沢の食旅でぜひ。 #石川グルメ #郷土料理",
       "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
-      "source_title": "冬の郷土料理｜農林水産省「うちの郷土料理」",
+      "source_title": "うちの郷土料理：冬｜農林水産省",
       "pexels_queries": [
-        "Dondara jiru cod fish miso soup Tsuruoka Yamagata Japan"
+        "Tarakozuke cod roe fish dish Kanazawa Ishikawa Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-01/local_food_1_1.png"
+        "generated_media/2026-12-03/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-01/local_food_1_1.png"
+          "path": "generated_media/2026-12-03/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-01/local_food_1_1.png",
-      "generated_date": "2026-12-01"
+      "image_path": "generated_media/2026-12-03/local_food_1_1.png",
+      "generated_date": "2026-12-03"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "奄美大島の冬クジラ旅",
-      "area": "鹿児島県奄美市・奄美大島近海、奄美自然観察の森",
-      "date_info": "2026年12月〜2027年3月",
-      "post_text": "奄美大島の冬は、ザトウクジラに出会える季節。海上からのホエールウォッチングに加え、1〜2月は緋寒桜も見頃を迎えます。南の島で楽しむ、冬限定の自然旅へ。#奄美大島 #冬旅",
-      "source_url": "https://www.amami-tourism.org/news/21281/",
-      "source_title": "おすすめコース：奄美の冬ならではのスポット！｜あまみの",
+      "title": "別府温泉の湯けむりと冬の地獄めぐり",
+      "area": "大分県別府市・別府八湯、鉄輪温泉、地獄めぐり",
+      "date_info": "冬季（12月〜2月）",
+      "post_text": "白い湯けむりが立ちのぼる別府は、寒い季節こそ歩きたい温泉街。鉄輪の路地や地獄めぐりを楽しんだ後は、地獄蒸し料理で体の内側から温まります。湯けむりの風景と温泉文化に浸る、冬の別府旅へ。 #別府温泉 #大分旅行",
+      "source_url": "https://beppu-tourism.com/",
+      "source_title": "別府市公式観光サイト 別府たび",
       "pexels_queries": [
-        "Amami Oshima whale watching winter ocean Kagoshima Japan"
+        "Beppu hot spring steam Kannawa Onsen Beppu Oita Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-01/destination_2_1.png"
+        "generated_media/2026-12-03/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-01/destination_2_1.png"
+          "path": "generated_media/2026-12-03/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-01/destination_2_1.png",
-      "generated_date": "2026-12-01"
+      "image_path": "generated_media/2026-12-03/destination_2_1.png",
+      "generated_date": "2026-12-03"
     }
   ]
 }
