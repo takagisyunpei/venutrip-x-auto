@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-27",
-      "category": "event",
-      "title": "成相寺紅葉祭ライトアップ",
-      "area": "京都府宮津市・成相寺",
-      "source_url": "https://ja.kyoto.travel/event/single.php?event_id=15718"
-    },
-    {
-      "date": "2026-10-27",
-      "category": "destination",
-      "title": "黒部峡谷の紅葉とトロッコ列車",
-      "area": "富山県黒部市・黒部峡谷鉄道沿線",
-      "source_url": "https://visit-toyama-japan.com/en/travel-inspiration/Koyou"
-    },
-    {
-      "date": "2026-10-27",
-      "category": "event",
-      "title": "志摩スペイン村 スパークリング・クリスマス",
-      "area": "三重県志摩市・志摩スペイン村",
-      "source_url": "https://www.kanko-shima.com/event/20535/"
-    },
-    {
-      "date": "2026-10-27",
-      "category": "food",
-      "title": "越前おろしそば",
-      "area": "福井県・越前市、福井市など県内各地",
-      "source_url": "https://www.pref.fukui.lg.jp/doc/fukuimai/sobanohi.html"
-    },
-    {
-      "date": "2026-10-27",
-      "category": "destination",
-      "title": "富士河口湖もみじ回廊の晩秋散策",
-      "area": "山梨県南都留郡富士河口湖町・河口湖畔",
-      "source_url": "https://www.yamanashi-kankou.jp/kankou/spot/p1_4534.html"
-    },
-    {
       "date": "2026-10-28",
       "category": "event",
       "title": "東山動植物園 もみじ狩り・紅葉ライトアップ",
@@ -1259,6 +1224,41 @@
       "title": "別府温泉の湯けむりと冬の地獄めぐり",
       "area": "大分県別府市・別府八湯、鉄輪温泉、地獄めぐり",
       "source_url": "https://beppu-tourism.com/"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "event",
+      "title": "寒中みそぎ祭り＆寒中みそぎフェスティバル",
+      "area": "北海道上磯郡木古内町・佐女川神社、みそぎ浜、みそぎ公園",
+      "source_url": "https://www.visit-hokkaido.jp/event/detail_11179.html"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "destination",
+      "title": "沖縄本島北部・やんばるの冬旅",
+      "area": "沖縄県国頭郡国頭村・大宜味村・東村、やんばる国立公園周辺",
+      "source_url": "https://visitokinawajapan.com/travel-inspiration/relaxing-retreats-northern-okinawa/"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "event",
+      "title": "河口湖・冬花火",
+      "area": "山梨県南都留郡富士河口湖町・大池公園、畳岩、八木崎公園",
+      "source_url": "https://fujisan.ne.jp/news/6173/"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "food",
+      "title": "あんこう鍋",
+      "area": "茨城県水戸市・水戸市内の郷土料理店",
+      "source_url": "https://www.city.mito.lg.jp/page/113259.html"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "destination",
+      "title": "阿蘇の冬景色と黒川温泉",
+      "area": "熊本県阿蘇郡小国町・阿蘇市、黒川温泉周辺",
+      "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/d4effc3c-877c-4d15-b9c3-9d3ff94758b5"
     }
   ]
 }
