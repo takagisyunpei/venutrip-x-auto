@@ -4,14 +4,14 @@
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "寒中みそぎ祭り＆寒中みそぎフェスティバル",
-      "area": "北海道上磯郡木古内町・佐女川神社、みそぎ浜、みそぎ公園",
-      "date_info": "2027年1月13日〜1月15日",
-      "post_text": "極寒の津軽海峡で受け継がれる、木古内町の寒中みそぎ祭り。水ごりや冬花火、物産フェアまで、道南の冬の伝統に触れられます。開催は2027年1月13日〜15日。#北海道旅行 #冬祭り",
-      "source_url": "https://www.visit-hokkaido.jp/event/detail_11179.html",
-      "source_title": "寒中みそぎ祭り＆寒中みそぎフェスティバル｜HOKKAIDO LOVE!",
+      "title": "第52回越前海岸水仙まつり",
+      "area": "福井県福井市・越前町・南越前町",
+      "date_info": "2027年1月16日（土）〜1月25日（月）",
+      "post_text": "冬の越前海岸を彩る、可憐な日本水仙。海風に揺れる花々を眺めながら、福井の冬景色と海の幸を楽しむ旅へ。第52回越前海岸水仙まつりは1月16日〜25日開催。#福井旅行 #水仙まつり",
+      "source_url": "https://fuku-iro.jp/event/detail_11464.html",
+      "source_title": "第52回越前海岸水仙まつり｜福いろ",
       "pexels_queries": [
-        "Kikonai Hokkaido winter festival Japan"
+        "Echizen Coast Fukui Japan narcissus flowers sea winter"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -29,14 +29,14 @@
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "沖縄本島北部・やんばるの冬旅",
-      "area": "沖縄県国頭郡国頭村・大宜味村・東村、やんばる国立公園周辺",
-      "date_info": "冬季（12月〜2月）",
-      "post_text": "寒さを避けて、冬のやんばるへ。亜熱帯の森を歩き、海沿いの道を走り、希少な生き物に出会う。暑すぎない季節だからこそ楽しめる、沖縄本島北部の自然旅です。#沖縄旅行 #やんばる",
-      "source_url": "https://visitokinawajapan.com/travel-inspiration/relaxing-retreats-northern-okinawa/",
-      "source_title": "Relaxing Retreats in Northern Okinawa｜VISIT OKINAWA JAPAN",
+      "title": "網走の流氷と冬のオホーツク旅",
+      "area": "北海道網走市・オホーツク海沿岸",
+      "date_info": "流氷シーズンの目安：1月下旬〜3月",
+      "post_text": "白い大地のような流氷原を、砕氷船で進む網走の冬。船上に響く氷の音、オオワシやアザラシとの出会いなど、ここでしか味わえないオホーツクの絶景を見に行こう。#網走 #流氷",
+      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10045.html",
+      "source_title": "網走流氷観光砕氷船おーろら｜HOKKAIDO LOVE!",
       "pexels_queries": [
-        "Yanbaru Okinawa northern forest Japan"
+        "Abashiri Hokkaido Japan drift ice sightseeing icebreaker winter"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -54,14 +54,14 @@
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "河口湖・冬花火",
-      "area": "山梨県南都留郡富士河口湖町・大池公園、畳岩、八木崎公園",
-      "date_info": "2027年1月23日〜2月23日の土・日曜日、2月23日",
-      "post_text": "雪化粧の富士山と湖面を彩る、河口湖・冬花火。澄み切った冬の夜空に上がる花火を、温泉と一緒に楽しみたい季節です。開催は2027年1月23日〜2月23日。#河口湖 #冬花火",
-      "source_url": "https://fujisan.ne.jp/news/6173/",
-      "source_title": "河口湖・冬花火｜富士河口湖町観光情報サイト",
+      "title": "あおもり灯りと紙のページェント",
+      "area": "青森県青森市・ねぶたの家ワ・ラッセ西の広場ほか",
+      "date_info": "2026年12月11日（金）〜2027年3月15日（月）16:00〜21:00",
+      "post_text": "ねぶたの技法で生まれた和紙オブジェが、青森ベイエリアを幻想的に照らします。雪景色と光のコントラストを楽しめる「あおもり灯りと紙のページェント」は12月11日から開催。#青森旅行 #冬イルミネーション",
+      "source_url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005296/1005298.html",
+      "source_title": "あおもり灯りと紙のページェント｜青森市",
       "pexels_queries": [
-        "Lake Kawaguchiko winter fireworks Mount Fuji Japan"
+        "Aomori Nebuta lantern illumination Japan winter night"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -79,14 +79,14 @@
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "あんこう鍋",
-      "area": "茨城県水戸市・水戸市内の郷土料理店",
-      "date_info": "旬：11月〜3月頃",
-      "post_text": "冬の水戸で味わいたい、あんこう鍋。淡白な身、濃厚なあん肝、ぷるりとした皮まで、余すところなく楽しめる茨城の郷土料理です。寒い日にこそ食べたい一鍋。#水戸グルメ #あんこう鍋",
-      "source_url": "https://www.city.mito.lg.jp/page/113259.html",
-      "source_title": "「あんこう」を水戸で味わってみませんか？｜水戸市",
+      "title": "丹波篠山のぼたん鍋",
+      "area": "兵庫県丹波篠山市",
+      "date_info": "旬の時期：11月中旬〜3月頃",
+      "post_text": "牡丹の花のように盛り付けた猪肉を、白味噌・赤味噌仕立てのだしで煮込む丹波篠山のぼたん鍋。山の芋や地元野菜にも旨みが染みる、冬だけのごちそうです。#丹波篠山 #ぼたん鍋",
+      "source_url": "https://tourism.sasayama.jp/kyoudoryouri/",
+      "source_title": "地元で愛される丹波篠山の郷土料理｜ぐるり！丹波篠山",
       "pexels_queries": [
-        "Mito Ibaraki anko hot pot Japanese cuisine"
+        "Tamba Sasayama Hyogo Japan wild boar hot pot botan nabe"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -104,14 +104,14 @@
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "阿蘇の冬景色と黒川温泉",
-      "area": "熊本県阿蘇郡小国町・阿蘇市、黒川温泉周辺",
-      "date_info": "冬季（12月〜2月）",
-      "post_text": "白銀の阿蘇を眺めたら、黒川温泉へ。冬の山里を包む湯けむりと、竹灯籠が照らす温泉街が旅情を誘います。冷えた体を温泉で温める、熊本の冬旅です。#熊本旅行 #黒川温泉",
-      "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/d4effc3c-877c-4d15-b9c3-9d3ff94758b5",
-      "source_title": "北阿蘇里山めぐりルート｜くまもっと旅スポ",
+      "title": "冬こそ松江・城下町と温泉めぐり",
+      "area": "島根県松江市・松江城、宍道湖、玉造温泉、松江しんじ湖温泉",
+      "date_info": "冬季：2026年12月〜2027年2月",
+      "post_text": "冬の松江は、雪や夕景に包まれる城下町と、体を温める温泉が魅力。松江城を歩き、宍道湖の景色を眺め、玉造温泉や松江しんじ湖温泉でゆっくり過ごす旅はいかが？#松江旅行 #島根旅行",
+      "source_url": "https://winter.kankou-matsue.jp/",
+      "source_title": "冬こそ、松江。｜松江観光協会",
       "pexels_queries": [
-        "Kurokawa Onsen winter Kumamoto Japan"
+        "Matsue Castle Shimane Japan winter townscape hot spring"
       ],
       "image_prompt": "",
       "image_paths": [

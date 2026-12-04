@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-28",
-      "category": "event",
-      "title": "東山動植物園 もみじ狩り・紅葉ライトアップ",
-      "area": "愛知県名古屋市・東山動植物園 植物園エリア",
-      "source_url": "https://www.higashiyama.city.nagoya.jp/koyo_momiji/"
-    },
-    {
-      "date": "2026-10-28",
-      "category": "destination",
-      "title": "高千穂峡の紅葉と秋の雲海",
-      "area": "宮崎県西臼杵郡高千穂町・高千穂峡、国見ヶ丘周辺",
-      "source_url": "https://takachiho-kanko.info/faq/"
-    },
-    {
-      "date": "2026-10-28",
-      "category": "event",
-      "title": "梅小路公園 紅葉まつり2026",
-      "area": "京都府京都市下京区・梅小路公園 朱雀の庭",
-      "source_url": "https://www.kyoto-ga.jp/special/momiji2026/"
-    },
-    {
-      "date": "2026-10-28",
-      "category": "food",
-      "title": "からいもごはん",
-      "area": "鹿児島県・県内各地",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/autumn.html"
-    },
-    {
-      "date": "2026-10-28",
-      "category": "destination",
-      "title": "祖谷渓の紅葉とかずら橋めぐり",
-      "area": "徳島県三好市・祖谷渓、かずら橋周辺",
-      "source_url": "https://www.awanavi.jp/spot/iyakei/"
-    },
-    {
       "date": "2026-10-29",
       "category": "event",
       "title": "万博記念公園 紅葉まつり",
@@ -1259,6 +1224,41 @@
       "title": "阿蘇の冬景色と黒川温泉",
       "area": "熊本県阿蘇郡小国町・阿蘇市、黒川温泉周辺",
       "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/d4effc3c-877c-4d15-b9c3-9d3ff94758b5"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "event",
+      "title": "第52回越前海岸水仙まつり",
+      "area": "福井県福井市・越前町・南越前町",
+      "source_url": "https://fuku-iro.jp/event/detail_11464.html"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "destination",
+      "title": "網走の流氷と冬のオホーツク旅",
+      "area": "北海道網走市・オホーツク海沿岸",
+      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10045.html"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "event",
+      "title": "あおもり灯りと紙のページェント",
+      "area": "青森県青森市・ねぶたの家ワ・ラッセ西の広場ほか",
+      "source_url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005296/1005298.html"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "food",
+      "title": "丹波篠山のぼたん鍋",
+      "area": "兵庫県丹波篠山市",
+      "source_url": "https://tourism.sasayama.jp/kyoudoryouri/"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "destination",
+      "title": "冬こそ松江・城下町と温泉めぐり",
+      "area": "島根県松江市・松江城、宍道湖、玉造温泉、松江しんじ湖温泉",
+      "source_url": "https://winter.kankou-matsue.jp/"
     }
   ]
 }
