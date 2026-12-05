@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-29",
-      "category": "event",
-      "title": "万博記念公園 紅葉まつり",
-      "area": "大阪府吹田市・万博記念公園 日本庭園、自然文化園「紅葉渓」ほか",
-      "source_url": "https://www.expo70-park.jp/event/77753/"
-    },
-    {
-      "date": "2026-10-29",
-      "category": "destination",
-      "title": "大洲・稲荷山公園の紅葉",
-      "area": "愛媛県大洲市・稲荷山公園",
-      "source_url": "https://shikoku-tourism.com/spot/13106"
-    },
-    {
-      "date": "2026-10-29",
-      "category": "event",
-      "title": "さっぽろホワイトイルミネーション",
-      "area": "北海道札幌市・大通公園、駅前通会場ほか",
-      "source_url": "https://www.sapporo.travel/white-illumination/"
-    },
-    {
-      "date": "2026-10-29",
-      "category": "food",
-      "title": "きりたんぽ鍋",
-      "area": "秋田県大館市・鹿角市など県北地域",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_6_akita.html"
-    },
-    {
-      "date": "2026-10-29",
-      "category": "destination",
-      "title": "大歩危・小歩危の紅葉と舟下り",
-      "area": "徳島県三好市・大歩危峡、小歩危峡",
-      "source_url": "https://shikoku-tourism.com/spot/22119"
-    },
-    {
       "date": "2026-10-30",
       "category": "event",
       "title": "さっぽろホワイトイルミネーション2026",
@@ -1259,6 +1224,41 @@
       "title": "冬こそ松江・城下町と温泉めぐり",
       "area": "島根県松江市・松江城、宍道湖、玉造温泉、松江しんじ湖温泉",
       "source_url": "https://winter.kankou-matsue.jp/"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "event",
+      "title": "高崎だるま市2027",
+      "area": "群馬県高崎市・高崎駅西口駅前通り",
+      "source_url": "https://takasaki-darumaichi.com/"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "destination",
+      "title": "阿寒湖のフロストフラワーと冬の温泉旅",
+      "area": "北海道釧路市・阿寒湖、阿寒湖温泉",
+      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10044.html"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "event",
+      "title": "第52回越前海岸水仙まつり",
+      "area": "福井県福井市・越前町・南越前町河野",
+      "source_url": "https://fuku-iro.jp/event/detail_11464.html"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "food",
+      "title": "ふぐ料理",
+      "area": "山口県下関市・唐戸市場、下関市内のふぐ料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/fugu_ryouri_yamaguchi.html"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "destination",
+      "title": "十日町の雪国景色と雪見温泉",
+      "area": "新潟県十日町市・美人林、清津峡、松之山温泉周辺",
+      "source_url": "https://www.tokamachishikankou.jp/"
     }
   ]
 }

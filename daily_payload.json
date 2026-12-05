@@ -1,130 +1,155 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "第52回越前海岸水仙まつり",
-      "area": "福井県福井市・越前町・南越前町",
-      "date_info": "2027年1月16日（土）〜1月25日（月）",
-      "post_text": "冬の越前海岸を彩る、可憐な日本水仙。海風に揺れる花々を眺めながら、福井の冬景色と海の幸を楽しむ旅へ。第52回越前海岸水仙まつりは1月16日〜25日開催。#福井旅行 #水仙まつり",
-      "source_url": "https://fuku-iro.jp/event/detail_11464.html",
-      "source_title": "第52回越前海岸水仙まつり｜福いろ",
+      "title": "高崎だるま市2027",
+      "area": "群馬県高崎市・高崎駅西口駅前通り",
+      "date_info": "2027年1月1日（金・祝）〜1月2日（土）10:00〜16:00",
+      "post_text": "新年の運を招く、全国で最も早いだるま市へ。高崎駅西口駅前通りに、縁起物の高崎だるまと地元グルメがずらりと並びます。2027年1月1日〜2日開催。新しい一年の願いを、赤いだるまに託してみませんか。#高崎だるま市 #群馬旅行",
+      "source_url": "https://takasaki-darumaichi.com/",
+      "source_title": "高崎だるま市2027 公式サイト",
       "pexels_queries": [
-        "Echizen Coast Fukui Japan narcissus flowers sea winter"
+        "Takasaki Daruma market Gunma Japan red daruma dolls street festival",
+        "",
+        ""
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-04/upcoming_event_1_1.png"
+        "generated_media/2026-12-05/upcoming_event_1_1.jpg"
       ],
       "image_sources": [
         {
-          "type": "ai",
-          "path": "generated_media/2026-12-04/upcoming_event_1_1.png"
+          "type": "pexels",
+          "path": "generated_media/2026-12-05/upcoming_event_1_1.jpg",
+          "photo_id": "35385229",
+          "source_url": "https://www.pexels.com/photo/colorful-daruma-dolls-by-japanese-lake-35385229/",
+          "photographer": "Edison Dairo"
         }
       ],
-      "image_path": "generated_media/2026-12-04/upcoming_event_1_1.png",
-      "generated_date": "2026-12-04"
+      "image_path": "generated_media/2026-12-05/upcoming_event_1_1.jpg",
+      "generated_date": "2026-12-05"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "網走の流氷と冬のオホーツク旅",
-      "area": "北海道網走市・オホーツク海沿岸",
-      "date_info": "流氷シーズンの目安：1月下旬〜3月",
-      "post_text": "白い大地のような流氷原を、砕氷船で進む網走の冬。船上に響く氷の音、オオワシやアザラシとの出会いなど、ここでしか味わえないオホーツクの絶景を見に行こう。#網走 #流氷",
-      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10045.html",
-      "source_title": "網走流氷観光砕氷船おーろら｜HOKKAIDO LOVE!",
+      "title": "阿寒湖のフロストフラワーと冬の温泉旅",
+      "area": "北海道釧路市・阿寒湖、阿寒湖温泉",
+      "date_info": "冬季、特に12月下旬〜2月中旬ごろ",
+      "post_text": "凍った阿寒湖に、花のような氷の結晶が咲く冬。早朝の静かな湖畔でフロストフラワーを探し、午後は阿寒湖温泉でひと息つく旅がおすすめです。雪と氷に包まれた道東ならではの神秘に出会いに行きませんか。#阿寒湖 #北海道旅行",
+      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10044.html",
+      "source_title": "阿寒湖｜HOKKAIDO LOVE!",
       "pexels_queries": [
-        "Abashiri Hokkaido Japan drift ice sightseeing icebreaker winter"
+        "Lake Akan frost flowers Hokkaido Japan frozen lake winter landscape",
+        "",
+        ""
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-04/destination_1_1.png"
+        "generated_media/2026-12-05/destination_1_1.jpg"
       ],
       "image_sources": [
         {
-          "type": "ai",
-          "path": "generated_media/2026-12-04/destination_1_1.png"
+          "type": "pexels",
+          "path": "generated_media/2026-12-05/destination_1_1.jpg",
+          "photo_id": "20821601",
+          "source_url": "https://www.pexels.com/photo/view-of-a-rocky-hill-covered-in-snow-and-ice-20821601/",
+          "photographer": "シゲル タカイ"
         }
       ],
-      "image_path": "generated_media/2026-12-04/destination_1_1.png",
-      "generated_date": "2026-12-04"
+      "image_path": "generated_media/2026-12-05/destination_1_1.jpg",
+      "generated_date": "2026-12-05"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "あおもり灯りと紙のページェント",
-      "area": "青森県青森市・ねぶたの家ワ・ラッセ西の広場ほか",
-      "date_info": "2026年12月11日（金）〜2027年3月15日（月）16:00〜21:00",
-      "post_text": "ねぶたの技法で生まれた和紙オブジェが、青森ベイエリアを幻想的に照らします。雪景色と光のコントラストを楽しめる「あおもり灯りと紙のページェント」は12月11日から開催。#青森旅行 #冬イルミネーション",
-      "source_url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005278/1005296/1005298.html",
-      "source_title": "あおもり灯りと紙のページェント｜青森市",
+      "title": "第52回越前海岸水仙まつり",
+      "area": "福井県福井市・越前町・南越前町河野",
+      "date_info": "2027年1月16日（土）〜1月25日（月）",
+      "post_text": "冬の越前海岸を彩る、日本水仙の大群生。2027年1月16日〜25日は越前海岸水仙まつりへ。可憐な花と荒々しい日本海のコントラストを楽しみながら、越前の冬景色をめぐりませんか。#越前海岸 #福井旅行",
+      "source_url": "https://fuku-iro.jp/event/detail_11464.html",
+      "source_title": "第52回越前海岸水仙まつり｜福いろ",
       "pexels_queries": [
-        "Aomori Nebuta lantern illumination Japan winter night"
+        "Echizen Coast narcissus flowers Fukui Japan winter sea landscape",
+        "",
+        ""
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-04/upcoming_event_2_1.png"
+        "generated_media/2026-12-05/upcoming_event_2_1.jpg"
       ],
       "image_sources": [
         {
-          "type": "ai",
-          "path": "generated_media/2026-12-04/upcoming_event_2_1.png"
+          "type": "pexels",
+          "path": "generated_media/2026-12-05/upcoming_event_2_1.jpg",
+          "photo_id": "7138080",
+          "source_url": "https://www.pexels.com/photo/close-up-shot-of-a-daffodil-in-bloom-7138080/",
+          "photographer": "Jona"
         }
       ],
-      "image_path": "generated_media/2026-12-04/upcoming_event_2_1.png",
-      "generated_date": "2026-12-04"
+      "image_path": "generated_media/2026-12-05/upcoming_event_2_1.jpg",
+      "generated_date": "2026-12-05"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "丹波篠山のぼたん鍋",
-      "area": "兵庫県丹波篠山市",
-      "date_info": "旬の時期：11月中旬〜3月頃",
-      "post_text": "牡丹の花のように盛り付けた猪肉を、白味噌・赤味噌仕立てのだしで煮込む丹波篠山のぼたん鍋。山の芋や地元野菜にも旨みが染みる、冬だけのごちそうです。#丹波篠山 #ぼたん鍋",
-      "source_url": "https://tourism.sasayama.jp/kyoudoryouri/",
-      "source_title": "地元で愛される丹波篠山の郷土料理｜ぐるり！丹波篠山",
+      "title": "ふぐ料理",
+      "area": "山口県下関市・唐戸市場、下関市内のふぐ料理店",
+      "date_info": "冬が旬。12月〜2月ごろがおすすめ",
+      "post_text": "冬の下関で味わいたい、山口を代表するふぐ料理。薄造りのてっさ、あつあつのてっちり、香ばしいひれ酒まで、寒い季節だからこそ楽しみたい味です。唐戸市場周辺で、海の町ならではの一皿を探してみてください。#下関グルメ #ふぐ料理",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/fugu_ryouri_yamaguchi.html",
+      "source_title": "ふぐ料理｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "Tamba Sasayama Hyogo Japan wild boar hot pot botan nabe"
+        "fugu sashimi tecchiri hot pot Shimonoseki Yamaguchi Japan traditional food",
+        "",
+        ""
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-04/local_food_1_1.png"
+        "generated_media/2026-12-05/local_food_1_1.jpg"
       ],
       "image_sources": [
         {
-          "type": "ai",
-          "path": "generated_media/2026-12-04/local_food_1_1.png"
+          "type": "pexels",
+          "path": "generated_media/2026-12-05/local_food_1_1.jpg",
+          "photo_id": "31321825",
+          "source_url": "https://www.pexels.com/photo/delicious-japanese-udon-noodle-soup-in-bowl-31321825/",
+          "photographer": "Gu Ko"
         }
       ],
-      "image_path": "generated_media/2026-12-04/local_food_1_1.png",
-      "generated_date": "2026-12-04"
+      "image_path": "generated_media/2026-12-05/local_food_1_1.jpg",
+      "generated_date": "2026-12-05"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬こそ松江・城下町と温泉めぐり",
-      "area": "島根県松江市・松江城、宍道湖、玉造温泉、松江しんじ湖温泉",
-      "date_info": "冬季：2026年12月〜2027年2月",
-      "post_text": "冬の松江は、雪や夕景に包まれる城下町と、体を温める温泉が魅力。松江城を歩き、宍道湖の景色を眺め、玉造温泉や松江しんじ湖温泉でゆっくり過ごす旅はいかが？#松江旅行 #島根旅行",
-      "source_url": "https://winter.kankou-matsue.jp/",
-      "source_title": "冬こそ、松江。｜松江観光協会",
+      "title": "十日町の雪国景色と雪見温泉",
+      "area": "新潟県十日町市・美人林、清津峡、松之山温泉周辺",
+      "date_info": "12月〜3月ごろの冬季",
+      "post_text": "深い雪に包まれる十日町で、雪国ならではの絶景めぐり。白銀の美人林や冬の清津峡を歩いたあとは、松之山温泉で体を温めるのがおすすめです。雪国の暮らしと温泉文化に触れる、静かな冬旅へ。#十日町 #新潟旅行",
+      "source_url": "https://www.tokamachishikankou.jp/",
+      "source_title": "十日町市観光協会 公式サイト",
       "pexels_queries": [
-        "Matsue Castle Shimane Japan winter townscape hot spring"
+        "Tokamachi snowy beech forest Niigata Japan winter landscape",
+        "",
+        ""
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-04/destination_2_1.png"
+        "generated_media/2026-12-05/destination_2_1.jpg"
       ],
       "image_sources": [
         {
-          "type": "ai",
-          "path": "generated_media/2026-12-04/destination_2_1.png"
+          "type": "pexels",
+          "path": "generated_media/2026-12-05/destination_2_1.jpg",
+          "photo_id": "30125502",
+          "source_url": "https://www.pexels.com/photo/serene-snow-covered-forest-in-winter-30125502/",
+          "photographer": "Phil Evenden"
         }
       ],
-      "image_path": "generated_media/2026-12-04/destination_2_1.png",
-      "generated_date": "2026-12-04"
+      "image_path": "generated_media/2026-12-05/destination_2_1.jpg",
+      "generated_date": "2026-12-05"
     }
   ]
 }
