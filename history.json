@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-10-30",
-      "category": "event",
-      "title": "さっぽろホワイトイルミネーション2026",
-      "area": "北海道札幌市・大通公園、駅前通、南一条通ほか",
-      "source_url": "https://www.city.sapporo.jp/keizai/kanko/event/documents/r8event-calender-ver-done.pdf"
-    },
-    {
-      "date": "2026-10-30",
-      "category": "destination",
-      "title": "白川郷の合掌造り集落と晩秋の山里",
-      "area": "岐阜県大野郡白川村・白川郷合掌造り集落",
-      "source_url": "https://www.vill.shirakawa.lg.jp/kankou/"
-    },
-    {
-      "date": "2026-10-30",
-      "category": "event",
-      "title": "第20回 上田城紅葉まつり",
-      "area": "長野県上田市・上田城跡公園",
-      "source_url": "https://db.go-nagano.net/topics_detail11/id%3D19632"
-    },
-    {
-      "date": "2026-10-30",
-      "category": "food",
-      "title": "どんがら汁（寒鱈汁）",
-      "area": "山形県庄内地域・鶴岡市、酒田市など",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/dongarajiru_yamagata.html"
-    },
-    {
-      "date": "2026-10-30",
-      "category": "destination",
-      "title": "五箇山合掌造り集落の冬支度",
-      "area": "富山県南砺市・相倉合掌造り集落、菅沼合掌造り集落",
-      "source_url": "https://www.tabi-nanto.jp/"
-    },
-    {
       "date": "2026-10-31",
       "category": "event",
       "title": "ミュンヘン・クリスマス市 in Sapporo",
@@ -1259,6 +1224,41 @@
       "title": "十日町の雪国景色と雪見温泉",
       "area": "新潟県十日町市・美人林、清津峡、松之山温泉周辺",
       "source_url": "https://www.tokamachishikankou.jp/"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "event",
+      "title": "湯西川温泉 かまくら祭",
+      "area": "栃木県日光市・湯西川温泉 沢口河川敷、平家の里",
+      "source_url": "https://www.nikko-kankou.org/public/spot/1210"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "destination",
+      "title": "白川郷の雪景色と合掌造り集落",
+      "area": "岐阜県大野郡白川村・白川郷荻町合掌造り集落",
+      "source_url": "https://shirakawa-go.gr.jp/events/438/"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "event",
+      "title": "第41回 白川郷ライトアップ",
+      "area": "岐阜県大野郡白川村・荻町地区",
+      "source_url": "https://shirakawa-go.gr.jp/events/438/"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "food",
+      "title": "けの汁",
+      "area": "青森県津軽地方・弘前市などの郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kenojiru_aomori.html"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "destination",
+      "title": "南房総の菜の花と早春の海景色",
+      "area": "千葉県南房総市・館山市・房総フラワーライン周辺",
+      "source_url": "https://www.city.minamiboso.chiba.jp/"
     }
   ]
 }
