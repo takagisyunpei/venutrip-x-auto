@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "湯西川温泉 かまくら祭",
-      "area": "栃木県日光市・湯西川温泉 沢口河川敷、平家の里",
-      "date_info": "2027年1月29日（金）〜2月28日（日）",
-      "post_text": "雪国の夜を彩る、湯西川温泉のかまくら祭。沢口河川敷に並ぶミニかまくらの灯りや、雪化粧した平家の里を訪ねれば、温泉街が幻想的な冬景色に変わります。開催は2027年1月29日〜2月28日。#栃木旅行 #冬祭り",
-      "source_url": "https://www.nikko-kankou.org/public/spot/1210",
-      "source_title": "湯西川温泉 かまくら祭｜日光旅ナビ",
+      "title": "2027小樽雪あかりの路",
+      "area": "北海道小樽市・小樽運河、旧国鉄手宮線、小樽芸術村ほか",
+      "date_info": "2027年2月6日〜2月13日",
+      "post_text": "雪の街・小樽がキャンドルの灯りに包まれる「2027小樽雪あかりの路」。小樽運河や旧国鉄手宮線を歩きながら、雪と光が描く幻想的な冬景色を楽しめます。開催は2027年2月6日〜13日。#小樽雪あかりの路 #北海道旅行",
+      "source_url": "https://otaru.gr.jp/event/yukiakari2027",
+      "source_title": "2027小樽雪あかりの路｜小樽観光協会公式サイト「おたるぽーたる」",
       "pexels_queries": [
-        "Yunishigawa Onsen Nikko Tochigi Japan snow lantern kamakura village"
+        "Otaru Canal snow candle lights Hokkaido Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-06/upcoming_event_1_1.png"
+        "generated_media/2026-12-07/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-06/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-07/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-06/upcoming_event_1_1.png",
-      "generated_date": "2026-12-06"
+      "image_path": "generated_media/2026-12-07/upcoming_event_1_1.png",
+      "generated_date": "2026-12-07"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "白川郷の雪景色と合掌造り集落",
-      "area": "岐阜県大野郡白川村・白川郷荻町合掌造り集落",
-      "date_info": "冬季。2027年1月11日・17日・24日・31日はライトアップ開催予定",
-      "post_text": "雪に包まれた合掌造りが連なる白川郷へ。昼は静かな集落を歩き、夜は雪明かりに浮かぶ家々を眺める、冬だけの旅が楽しめます。ライトアップは完全予約制なので、訪問前に最新情報を確認してお出かけを。#白川郷 #冬旅",
-      "source_url": "https://shirakawa-go.gr.jp/events/438/",
-      "source_title": "2027年『第41回 白川郷ライトアップ』開催日程発表｜白川郷観光協会",
+      "title": "蔵王の樹氷と温泉旅",
+      "area": "山形県山形市・蔵王温泉、蔵王ロープウェイ",
+      "date_info": "樹氷の見頃は例年12月下旬〜2月下旬頃",
+      "post_text": "冬の蔵王でしか出会えない、雪と氷のスノーモンスター。蔵王ロープウェイで樹氷原を眺めたら、蔵王温泉で硫黄泉に浸かる一泊旅へ。昼の白銀と夜のライトアップ、異なる表情を楽しめます。#蔵王 #冬旅",
+      "source_url": "https://yamagatakanko.com/attractions/detail_2721.html",
+      "source_title": "蔵王の樹氷｜やまがたへの旅",
       "pexels_queries": [
-        "Shirakawa-go Gifu Japan snow covered thatched roof village winter"
+        "Zao snow monsters frost trees Yamagata Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-06/destination_1_1.png"
+        "generated_media/2026-12-07/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-06/destination_1_1.png"
+          "path": "generated_media/2026-12-07/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-06/destination_1_1.png",
-      "generated_date": "2026-12-06"
+      "image_path": "generated_media/2026-12-07/destination_1_1.png",
+      "generated_date": "2026-12-07"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "第41回 白川郷ライトアップ",
-      "area": "岐阜県大野郡白川村・荻町地区",
-      "date_info": "2027年1月11日（月・祝）・1月17日（日）・1月24日（日）・1月31日（日）17:30〜19:30",
-      "post_text": "雪をまとった合掌造り集落が、夜の光に浮かび上がる白川郷ライトアップ。2027年は1月11日、17日、24日、31日の全4回開催予定です。完全予約制のため、チケットやアクセス方法を確認してから訪ねましょう。#白川郷 #ライトアップ",
-      "source_url": "https://shirakawa-go.gr.jp/events/438/",
-      "source_title": "2027年『第41回 白川郷ライトアップ』開催日程発表｜白川郷観光協会",
+      "title": "2027長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
+      "date_info": "2027年2月5日〜2月21日",
+      "post_text": "長崎の街が約1万5千個のランタンで彩られる冬の風物詩。新地中華街や眼鏡橋周辺を歩けば、極彩色の光と長崎グルメに出会えます。開催は2027年2月5日〜21日。#長崎ランタンフェスティバル #長崎旅行",
+      "source_url": "https://www.nagasaki-tabinet.com/event/51795",
+      "source_title": "2027長崎ランタンフェスティバル｜ながさき旅ネット",
       "pexels_queries": [
-        "Shirakawa-go Ogimachi Gifu Japan illuminated snow village night"
+        "Nagasaki Lantern Festival colorful lanterns Nagasaki Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-06/upcoming_event_2_1.png"
+        "generated_media/2026-12-07/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-06/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-07/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-06/upcoming_event_2_1.png",
-      "generated_date": "2026-12-06"
+      "image_path": "generated_media/2026-12-07/upcoming_event_2_1.png",
+      "generated_date": "2026-12-07"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "けの汁",
-      "area": "青森県津軽地方・弘前市などの郷土料理店",
-      "date_info": "小正月の頃に食べられてきた津軽の郷土料理",
-      "post_text": "津軽の冬に食べたい、具だくさんの「けの汁」。大根や山菜、凍み豆腐などを細かく刻み、味噌仕立てで煮込んだ素朴な汁物です。小正月の風習とも結びつく、青森ならではのあたたかい郷土の味をぜひ。#青森グルメ #郷土料理",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kenojiru_aomori.html",
-      "source_title": "けの汁 青森県｜うちの郷土料理：農林水産省",
+      "title": "しっぽくうどん",
+      "area": "香川県高松市・讃岐地方のうどん店",
+      "date_info": "秋から冬にかけて味わいたい香川県の郷土料理",
+      "post_text": "香川の冬に食べたい郷土料理、しっぽくうどん。大根やにんじん、里芋など旬の野菜を煮込んだ具だくさんの汁と、もちもちの讃岐うどんが好相性です。寒い日に、地元の食堂でぜひ。#香川グルメ #讃岐うどん",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
+      "source_title": "冬の郷土料理｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "kenojiru soup Hirosaki Aomori Japan traditional local cuisine"
+        "Shippoku udon vegetable noodle bowl Kagawa Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-06/local_food_1_1.png"
+        "generated_media/2026-12-07/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-06/local_food_1_1.png"
+          "path": "generated_media/2026-12-07/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-06/local_food_1_1.png",
-      "generated_date": "2026-12-06"
+      "image_path": "generated_media/2026-12-07/local_food_1_1.png",
+      "generated_date": "2026-12-07"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "南房総の菜の花と早春の海景色",
-      "area": "千葉県南房総市・館山市・房総フラワーライン周辺",
-      "date_info": "1月〜2月ごろ",
-      "post_text": "ひと足早い春を探しに、南房総へ。冬でも温暖な房総では、海沿いの道や花畑に菜の花が咲き始め、青い海とのコントラストを楽しめます。ドライブや海辺の散歩にぴったりの、冬の花旅です。#南房総 #菜の花",
-      "source_url": "https://www.city.minamiboso.chiba.jp/",
-      "source_title": "南房総市公式ホームページ",
+      "title": "飯山・かまくらの里と雪国の温泉",
+      "area": "長野県飯山市・かまくらの里、飯山駅周辺、戸狩温泉",
+      "date_info": "かまくらの里は例年1月下旬〜2月下旬頃",
+      "post_text": "豪雪地帯・飯山で、雪国ならではの冬景色を満喫。大きなかまくらが並ぶ「かまくらの里」を訪ね、郷土料理や温泉でひと休み。白銀の里山を歩く、静かな冬旅におすすめです。#飯山 #長野旅行",
+      "source_url": "https://www.jre-travel.com/seasonal/winter/",
+      "source_title": "こころ満ちる冬のたび｜びゅうトラベル",
       "pexels_queries": [
-        "Minamiboso Chiba Japan yellow nanohana flowers seaside winter"
+        "Kamakura snow huts Iiyama Nagano Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-06/destination_2_1.png"
+        "generated_media/2026-12-07/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-06/destination_2_1.png"
+          "path": "generated_media/2026-12-07/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-06/destination_2_1.png",
-      "generated_date": "2026-12-06"
+      "image_path": "generated_media/2026-12-07/destination_2_1.png",
+      "generated_date": "2026-12-07"
     }
   ]
 }
