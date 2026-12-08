@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-01",
-      "category": "event",
-      "title": "KOBE UMIAKARI 2026",
-      "area": "兵庫県神戸市・神戸ハーバーランド",
-      "source_url": "https://www.feel-kobe.jp/event/"
-    },
-    {
-      "date": "2026-11-01",
-      "category": "destination",
-      "title": "知床五湖の晩秋と雪化粧の知床連山",
-      "area": "北海道斜里郡斜里町・知床五湖",
-      "source_url": "https://hokkaido-mustseeanddo.tw.visit-hokkaido.jp/findspot.html"
-    },
-    {
-      "date": "2026-11-01",
-      "category": "event",
-      "title": "さっぽろ菊まつり",
-      "area": "北海道札幌市・札幌駅前通地下歩行空間ほか",
-      "source_url": "https://www.visit-hokkaido.jp/event/index_1_2______.html"
-    },
-    {
-      "date": "2026-11-01",
-      "category": "food",
-      "title": "いものこ汁",
-      "area": "秋田県・県南地域を中心とする郷土料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
-    },
-    {
-      "date": "2026-11-01",
-      "category": "destination",
-      "title": "鳴門の渦潮と秋冬の海景色",
-      "area": "徳島県鳴門市・鳴門海峡、大鳴門橋周辺",
-      "source_url": "https://www.awanavi.jp/archives/spot/鳴門の渦潮"
-    },
-    {
       "date": "2026-11-03",
       "category": "event",
       "title": "小倉クリスマスマーケット2026",
@@ -1259,6 +1224,41 @@
       "title": "飯山・かまくらの里と雪国の温泉",
       "area": "長野県飯山市・かまくらの里、飯山駅周辺、戸狩温泉",
       "source_url": "https://www.jre-travel.com/seasonal/winter/"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "event",
+      "title": "札幌国際芸術祭2027",
+      "area": "北海道札幌市・札幌市内各会場",
+      "source_url": "https://siaf.jp/"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "destination",
+      "title": "釧路湿原とタンチョウの冬旅",
+      "area": "北海道釧路市・鶴居村・釧路湿原周辺",
+      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10183.html"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "event",
+      "title": "国宝松本城氷彫フェスティバル2027",
+      "area": "長野県松本市・国宝松本城、花時計公園、松本駅前広場ほか",
+      "source_url": "https://visitmatsumoto.com/event/detail_3002.html"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "food",
+      "title": "味噌煮込みうどん",
+      "area": "愛知県名古屋市・愛知県内の郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/misonikomiudon_aichi.html"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "destination",
+      "title": "松本城と城下町の真冬旅",
+      "area": "長野県松本市・国宝松本城、中町通り、浅間温泉周辺",
+      "source_url": "https://visitmatsumoto.com/traffic"
     }
   ]
 }
