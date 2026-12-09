@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "札幌国際芸術祭2027",
-      "area": "北海道札幌市・札幌市内各会場",
-      "date_info": "2027年1月16日（土）〜2月21日（日）",
-      "post_text": "雪の街・札幌を舞台に、現代アートをめぐる札幌国際芸術祭2027。街なかの会場を歩きながら、冬の札幌ならではの景色と作品に出会えます。開催は2027年1月16日〜2月21日。#札幌国際芸術祭 #札幌旅",
-      "source_url": "https://siaf.jp/",
-      "source_title": "札幌国際芸術祭2027 公式サイト",
+      "title": "2027長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
+      "date_info": "2027年2月5日（金）〜2月21日（日）",
+      "post_text": "長崎の冬を彩る、極彩色のランタンフェスティバル。新地中華街や眼鏡橋周辺が約1万5千個の灯りに包まれ、龍踊りや媽祖行列など華やかな催しも楽しめます。夜の長崎を歩くなら、この季節に。 #長崎ランタンフェスティバル #長崎旅行",
+      "source_url": "https://www.at-nagasaki.jp/lantern-festival",
+      "source_title": "長崎ランタンフェスティバル｜長崎市公式観光サイト「travel nagasaki」",
       "pexels_queries": [
-        "Sapporo Hokkaido Japan winter city street snow contemporary art festival"
+        "Nagasaki Lantern Festival Nagasaki Japan colorful lanterns night"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-08/upcoming_event_1_1.png"
+        "generated_media/2026-12-09/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-08/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-09/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-08/upcoming_event_1_1.png",
-      "generated_date": "2026-12-08"
+      "image_path": "generated_media/2026-12-09/upcoming_event_1_1.png",
+      "generated_date": "2026-12-09"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "釧路湿原とタンチョウの冬旅",
-      "area": "北海道釧路市・鶴居村・釧路湿原周辺",
-      "date_info": "冬季（12月〜3月ごろ）",
-      "post_text": "雪原に舞うタンチョウを探しに、冬の釧路へ。鶴居・伊藤タンチョウサンクチュアリや釧路湿原では、白銀の風景と優雅な姿を間近に感じられます。冷えた体は阿寒湖温泉で温める、冬限定の道東旅。#釧路旅 #タンチョウ",
-      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10183.html",
-      "source_title": "鶴居・伊藤タンチョウサンクチュアリ｜HOKKAIDO LOVE!",
+      "title": "和歌山・白浜温泉と熊野古道の冬旅",
+      "area": "和歌山県西牟婁郡白浜町・田辺市・那智勝浦町周辺",
+      "date_info": "冬季（12月〜2月）",
+      "post_text": "冬の和歌山は、比較的温暖な海辺と湯けむりの温泉旅が似合います。白浜温泉で体を温め、熊野古道や那智の滝へ。混雑が落ち着く季節だからこそ、紀伊半島の自然と祈りの道をゆっくり歩けます。 #和歌山旅行 #冬旅",
+      "source_url": "https://visitwakayama.jp/",
+      "source_title": "和歌山県公式観光サイト",
       "pexels_queries": [
-        "Tsurui Hokkaido Japan winter red crowned crane snow field"
+        "Shirahama Onsen Wakayama Japan winter coastline hot spring town"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-08/destination_1_1.png"
+        "generated_media/2026-12-09/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-08/destination_1_1.png"
+          "path": "generated_media/2026-12-09/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-08/destination_1_1.png",
-      "generated_date": "2026-12-08"
+      "image_path": "generated_media/2026-12-09/destination_1_1.png",
+      "generated_date": "2026-12-09"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "国宝松本城氷彫フェスティバル2027",
-      "area": "長野県松本市・国宝松本城、花時計公園、松本駅前広場ほか",
-      "date_info": "2027年1月22日（金）〜1月24日（日）",
-      "post_text": "冬の松本城を舞台に、氷の彫刻が街を彩る国宝松本城氷彫フェスティバル2027。透明な氷に宿る繊細な造形を、北アルプスの澄んだ空気の中で楽しめます。開催は2027年1月22日〜24日。#松本城 #氷彫フェスティバル",
-      "source_url": "https://visitmatsumoto.com/event/detail_3002.html",
-      "source_title": "国宝松本城氷彫フェスティバル2027｜松本市公式観光サイト",
+      "title": "第61回 京の冬の旅",
+      "area": "京都府京都市・市内各寺院、文化施設ほか",
+      "date_info": "2027年1月8日（金）〜3月22日（月）ほか、企画ごとに異なる",
+      "post_text": "普段は見られない文化財や寺院を訪ねる「京の冬の旅」。2027年も冬季限定の特別公開や、京都の歴史・文化に触れる催しが市内各地で開催されます。静かな古都を歩く旅に。 #京の冬の旅 #京都旅行",
+      "source_url": "https://ja.kyoto.travel/specialopening/winter/campaignevent.php",
+      "source_title": "第61回 京の冬の旅｜京都市公式 京都観光Navi",
       "pexels_queries": [
-        "Matsumoto Castle Nagano Japan winter ice sculpture festival snow"
+        "Kyoto winter temple special opening Kyoto Japan traditional temple snow"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-08/upcoming_event_2_1.png"
+        "generated_media/2026-12-09/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-08/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-09/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-08/upcoming_event_2_1.png",
-      "generated_date": "2026-12-08"
+      "image_path": "generated_media/2026-12-09/upcoming_event_2_1.png",
+      "generated_date": "2026-12-09"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "味噌煮込みうどん",
-      "area": "愛知県名古屋市・愛知県内の郷土料理店",
-      "date_info": "冬におすすめ（通年提供）",
-      "post_text": "寒い日に食べたい名古屋めし、味噌煮込みうどん。八丁味噌の濃厚なつゆで煮込んでもコシが残る麺を、土鍋のふたを取り皿にして味わうのが定番です。卵や鶏肉、ねぎを絡めて熱々をどうぞ。#名古屋めし #味噌煮込みうどん",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/misonikomiudon_aichi.html",
-      "source_title": "味噌煮込みうどん 愛知県｜農林水産省「うちの郷土料理」",
+      "title": "広島かき",
+      "area": "広島県広島市・廿日市市・呉市など瀬戸内沿岸",
+      "date_info": "旬の時期：11月〜3月ごろ",
+      "post_text": "冬の広島で味わいたい名物といえば、瀬戸内の恵みをたっぷり含んだ広島かき。焼きがき、かきフライ、土手鍋など、店ごとに楽しみ方もさまざまです。寒い日に熱々の一皿をどうぞ。 #広島グルメ #牡蠣",
+      "source_url": "https://dive-hiroshima.com/feature/oyster/",
+      "source_title": "広島かき｜広島県公式観光サイト Dive! Hiroshima",
       "pexels_queries": [
-        "Nagoya Aichi Japan miso nikomi udon clay pot hot noodle dish"
+        "Hiroshima oysters grilled oysters Hiroshima Japan local food"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-08/local_food_1_1.png"
+        "generated_media/2026-12-09/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-08/local_food_1_1.png"
+          "path": "generated_media/2026-12-09/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-08/local_food_1_1.png",
-      "generated_date": "2026-12-08"
+      "image_path": "generated_media/2026-12-09/local_food_1_1.png",
+      "generated_date": "2026-12-09"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "松本城と城下町の真冬旅",
-      "area": "長野県松本市・国宝松本城、中町通り、浅間温泉周辺",
+      "title": "高知・四万十川と足摺岬の冬旅",
+      "area": "高知県四万十市・土佐清水市・四万十町周辺",
       "date_info": "冬季（12月〜2月）",
-      "post_text": "冬の松本は、雪化粧した国宝松本城と北アルプスの眺めが魅力。澄んだ空気の中で城下町を歩き、夜は温泉へ。中町通りの町並みや冬の光の演出も楽しめる、静かな信州旅です。#松本旅 #冬旅",
-      "source_url": "https://visitmatsumoto.com/traffic",
-      "source_title": "上高地・松本城 混雑を避ける楽しみ方｜松本市公式観光サイト",
+      "post_text": "冬の高知は、澄んだ空気のなかで四万十川や足摺岬の景色を楽しむ旅がおすすめ。日差しのある日は海岸線を走り、夜は郷土料理と地酒で温まる。混雑を避けて、南国の静かな冬を満喫できます。 #高知旅行 #四万十川",
+      "source_url": "https://visitkochijapan.com/",
+      "source_title": "VISIT KOCHI JAPAN｜高知県公式観光サイト",
       "pexels_queries": [
-        "Matsumoto Castle Nagano Japan snow winter Alps historic town"
+        "Shimanto River Kochi Japan winter landscape clear river"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-08/destination_2_1.png"
+        "generated_media/2026-12-09/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-08/destination_2_1.png"
+          "path": "generated_media/2026-12-09/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-08/destination_2_1.png",
-      "generated_date": "2026-12-08"
+      "image_path": "generated_media/2026-12-09/destination_2_1.png",
+      "generated_date": "2026-12-09"
     }
   ]
 }

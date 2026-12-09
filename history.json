@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-03",
-      "category": "event",
-      "title": "小倉クリスマスマーケット2026",
-      "area": "福岡県北九州市・小倉駅周辺",
-      "source_url": "https://kitakyushu-christmasmarket.jp/"
-    },
-    {
-      "date": "2026-11-03",
-      "category": "destination",
-      "title": "奥只見湖の晩秋景色と遊覧船",
-      "area": "新潟県魚沼市・奥只見湖",
-      "source_url": "https://www.iine-uonuma.jp/2026kouyou/"
-    },
-    {
-      "date": "2026-11-03",
-      "category": "event",
-      "title": "水前寺 White Xmas 2026",
-      "area": "熊本県熊本市・水前寺江津湖公園周辺",
-      "source_url": "https://kumamoto-icb.or.jp/kankou/schedule/"
-    },
-    {
-      "date": "2026-11-03",
-      "category": "food",
-      "title": "ふぐ料理",
-      "area": "山口県下関市・唐戸市場周辺、下関市内の料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
-    },
-    {
-      "date": "2026-11-03",
-      "category": "destination",
-      "title": "飛騨古川の雪景色と冬旅",
-      "area": "岐阜県飛騨市・飛騨古川周辺",
-      "source_url": "https://www.hida-kankou.jp/features/173"
-    },
-    {
       "date": "2026-11-04",
       "category": "event",
       "title": "長瀞紅葉まつり2026",
@@ -1259,6 +1224,41 @@
       "title": "松本城と城下町の真冬旅",
       "area": "長野県松本市・国宝松本城、中町通り、浅間温泉周辺",
       "source_url": "https://visitmatsumoto.com/traffic"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "event",
+      "title": "2027長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
+      "source_url": "https://www.at-nagasaki.jp/lantern-festival"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "destination",
+      "title": "和歌山・白浜温泉と熊野古道の冬旅",
+      "area": "和歌山県西牟婁郡白浜町・田辺市・那智勝浦町周辺",
+      "source_url": "https://visitwakayama.jp/"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "event",
+      "title": "第61回 京の冬の旅",
+      "area": "京都府京都市・市内各寺院、文化施設ほか",
+      "source_url": "https://ja.kyoto.travel/specialopening/winter/campaignevent.php"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "food",
+      "title": "広島かき",
+      "area": "広島県広島市・廿日市市・呉市など瀬戸内沿岸",
+      "source_url": "https://dive-hiroshima.com/feature/oyster/"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "destination",
+      "title": "高知・四万十川と足摺岬の冬旅",
+      "area": "高知県四万十市・土佐清水市・四万十町周辺",
+      "source_url": "https://visitkochijapan.com/"
     }
   ]
 }
