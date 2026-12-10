@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "2027長崎ランタンフェスティバル",
-      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
-      "date_info": "2027年2月5日（金）〜2月21日（日）",
-      "post_text": "長崎の冬を彩る、極彩色のランタンフェスティバル。新地中華街や眼鏡橋周辺が約1万5千個の灯りに包まれ、龍踊りや媽祖行列など華やかな催しも楽しめます。夜の長崎を歩くなら、この季節に。 #長崎ランタンフェスティバル #長崎旅行",
-      "source_url": "https://www.at-nagasaki.jp/lantern-festival",
-      "source_title": "長崎ランタンフェスティバル｜長崎市公式観光サイト「travel nagasaki」",
+      "title": "江戸東京伝統芸能祭 オープニングイベント",
+      "area": "東京都中央区・日本橋三越本店 本館1階 中央ホール",
+      "date_info": "2027年1月2日（土）〜1月3日（日）",
+      "post_text": "新春の日本橋で、雅楽・浪曲・獅子舞を楽しむ「江戸東京伝統芸能祭」が開幕。2027年1月2日〜3日は日本橋三越本店で無料のオープニングイベントを開催します。お正月の東京で、江戸から続く華やかな芸能に触れてみませんか。#東京旅 #伝統芸能",
+      "source_url": "https://edotokyo-dentogeinosai.jp/program/hananooedonodentogeinosai2027/",
+      "source_title": "花のお江戸の伝統芸能祭！はじまりはじまり！｜江戸東京伝統芸能祭 公式サイト",
       "pexels_queries": [
-        "Nagasaki Lantern Festival Nagasaki Japan colorful lanterns night"
+        "Edo Tokyo traditional performing arts festival Nihonbashi Tokyo Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-09/upcoming_event_1_1.png"
+        "generated_media/2026-12-10/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-09/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-10/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-09/upcoming_event_1_1.png",
-      "generated_date": "2026-12-09"
+      "image_path": "generated_media/2026-12-10/upcoming_event_1_1.png",
+      "generated_date": "2026-12-10"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "和歌山・白浜温泉と熊野古道の冬旅",
-      "area": "和歌山県西牟婁郡白浜町・田辺市・那智勝浦町周辺",
-      "date_info": "冬季（12月〜2月）",
-      "post_text": "冬の和歌山は、比較的温暖な海辺と湯けむりの温泉旅が似合います。白浜温泉で体を温め、熊野古道や那智の滝へ。混雑が落ち着く季節だからこそ、紀伊半島の自然と祈りの道をゆっくり歩けます。 #和歌山旅行 #冬旅",
-      "source_url": "https://visitwakayama.jp/",
-      "source_title": "和歌山県公式観光サイト",
+      "title": "雪化粧の鳥取砂丘と冬の日本海",
+      "area": "鳥取県鳥取市・鳥取砂丘周辺",
+      "date_info": "冬季、特に1月〜2月",
+      "post_text": "白い砂丘に雪が積もる、冬だけの鳥取砂丘へ。青い日本海と澄んだ空、風紋が重なる景色は、いつもの砂丘とは別世界です。雪の有無で表情が変わるからこそ、天気を見ながら訪れたい冬旅。防寒対策をして、静かな朝の散策を楽しんで。#鳥取旅 #冬景色",
+      "source_url": "https://www.torican.jp/spot/detail_3094.html",
+      "source_title": "鳥取砂丘の雪景色｜鳥取市観光サイト 公式",
       "pexels_queries": [
-        "Shirahama Onsen Wakayama Japan winter coastline hot spring town"
+        "snow covered Tottori Sand Dunes Tottori Japan winter"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-09/destination_1_1.png"
+        "generated_media/2026-12-10/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-09/destination_1_1.png"
+          "path": "generated_media/2026-12-10/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-09/destination_1_1.png",
-      "generated_date": "2026-12-09"
+      "image_path": "generated_media/2026-12-10/destination_1_1.png",
+      "generated_date": "2026-12-10"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "第61回 京の冬の旅",
-      "area": "京都府京都市・市内各寺院、文化施設ほか",
-      "date_info": "2027年1月8日（金）〜3月22日（月）ほか、企画ごとに異なる",
-      "post_text": "普段は見られない文化財や寺院を訪ねる「京の冬の旅」。2027年も冬季限定の特別公開や、京都の歴史・文化に触れる催しが市内各地で開催されます。静かな古都を歩く旅に。 #京の冬の旅 #京都旅行",
-      "source_url": "https://ja.kyoto.travel/specialopening/winter/campaignevent.php",
-      "source_title": "第61回 京の冬の旅｜京都市公式 京都観光Navi",
+      "title": "2027長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
+      "date_info": "2027年2月5日（金）〜2月21日（日）",
+      "post_text": "長崎の冬を彩る約15,000個のランタンと巨大オブジェ。2027年2月5日〜21日は、長崎市中心部が極彩色の光に包まれます。中華街のグルメや龍踊り、眼鏡橋周辺の幻想的な風景をめぐりながら、異国情緒あふれる夜さんぽを楽しみたいイベントです。#長崎旅 #ランタンフェスティバル",
+      "source_url": "https://www.at-nagasaki.jp/event/51795",
+      "source_title": "長崎ランタンフェスティバル｜長崎市公式観光サイト",
       "pexels_queries": [
-        "Kyoto winter temple special opening Kyoto Japan traditional temple snow"
+        "Nagasaki Lantern Festival Chinatown Nagasaki Japan night"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-09/upcoming_event_2_1.png"
+        "generated_media/2026-12-10/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-09/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-10/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-09/upcoming_event_2_1.png",
-      "generated_date": "2026-12-09"
+      "image_path": "generated_media/2026-12-10/upcoming_event_2_1.png",
+      "generated_date": "2026-12-10"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "広島かき",
-      "area": "広島県広島市・廿日市市・呉市など瀬戸内沿岸",
-      "date_info": "旬の時期：11月〜3月ごろ",
-      "post_text": "冬の広島で味わいたい名物といえば、瀬戸内の恵みをたっぷり含んだ広島かき。焼きがき、かきフライ、土手鍋など、店ごとに楽しみ方もさまざまです。寒い日に熱々の一皿をどうぞ。 #広島グルメ #牡蠣",
-      "source_url": "https://dive-hiroshima.com/feature/oyster/",
-      "source_title": "広島かき｜広島県公式観光サイト Dive! Hiroshima",
+      "title": "鹿児島の桜島大根入りぶり大根",
+      "area": "鹿児島県・県内の郷土料理店、鹿児島市や長島町周辺",
+      "date_info": "冬季、特に12月末〜2月",
+      "post_text": "鹿児島の冬に味わいたい、ぶり大根。旬の寒ブリと、12月末〜2月に出回る桜島大根を一緒に煮込むと、ブリの旨みと大根の甘みがじんわり広がります。旅先の定食や郷土料理店で、鹿児島ならではの冬のごちそうを探してみてください。#鹿児島グルメ #郷土料理",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/buridaikon_kagoshima.html",
+      "source_title": "ぶり大根 鹿児島県｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "Hiroshima oysters grilled oysters Hiroshima Japan local food"
+        "Kagoshima buri daikon winter Japanese regional cuisine Sakurajima Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-09/local_food_1_1.png"
+        "generated_media/2026-12-10/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-09/local_food_1_1.png"
+          "path": "generated_media/2026-12-10/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-09/local_food_1_1.png",
-      "generated_date": "2026-12-09"
+      "image_path": "generated_media/2026-12-10/local_food_1_1.png",
+      "generated_date": "2026-12-10"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "高知・四万十川と足摺岬の冬旅",
-      "area": "高知県四万十市・土佐清水市・四万十町周辺",
-      "date_info": "冬季（12月〜2月）",
-      "post_text": "冬の高知は、澄んだ空気のなかで四万十川や足摺岬の景色を楽しむ旅がおすすめ。日差しのある日は海岸線を走り、夜は郷土料理と地酒で温まる。混雑を避けて、南国の静かな冬を満喫できます。 #高知旅行 #四万十川",
-      "source_url": "https://visitkochijapan.com/",
-      "source_title": "VISIT KOCHI JAPAN｜高知県公式観光サイト",
+      "title": "下田・爪木崎の水仙と冬の海",
+      "area": "静岡県下田市・爪木崎、下田温泉周辺",
+      "date_info": "2026年12月20日〜2027年1月31日",
+      "post_text": "冬の伊豆で、白い水仙と青い海のコントラストに出会う旅。下田・爪木崎では約300万本の水仙が岬を彩り、潮風に甘い香りが漂います。灯台まで歩いたあとは下田温泉へ。暖かな伊豆で楽しむ、ひと足早い春の景色です。#伊豆旅 #下田",
+      "source_url": "https://www.shimoda-city.info/",
+      "source_title": "伊豆下田観光ガイド｜下田市観光協会 公式サイト",
       "pexels_queries": [
-        "Shimanto River Kochi Japan winter landscape clear river"
+        "Tsumekizaki Cape narcissus flowers winter Shimoda Shizuoka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-09/destination_2_1.png"
+        "generated_media/2026-12-10/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-09/destination_2_1.png"
+          "path": "generated_media/2026-12-10/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-09/destination_2_1.png",
-      "generated_date": "2026-12-09"
+      "image_path": "generated_media/2026-12-10/destination_2_1.png",
+      "generated_date": "2026-12-10"
     }
   ]
 }
