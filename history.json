@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-05",
-      "category": "event",
-      "title": "ひろしまドリミネーション2026",
-      "area": "広島県広島市・平和大通り、市内中心部",
-      "source_url": "https://www.dreamination.com/summary/"
-    },
-    {
-      "date": "2026-11-05",
-      "category": "destination",
-      "title": "秋月城跡の紅葉と城下町さんぽ",
-      "area": "福岡県朝倉市・秋月城跡、秋月城下町",
-      "source_url": "https://www.crossroadfukuoka.jp/feature/autumn"
-    },
-    {
-      "date": "2026-11-05",
-      "category": "event",
-      "title": "KIRI-NoËL KAMEOKA 2026",
-      "area": "京都府亀岡市・亀岡駅周辺",
-      "source_url": "https://www.city.kameoka.kyoto.jp/soshiki/29/93024.html"
-    },
-    {
-      "date": "2026-11-05",
-      "category": "food",
-      "title": "けの汁",
-      "area": "青森県津軽地方・弘前市、五所川原市など",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kenojiru_aomori.html"
-    },
-    {
-      "date": "2026-11-05",
-      "category": "destination",
-      "title": "箱根・芦ノ湖の紅葉と湖畔めぐり",
-      "area": "神奈川県足柄下郡箱根町・芦ノ湖、箱根登山電車沿線",
-      "source_url": "https://www.kanagawa-kankou.or.jp/features/flower116"
-    },
-    {
       "date": "2026-11-06",
       "category": "event",
       "title": "富山地方鉄道立山線貸切列車 × 体験型謎解きイベント",
@@ -1259,6 +1224,41 @@
       "title": "下田・爪木崎の水仙と冬の海",
       "area": "静岡県下田市・爪木崎、下田温泉周辺",
       "source_url": "https://www.shimoda-city.info/"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "event",
+      "title": "KOIWAI Winter Lights 銀河農場の夜",
+      "area": "岩手県雫石町・小岩井農場まきば園",
+      "source_url": "https://iwatetabi.jp/events/?month=2027-01"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "destination",
+      "title": "冬の高千穂峡と夜神楽",
+      "area": "宮崎県西臼杵郡高千穂町・高千穂峡、天岩戸神社周辺",
+      "source_url": "https://www.kanko-miyazaki.jp/"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "event",
+      "title": "2027長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
+      "source_url": "https://www.at-nagasaki.jp/lantern-festival"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "food",
+      "title": "富山湾のぶりしゃぶ",
+      "area": "富山県氷見市・富山市など富山県内の郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_18_toyama.html"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "destination",
+      "title": "冬の道後温泉と松山城下町",
+      "area": "愛媛県松山市・道後温泉、松山城、城下町周辺",
+      "source_url": "https://www.visit-matsuyama.com/"
     }
   ]
 }
