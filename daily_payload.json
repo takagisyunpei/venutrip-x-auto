@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "KOIWAI Winter Lights 銀河農場の夜",
-      "area": "岩手県雫石町・小岩井農場まきば園",
-      "date_info": "2026年12月1日〜2027年1月17日",
-      "post_text": "雪原に浮かぶ光の銀河へ。小岩井農場の冬を彩る「KOIWAI Winter Lights 銀河農場の夜」が開催中です。広大な牧場ならではの開放感とイルミネーションを、冬の夜に楽しんでみませんか。12月1日〜2027年1月17日。#岩手旅行 #冬イルミネーション",
-      "source_url": "https://iwatetabi.jp/events/?month=2027-01",
-      "source_title": "岩手県公式観光サイト「いわての旅」イベント情報",
+      "title": "SNOW MIKU 2027",
+      "area": "北海道小樽市・ウイングベイ小樽ほか",
+      "date_info": "2027年2月6日（土）〜2月7日（日）",
+      "post_text": "雪ミクの世界観を楽しむ冬の小樽へ。展示やワークショップ、雪像、ラッピング電車など、札幌・小樽エリアが雪ミク一色に染まります。メインイベントは2月6日〜7日、ウイングベイ小樽で開催。#SNOWMIKU #小樽",
+      "source_url": "https://otaru.gr.jp/winter",
+      "source_title": "イベント 冬｜小樽観光協会公式サイト「おたるぽーたる」",
       "pexels_queries": [
-        "Koiwai Farm winter illumination Shizukuishi Iwate Japan"
+        "Snow Miku winter event Otaru Hokkaido Japan snow festival"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-11/upcoming_event_1_1.png"
+        "generated_media/2026-12-12/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-11/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-12/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-11/upcoming_event_1_1.png",
-      "generated_date": "2026-12-11"
+      "image_path": "generated_media/2026-12-12/upcoming_event_1_1.png",
+      "generated_date": "2026-12-12"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "冬の高千穂峡と夜神楽",
-      "area": "宮崎県西臼杵郡高千穂町・高千穂峡、天岩戸神社周辺",
-      "date_info": "冬季の旅行先",
-      "post_text": "澄んだ空気の冬こそ、高千穂の神話に浸る旅へ。朝の高千穂峡で渓谷美を眺め、夜は神楽殿で受け継がれる夜神楽の世界へ。静けさが増す季節に、宮崎の山あいをじっくり歩きたい destination です。#宮崎旅行 #高千穂",
-      "source_url": "https://www.kanko-miyazaki.jp/",
-      "source_title": "宮崎県公式観光サイト「みやざき観光ナビ」",
+      "title": "大山の雪景色と冬の山陰旅",
+      "area": "鳥取県西伯郡大山町・大山周辺",
+      "date_info": "12月〜3月がおすすめ",
+      "post_text": "雪化粧した大山を眺めながら、冬の山陰へ。スキーや雪遊びはもちろん、日本海を望むゲレンデの絶景、冷えた体を温める温泉や旬の味覚も楽しめます。静かな冬山旅を満喫しに行きたい場所です。#大山 #冬旅",
+      "source_url": "https://www.sanin-tourism.com/events",
+      "source_title": "季節のイベント｜山陰インバウンド機構",
       "pexels_queries": [
-        "Takachiho Gorge winter Miyazaki Japan"
+        "Mount Daisen snowy landscape Daisen Tottori Japan winter"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-11/destination_1_1.png"
+        "generated_media/2026-12-12/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-11/destination_1_1.png"
+          "path": "generated_media/2026-12-12/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-11/destination_1_1.png",
-      "generated_date": "2026-12-11"
+      "image_path": "generated_media/2026-12-12/destination_1_1.png",
+      "generated_date": "2026-12-12"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "2027長崎ランタンフェスティバル",
-      "area": "長崎県長崎市・新地中華街、中央公園、眼鏡橋周辺ほか",
-      "date_info": "2027年2月5日〜2月21日",
-      "post_text": "長崎の冬夜を、極彩色のランタンが照らします。2027長崎ランタンフェスティバルは2月5日〜21日に開催。新地中華街や眼鏡橋周辺を歩きながら、中国文化が息づく幻想的な夜を楽しみませんか。#長崎旅行 #ランタンフェスティバル",
-      "source_url": "https://www.at-nagasaki.jp/lantern-festival",
-      "source_title": "長崎市公式観光サイト「travel nagasaki」長崎ランタンフェスティバル",
+      "title": "八日堂縁日",
+      "area": "長野県上田市・信濃国分寺",
+      "date_info": "2027年1月7日（木）〜1月8日（金）",
+      "post_text": "新年の上田で訪ねたい、信濃国分寺の八日堂縁日。境内に露店が並び、厄除けや無病息災を願う人でにぎわいます。歴史あるお寺の門前で、地域に根づくお正月の風景に出会える2日間です。#上田市 #八日堂縁日",
+      "source_url": "https://ueda-kanko.or.jp/event",
+      "source_title": "イベント｜信州上田観光協会",
       "pexels_queries": [
-        "Nagasaki Lantern Festival Megane Bridge Nagasaki Japan"
+        "Shinano Kokubunji Temple festival Ueda Nagano Japan winter"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-11/upcoming_event_2_1.png"
+        "generated_media/2026-12-12/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-11/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-12/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-11/upcoming_event_2_1.png",
-      "generated_date": "2026-12-11"
+      "image_path": "generated_media/2026-12-12/upcoming_event_2_1.png",
+      "generated_date": "2026-12-12"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "富山湾のぶりしゃぶ",
-      "area": "富山県氷見市・富山市など富山県内の郷土料理店",
-      "date_info": "旬の目安：10月〜2月",
-      "post_text": "冬の富山で食べたい、脂ののった寒ブリ。薄切りの身を昆布だしにさっとくぐらせる「ぶりしゃぶ」は、表面はふんわり、中はとろり。氷見の港町で、富山湾の冬のごちそうを味わいたい一品です。#富山グルメ #ぶりしゃぶ",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_18_toyama.html",
-      "source_title": "農林水産省「うちの郷土料理」ぶりしゃぶ 富山県",
+      "title": "静岡おでん",
+      "area": "静岡県静岡市・静岡市内のおでん店",
+      "date_info": "冬に食べたい静岡の郷土料理",
+      "post_text": "真っ黒なつゆに、黒はんぺんや牛すじ、具材を刺した串が並ぶ静岡おでん。青のりやだし粉をかけて味わうのが地元流です。寒い季節の静岡旅では、専門店をめぐって食べ比べたい名物。#静岡おでん #静岡グルメ",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/shizuoka_oden_shizuoka.html",
+      "source_title": "静岡おでん｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "Buri shabu hot pot Himi Toyama Japan"
+        "Shizuoka oden black broth local food Shizuoka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-11/local_food_1_1.png"
+        "generated_media/2026-12-12/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-11/local_food_1_1.png"
+          "path": "generated_media/2026-12-12/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-11/local_food_1_1.png",
-      "generated_date": "2026-12-11"
+      "image_path": "generated_media/2026-12-12/local_food_1_1.png",
+      "generated_date": "2026-12-12"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬の道後温泉と松山城下町",
-      "area": "愛媛県松山市・道後温泉、松山城、城下町周辺",
-      "date_info": "冬季の旅行先",
-      "post_text": "冷えた体を温泉で温める、松山の冬さんぽ。道後温泉の湯けむりを眺め、松山城から城下町と瀬戸内の景色を一望。温暖な気候で歩きやすく、鯛めしやじゃこ天など愛媛の味も楽しめる旅先です。#愛媛旅行 #道後温泉",
-      "source_url": "https://www.visit-matsuyama.com/",
-      "source_title": "松山市公式観光ウェブサイト「松山市公式観光情報」",
+      "title": "冬の松島と牡蠣の味覚旅",
+      "area": "宮城県宮城郡松島町・松島湾周辺",
+      "date_info": "12月〜2月がおすすめ",
+      "post_text": "冬の松島は、澄んだ空気のなかで島々の景色をゆっくり楽しめる季節。遊覧船や五大堂をめぐったあとは、10月〜2月が旬の生牡蠣や焼き牡蠣を味わうのがおすすめです。海景色と旬の恵みを一度に。#松島 #宮城旅",
+      "source_url": "https://www.matsushima-kanko.com/",
+      "source_title": "日本三景松島｜松島観光協会",
       "pexels_queries": [
-        "Dogo Onsen winter Matsuyama Ehime Japan"
+        "Matsushima Bay winter islands oyster boat Miyagi Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-11/destination_2_1.png"
+        "generated_media/2026-12-12/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-11/destination_2_1.png"
+          "path": "generated_media/2026-12-12/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-11/destination_2_1.png",
-      "generated_date": "2026-12-11"
+      "image_path": "generated_media/2026-12-12/destination_2_1.png",
+      "generated_date": "2026-12-12"
     }
   ]
 }

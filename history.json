@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-06",
-      "category": "event",
-      "title": "富山地方鉄道立山線貸切列車 × 体験型謎解きイベント",
-      "area": "富山県富山市・富山地方鉄道立山線 電鉄富山駅〜立山駅",
-      "source_url": "https://www.info-toyama.com/events/103691"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "destination",
-      "title": "清津峡の渓谷美と冬のアート",
-      "area": "新潟県十日町市・清津峡渓谷トンネル",
-      "source_url": "https://niigata-kankou.or.jp/spot/detail_6950.html"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "event",
-      "title": "須磨離宮公園 もみじ観賞会＆ルミエール2026",
-      "area": "兵庫県神戸市須磨区・須磨離宮公園",
-      "source_url": "https://event.city.kobe.lg.jp/event/uehx1kHoscTCseWXY1hb"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "food",
-      "title": "ゆず巻き",
-      "area": "栃木県宇都宮市北部",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/31_12_tochigi.html"
-    },
-    {
-      "date": "2026-11-06",
-      "category": "destination",
-      "title": "高野山の紅葉と聖地散策",
-      "area": "和歌山県伊都郡高野町・高野山",
-      "source_url": "https://www.wakayama-kanko.or.jp/events/detail_3936.html"
-    },
-    {
       "date": "2026-11-07",
       "category": "event",
       "title": "敦賀港イルミネーション ミライエ2026",
@@ -1259,6 +1224,41 @@
       "title": "冬の道後温泉と松山城下町",
       "area": "愛媛県松山市・道後温泉、松山城、城下町周辺",
       "source_url": "https://www.visit-matsuyama.com/"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "event",
+      "title": "SNOW MIKU 2027",
+      "area": "北海道小樽市・ウイングベイ小樽ほか",
+      "source_url": "https://otaru.gr.jp/winter"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "destination",
+      "title": "大山の雪景色と冬の山陰旅",
+      "area": "鳥取県西伯郡大山町・大山周辺",
+      "source_url": "https://www.sanin-tourism.com/events"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "event",
+      "title": "八日堂縁日",
+      "area": "長野県上田市・信濃国分寺",
+      "source_url": "https://ueda-kanko.or.jp/event"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "food",
+      "title": "静岡おでん",
+      "area": "静岡県静岡市・静岡市内のおでん店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/shizuoka_oden_shizuoka.html"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "destination",
+      "title": "冬の松島と牡蠣の味覚旅",
+      "area": "宮城県宮城郡松島町・松島湾周辺",
+      "source_url": "https://www.matsushima-kanko.com/"
     }
   ]
 }
