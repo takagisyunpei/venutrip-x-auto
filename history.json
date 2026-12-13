@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-07",
-      "category": "event",
-      "title": "敦賀港イルミネーション ミライエ2026",
-      "area": "福井県敦賀市・金ヶ崎緑地",
-      "source_url": "https://www.pa.hrr.mlit.go.jp/minato-oasis/point/73/"
-    },
-    {
-      "date": "2026-11-07",
-      "category": "destination",
-      "title": "蔵王温泉と樹氷原の冬旅",
-      "area": "山形県山形市・蔵王温泉、蔵王ロープウェイ",
-      "source_url": "https://zaoropeway.co.jp/winter/juhyo.php"
-    },
-    {
-      "date": "2026-11-07",
-      "category": "event",
-      "title": "光と音のページェント2026",
-      "area": "山口県防府市・表参道、上天神、アスピラート、ルルサス周辺",
-      "source_url": "https://visit-hofu.jp/wp-content/uploads/2026/03/2026eventcalendar-2.pdf"
-    },
-    {
-      "date": "2026-11-07",
-      "category": "food",
-      "title": "もさえびの刺身",
-      "area": "鳥取県・鳥取市、岩美町など山陰東部",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
-    },
-    {
-      "date": "2026-11-07",
-      "category": "destination",
-      "title": "修善寺温泉の紅葉と竹林さんぽ",
-      "area": "静岡県伊豆市・修善寺温泉、竹林の小径、桂橋周辺",
-      "source_url": "https://b-izu.com/event/post-27266/"
-    },
-    {
       "date": "2026-11-08",
       "category": "event",
       "title": "石山寺 あたら夜もみじ2026",
@@ -1259,6 +1224,41 @@
       "title": "冬の松島と牡蠣の味覚旅",
       "area": "宮城県宮城郡松島町・松島湾周辺",
       "source_url": "https://www.matsushima-kanko.com/"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "event",
+      "title": "新・雪灯路2027",
+      "area": "北海道札幌市南区・定山渓神社、定山源泉公園、月見橋",
+      "source_url": "https://jozankei.jp/event/yukitouro2027/"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "destination",
+      "title": "草津温泉の湯けむりと冬の夜景",
+      "area": "群馬県吾妻郡草津町・湯畑、湯路広場",
+      "source_url": "https://www.jre-travel.com/seasonal/winter/"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "event",
+      "title": "あおもり冬まつり",
+      "area": "青森県青森市・青い海公園周辺",
+      "source_url": "https://aomori-tourism.com/event/index_1_1__58______.html"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "food",
+      "title": "飛鳥鍋",
+      "area": "奈良県高市郡明日香村・奈良県内の郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "destination",
+      "title": "地獄谷野猿公苑と信州の雪見温泉",
+      "area": "長野県下高井郡山ノ内町・地獄谷野猿公苑、湯田中温泉、渋温泉",
+      "source_url": "https://www.jre-travel.com/seasonal/winter/"
     }
   ]
 }
