@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "新・雪灯路2027",
-      "area": "北海道札幌市南区・定山渓神社、定山源泉公園、月見橋",
-      "date_info": "2027年1月20日（水）〜2月28日（日）",
-      "post_text": "雪深い定山渓温泉を和の灯りが彩る「新・雪灯路2027」。2027年1月20日〜2月28日、定山渓神社や月見橋周辺で開催されます。温泉街の静けさと幻想的な夜景を楽しむ冬旅へ。 #定山渓 #雪灯路",
-      "source_url": "https://jozankei.jp/event/yukitouro2027/",
-      "source_title": "新・雪灯路2027 – 定山渓観光協会公式サイト",
+      "title": "さっぽろ雪まつり",
+      "area": "北海道札幌市・大通公園、つどーむ、すすきの会場",
+      "date_info": "2027年2月4日（木）〜2月11日（木・祝）",
+      "post_text": "巨大な雪像と氷像が札幌の街を彩る、冬の風物詩「さっぽろ雪まつり」。大通・つどーむ・すすきのの3会場で、雪と光の迫力を満喫できます。開催は2027年2月4日〜11日。#さっぽろ雪まつり #札幌旅行",
+      "source_url": "https://www.sapporo.travel/event/event-list/sapporo_snow_festival/",
+      "source_title": "さっぽろ雪まつり2027｜ようこそさっぽろ",
       "pexels_queries": [
-        "Jozankei Sapporo Hokkaido Japan snowy hot spring town winter lights"
+        "Sapporo Snow Festival snow sculptures Odori Park Hokkaido Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-13/upcoming_event_1_1.png"
+        "generated_media/2026-12-14/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-13/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-14/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-13/upcoming_event_1_1.png",
-      "generated_date": "2026-12-13"
+      "image_path": "generated_media/2026-12-14/upcoming_event_1_1.png",
+      "generated_date": "2026-12-14"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "草津温泉の湯けむりと冬の夜景",
-      "area": "群馬県吾妻郡草津町・湯畑、湯路広場",
-      "date_info": "冬季旅行におすすめ。湯畑ツリー＆イルミネーションは2026年11月21日〜2027年2月23日",
-      "post_text": "白い湯けむりが立ち込める草津温泉は、冬にこそ歩きたい温泉街。湯畑のイルミネーションを眺め、熱々の温泉に浸かる夜は格別です。雪景色と名湯を楽しむ週末旅に。 #草津温泉 #群馬旅行",
-      "source_url": "https://www.jre-travel.com/seasonal/winter/",
-      "source_title": "こころ満ちる 冬のたび｜JR東日本びゅうトラベル",
+      "title": "冬の京都・京の冬の旅と静かな寺社めぐり",
+      "area": "京都府京都市・東寺、知恩院、鹿王院、霊鑑寺など",
+      "date_info": "2027年1月〜3月の冬季旅行におすすめ",
+      "post_text": "底冷えする京都だからこそ、冬の寺社めぐりは格別。雪化粧の庭園や澄んだ空気の境内を歩きながら、普段は見られない文化財にも出会えます。「京の冬の旅」と湯豆腐を目当てに、静かな古都へ。#京都旅行 #冬旅",
+      "source_url": "https://ja.kyoto.travel/specialopening/winter/",
+      "source_title": "第61回 京の冬の旅｜京都市公式 京都観光Navi",
       "pexels_queries": [
-        "Kusatsu Onsen Gunma Japan winter snow hot spring town steam"
+        "winter Kyoto temple garden traditional architecture Kyoto Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-13/destination_1_1.png"
+        "generated_media/2026-12-14/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-13/destination_1_1.png"
+          "path": "generated_media/2026-12-14/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-13/destination_1_1.png",
-      "generated_date": "2026-12-13"
+      "image_path": "generated_media/2026-12-14/destination_1_1.png",
+      "generated_date": "2026-12-14"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "あおもり冬まつり",
-      "area": "青森県青森市・青い海公園周辺",
-      "date_info": "2027年1月下旬予定（公式発表に基づき開催）",
-      "post_text": "雪と光に包まれる青森の冬を体感する「あおもり冬まつり」。2027年1月下旬、青い海公園周辺で開催予定です。雪遊びや冬ならではの催しを楽しみに、青森の街へ出かけませんか。 #青森冬まつり #青森旅行",
-      "source_url": "https://aomori-tourism.com/event/index_1_1__58______.html",
-      "source_title": "青森のイベントを探す｜Amazing AOMORI",
+      "title": "千歳・支笏湖 氷濤まつり",
+      "area": "北海道千歳市・支笏湖温泉",
+      "date_info": "2027年1月30日（土）〜2月23日（火・祝）",
+      "post_text": "支笏湖の澄んだ水でつくられた氷のオブジェが、昼は青く、夜は幻想的に輝く「千歳・支笏湖 氷濤まつり」。透明感あふれる氷の世界を歩く冬旅へ。開催は2027年1月30日〜2月23日です。#氷濤まつり #支笏湖",
+      "source_url": "https://www.sapporo.travel/event/event-list/",
+      "source_title": "イベント一覧｜ようこそさっぽろ",
       "pexels_queries": [
-        "Aomori Japan winter festival snow park blue sea park"
+        "Lake Shikotsu ice festival ice sculptures Chitose Hokkaido Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-13/upcoming_event_2_1.png"
+        "generated_media/2026-12-14/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-13/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-14/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-13/upcoming_event_2_1.png",
-      "generated_date": "2026-12-13"
+      "image_path": "generated_media/2026-12-14/upcoming_event_2_1.png",
+      "generated_date": "2026-12-14"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "飛鳥鍋",
-      "area": "奈良県高市郡明日香村・奈良県内の郷土料理店",
-      "date_info": "冬に食べたい奈良の郷土料理",
-      "post_text": "鶏肉や野菜を牛乳とだし汁で煮込む、奈良・飛鳥地方の郷土料理「飛鳥鍋」。まろやかなコクとやさしい味わいで、冷えた体を温めてくれます。古都の冬旅で味わいたい一鍋です。 #飛鳥鍋 #奈良グルメ",
+      "title": "越前おろしそば",
+      "area": "福井県・越前市、福井市など県内のそば店",
+      "date_info": "冬の辛味大根が楽しめる季節の名物",
+      "post_text": "福井で食べたい郷土の一杯、越前おろしそば。香り高いそばに、キリッと辛い大根おろしとだしを合わせるシンプルな味わいは、寒い季節の旅にぴったりです。越前のそば店で、土地の食文化を味わってみて。#越前おろしそば #福井グルメ",
       "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
       "source_title": "うちの郷土料理：冬｜農林水産省",
       "pexels_queries": [
-        "Asuka Nara Japan traditional chicken hot pot winter local cuisine"
+        "Echizen oroshi soba grated daikon Fukui Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-13/local_food_1_1.png"
+        "generated_media/2026-12-14/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-13/local_food_1_1.png"
+          "path": "generated_media/2026-12-14/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-13/local_food_1_1.png",
-      "generated_date": "2026-12-13"
+      "image_path": "generated_media/2026-12-14/local_food_1_1.png",
+      "generated_date": "2026-12-14"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "地獄谷野猿公苑と信州の雪見温泉",
-      "area": "長野県下高井郡山ノ内町・地獄谷野猿公苑、湯田中温泉、渋温泉",
-      "date_info": "冬季の見頃は12月下旬〜3月上旬頃",
-      "post_text": "雪景色の中で温泉に浸かるニホンザルに出会える、長野・山ノ内町の冬旅。地獄谷野猿公苑を訪ねた後は、湯田中・渋温泉で湯めぐりを。白銀の山里で、心ほどける時間を過ごせます。 #地獄谷野猿公苑 #長野旅行",
-      "source_url": "https://www.jre-travel.com/seasonal/winter/",
-      "source_title": "こころ満ちる 冬のたび｜JR東日本びゅうトラベル",
+      "title": "伊勢志摩・冬の牡蠣と英虞湾の海景色",
+      "area": "三重県志摩市・鳥羽市、英虞湾、浦村かきの産地",
+      "date_info": "冬季は牡蠣がおいしく、海辺の景色も楽しみやすい時期",
+      "post_text": "冬の伊勢志摩は、英虞湾の穏やかな海景色と旬の牡蠣を楽しむ旅へ。焼き牡蠣や牡蠣料理を味わい、賢島や鳥羽の海辺をめぐれば、寒い季節ならではのご褒美時間に。海の幸を目当てに訪れたい destination です。#伊勢志摩 #冬の味覚",
+      "source_url": "https://www.iseshima-kanko.jp/",
+      "source_title": "伊勢志摩観光ナビ｜伊勢志摩観光コンベンション機構",
       "pexels_queries": [
-        "Jigokudani Snow Monkey Park Yamanouchi Nagano Japan winter snow hot spring monkey"
+        "winter oysters Ago Bay Shima Mie Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-13/destination_2_1.png"
+        "generated_media/2026-12-14/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-13/destination_2_1.png"
+          "path": "generated_media/2026-12-14/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-13/destination_2_1.png",
-      "generated_date": "2026-12-13"
+      "image_path": "generated_media/2026-12-14/destination_2_1.png",
+      "generated_date": "2026-12-14"
     }
   ]
 }
