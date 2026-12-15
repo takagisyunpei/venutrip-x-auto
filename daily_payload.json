@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "さっぽろ雪まつり",
-      "area": "北海道札幌市・大通公園、つどーむ、すすきの会場",
-      "date_info": "2027年2月4日（木）〜2月11日（木・祝）",
-      "post_text": "巨大な雪像と氷像が札幌の街を彩る、冬の風物詩「さっぽろ雪まつり」。大通・つどーむ・すすきのの3会場で、雪と光の迫力を満喫できます。開催は2027年2月4日〜11日。#さっぽろ雪まつり #札幌旅行",
-      "source_url": "https://www.sapporo.travel/event/event-list/sapporo_snow_festival/",
-      "source_title": "さっぽろ雪まつり2027｜ようこそさっぽろ",
+      "title": "元旦熱気球フライト",
+      "area": "山梨県南都留郡山中湖村・山中湖畔",
+      "date_info": "2027年1月1日",
+      "post_text": "新年の朝は、山中湖の湖畔から熱気球でスタート。富士山と初日の出を空から望む、特別な元旦体験です。開催は2027年1月1日。冬の澄んだ空気の中で、新しい年の旅を始めてみませんか。#山中湖 #初日の出",
+      "source_url": "https://lake-yamanakako.com/news_business/212",
+      "source_title": "元旦フライト開催決定！2027年は熱気球でスタート！｜山中湖観光協会",
       "pexels_queries": [
-        "Sapporo Snow Festival snow sculptures Odori Park Hokkaido Japan"
+        "Yamanakako Yamanashi Japan hot air balloon Mount Fuji sunrise"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-14/upcoming_event_1_1.png"
+        "generated_media/2026-12-16/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-14/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-16/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-14/upcoming_event_1_1.png",
-      "generated_date": "2026-12-14"
+      "image_path": "generated_media/2026-12-16/upcoming_event_1_1.png",
+      "generated_date": "2026-12-16"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "冬の京都・京の冬の旅と静かな寺社めぐり",
-      "area": "京都府京都市・東寺、知恩院、鹿王院、霊鑑寺など",
-      "date_info": "2027年1月〜3月の冬季旅行におすすめ",
-      "post_text": "底冷えする京都だからこそ、冬の寺社めぐりは格別。雪化粧の庭園や澄んだ空気の境内を歩きながら、普段は見られない文化財にも出会えます。「京の冬の旅」と湯豆腐を目当てに、静かな古都へ。#京都旅行 #冬旅",
-      "source_url": "https://ja.kyoto.travel/specialopening/winter/",
-      "source_title": "第61回 京の冬の旅｜京都市公式 京都観光Navi",
+      "title": "金沢・雪吊りと冬の城下町めぐり",
+      "area": "石川県金沢市・兼六園、金沢城公園、長町武家屋敷跡、近江町市場",
+      "date_info": "2026年12月〜2027年2月",
+      "post_text": "雪吊りが町の景色に溶け込む、冬の金沢へ。兼六園や金沢城の静かな雪景色を歩き、夜は街なかの冬イルミネーション、昼は日本海の旬を味わう。しっとり巡る城下町旅におすすめです。#金沢旅行 #冬旅",
+      "source_url": "https://visitkanazawa.jp/en/kanazawa-101/detail_80.html",
+      "source_title": "Winter in Kanazawa｜VISIT KANAZAWA, JAPAN",
       "pexels_queries": [
-        "winter Kyoto temple garden traditional architecture Kyoto Japan"
+        "Kanazawa Ishikawa Japan Kenrokuen yukitsuri snow winter"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-14/destination_1_1.png"
+        "generated_media/2026-12-16/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-14/destination_1_1.png"
+          "path": "generated_media/2026-12-16/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-14/destination_1_1.png",
-      "generated_date": "2026-12-14"
+      "image_path": "generated_media/2026-12-16/destination_1_1.png",
+      "generated_date": "2026-12-16"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "千歳・支笏湖 氷濤まつり",
-      "area": "北海道千歳市・支笏湖温泉",
-      "date_info": "2027年1月30日（土）〜2月23日（火・祝）",
-      "post_text": "支笏湖の澄んだ水でつくられた氷のオブジェが、昼は青く、夜は幻想的に輝く「千歳・支笏湖 氷濤まつり」。透明感あふれる氷の世界を歩く冬旅へ。開催は2027年1月30日〜2月23日です。#氷濤まつり #支笏湖",
-      "source_url": "https://www.sapporo.travel/event/event-list/",
-      "source_title": "イベント一覧｜ようこそさっぽろ",
+      "title": "金沢・雪吊りイルミネーション",
+      "area": "石川県金沢市・片町きらら",
+      "date_info": "2026年11月3日〜2027年2月14日",
+      "post_text": "金沢の冬を彩る、片町きららの雪吊りイルミネーション。約9mのツリーが、雪吊りを思わせる白い光の景色に変わります。開催期間は2026年11月3日〜2027年2月14日。城下町の夜さんぽに立ち寄りたい一景です。#金沢夜景 #イルミネーション",
+      "source_url": "https://visitkanazawa.jp/en/spot/detail_50486.html",
+      "source_title": "Katamachi Christmas Tree / Yukitsuri Illumination｜VISIT KANAZAWA, JAPAN",
       "pexels_queries": [
-        "Lake Shikotsu ice festival ice sculptures Chitose Hokkaido Japan"
+        "Katamachi Kanazawa Ishikawa Japan winter illumination yukitsuri"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-14/upcoming_event_2_1.png"
+        "generated_media/2026-12-16/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-14/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-16/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-14/upcoming_event_2_1.png",
-      "generated_date": "2026-12-14"
+      "image_path": "generated_media/2026-12-16/upcoming_event_2_1.png",
+      "generated_date": "2026-12-16"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "越前おろしそば",
-      "area": "福井県・越前市、福井市など県内のそば店",
-      "date_info": "冬の辛味大根が楽しめる季節の名物",
-      "post_text": "福井で食べたい郷土の一杯、越前おろしそば。香り高いそばに、キリッと辛い大根おろしとだしを合わせるシンプルな味わいは、寒い季節の旅にぴったりです。越前のそば店で、土地の食文化を味わってみて。#越前おろしそば #福井グルメ",
+      "title": "どんがら汁",
+      "area": "山形県庄内地方・鶴岡市、酒田市など",
+      "date_info": "冬季・寒鱈の旬の時期",
+      "post_text": "寒い庄内で食べたい冬の郷土料理、どんがら汁。寒鱈の身だけでなく、アラや白子まで味噌仕立ての汁に入れる豪快な一杯です。日本海の冬を感じるなら、鶴岡や酒田の食堂・料理店で味わってみてください。#庄内グルメ #冬の味覚",
       "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
-      "source_title": "うちの郷土料理：冬｜農林水産省",
+      "source_title": "うちの郷土料理・冬｜農林水産省",
       "pexels_queries": [
-        "Echizen oroshi soba grated daikon Fukui Japan"
+        "Tsuruoka Yamagata Japan dongara jiru cod hot pot winter"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-14/local_food_1_1.png"
+        "generated_media/2026-12-16/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-14/local_food_1_1.png"
+          "path": "generated_media/2026-12-16/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-14/local_food_1_1.png",
-      "generated_date": "2026-12-14"
+      "image_path": "generated_media/2026-12-16/local_food_1_1.png",
+      "generated_date": "2026-12-16"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "伊勢志摩・冬の牡蠣と英虞湾の海景色",
-      "area": "三重県志摩市・鳥羽市、英虞湾、浦村かきの産地",
-      "date_info": "冬季は牡蠣がおいしく、海辺の景色も楽しみやすい時期",
-      "post_text": "冬の伊勢志摩は、英虞湾の穏やかな海景色と旬の牡蠣を楽しむ旅へ。焼き牡蠣や牡蠣料理を味わい、賢島や鳥羽の海辺をめぐれば、寒い季節ならではのご褒美時間に。海の幸を目当てに訪れたい destination です。#伊勢志摩 #冬の味覚",
-      "source_url": "https://www.iseshima-kanko.jp/",
-      "source_title": "伊勢志摩観光ナビ｜伊勢志摩観光コンベンション機構",
+      "title": "冬の東京・庭園と下町の夜景めぐり",
+      "area": "東京都・浅草、谷中、清澄白河、皇居東御苑周辺",
+      "date_info": "2026年12月〜2027年2月",
+      "post_text": "冬の東京は、空気が澄んで街歩きにぴったり。浅草の夕景、谷中の路地、清澄白河のカフェ、庭園の静けさを一日で楽しめます。年末年始は休館や営業時間の変更もあるので、予定を立てる前に公式情報を確認して出かけましょう。#東京散歩 #冬の東京",
+      "source_url": "https://www.gotokyo.org/jp/story/guide/winter/index.html",
+      "source_title": "冬の東京｜東京の観光公式サイト GO TOKYO",
       "pexels_queries": [
-        "winter oysters Ago Bay Shima Mie Japan"
+        "Tokyo Japan winter evening Asakusa temple city street"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-14/destination_2_1.png"
+        "generated_media/2026-12-16/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-14/destination_2_1.png"
+          "path": "generated_media/2026-12-16/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-14/destination_2_1.png",
-      "generated_date": "2026-12-14"
+      "image_path": "generated_media/2026-12-16/destination_2_1.png",
+      "generated_date": "2026-12-16"
     }
   ]
 }

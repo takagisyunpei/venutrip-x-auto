@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-09",
-      "category": "event",
-      "title": "SENDAI光のページェント2026",
-      "area": "宮城県仙台市・定禅寺通",
-      "source_url": "https://sendaihikape.jp/overview/"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "destination",
-      "title": "銀山温泉の雪景色と温泉街さんぽ",
-      "area": "山形県尾花沢市・銀山温泉",
-      "source_url": "https://yamagatakanko.com/winter"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "event",
-      "title": "東京ドイツ村ウインターイルミネーション2026-2027",
-      "area": "千葉県袖ケ浦市・東京ドイツ村",
-      "source_url": "https://t-doitsumura.co.jp/illumination/"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "food",
-      "title": "ひっつみ",
-      "area": "岩手県北部・青森県南東部の郷土料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/shokubunka/k_ryouri/search_menu/menu/hittsumi_aomori.html"
-    },
-    {
-      "date": "2026-11-09",
-      "category": "destination",
-      "title": "松本城と冬の城下町さんぽ",
-      "area": "長野県松本市・松本城、城下町",
-      "source_url": "https://visitmatsumoto.com/weather"
-    },
-    {
       "date": "2026-11-10",
       "category": "event",
       "title": "吉野ヶ里 光の響 2026",
@@ -1259,6 +1224,41 @@
       "title": "伊勢志摩・冬の牡蠣と英虞湾の海景色",
       "area": "三重県志摩市・鳥羽市、英虞湾、浦村かきの産地",
       "source_url": "https://www.iseshima-kanko.jp/"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "event",
+      "title": "元旦熱気球フライト",
+      "area": "山梨県南都留郡山中湖村・山中湖畔",
+      "source_url": "https://lake-yamanakako.com/news_business/212"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "destination",
+      "title": "金沢・雪吊りと冬の城下町めぐり",
+      "area": "石川県金沢市・兼六園、金沢城公園、長町武家屋敷跡、近江町市場",
+      "source_url": "https://visitkanazawa.jp/en/kanazawa-101/detail_80.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "event",
+      "title": "金沢・雪吊りイルミネーション",
+      "area": "石川県金沢市・片町きらら",
+      "source_url": "https://visitkanazawa.jp/en/spot/detail_50486.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "food",
+      "title": "どんがら汁",
+      "area": "山形県庄内地方・鶴岡市、酒田市など",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "destination",
+      "title": "冬の東京・庭園と下町の夜景めぐり",
+      "area": "東京都・浅草、谷中、清澄白河、皇居東御苑周辺",
+      "source_url": "https://www.gotokyo.org/jp/story/guide/winter/index.html"
     }
   ]
 }
