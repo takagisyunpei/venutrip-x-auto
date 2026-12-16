@@ -4,14 +4,14 @@
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "元旦熱気球フライト",
-      "area": "山梨県南都留郡山中湖村・山中湖畔",
-      "date_info": "2027年1月1日",
-      "post_text": "新年の朝は、山中湖の湖畔から熱気球でスタート。富士山と初日の出を空から望む、特別な元旦体験です。開催は2027年1月1日。冬の澄んだ空気の中で、新しい年の旅を始めてみませんか。#山中湖 #初日の出",
-      "source_url": "https://lake-yamanakako.com/news_business/212",
-      "source_title": "元旦フライト開催決定！2027年は熱気球でスタート！｜山中湖観光協会",
+      "title": "本州最南端の火まつり",
+      "area": "和歌山県東牟婁郡串本町・潮岬望楼の芝",
+      "date_info": "2027年1月16日（土）",
+      "post_text": "潮岬の広大な芝生に火矢が放たれ、炎が一気に広がる「本州最南端の火まつり」。串本節や地元グルメも楽しめます。開催は2027年1月16日（土）。冬の和歌山で、春を呼ぶ火の絶景を。#和歌山旅行 #火まつり",
+      "source_url": "https://www.wakayama-kanko.or.jp/events/detail_4058.html",
+      "source_title": "本州最南端の火まつり｜和歌山県公式観光サイト",
       "pexels_queries": [
-        "Yamanakako Yamanashi Japan hot air balloon Mount Fuji sunrise"
+        "Honshu Southernmost Fire Festival Kushimoto Wakayama Japan"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -29,14 +29,14 @@
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "金沢・雪吊りと冬の城下町めぐり",
-      "area": "石川県金沢市・兼六園、金沢城公園、長町武家屋敷跡、近江町市場",
-      "date_info": "2026年12月〜2027年2月",
-      "post_text": "雪吊りが町の景色に溶け込む、冬の金沢へ。兼六園や金沢城の静かな雪景色を歩き、夜は街なかの冬イルミネーション、昼は日本海の旬を味わう。しっとり巡る城下町旅におすすめです。#金沢旅行 #冬旅",
-      "source_url": "https://visitkanazawa.jp/en/kanazawa-101/detail_80.html",
-      "source_title": "Winter in Kanazawa｜VISIT KANAZAWA, JAPAN",
+      "title": "沖縄・慶良間諸島のホエールウォッチング",
+      "area": "沖縄県・那覇市、座間味島、渡嘉敷島周辺",
+      "date_info": "12月〜3月が観察シーズン",
+      "post_text": "冬の沖縄は、ザトウクジラに出会う旅へ。1〜3月、慶良間諸島周辺では親子のクジラや豪快なブリーチングを狙えます。暖かな海風を感じながら、夏とは違う沖縄の野生に会いに行きませんか。#沖縄旅行 #ホエールウォッチング",
+      "source_url": "https://visitokinawajapan.com/travel-inspiration/whale-watching-in-okinawa/",
+      "source_title": "Your Guide to Whale Watching in Okinawa｜VISIT OKINAWA JAPAN",
       "pexels_queries": [
-        "Kanazawa Ishikawa Japan Kenrokuen yukitsuri snow winter"
+        "whale watching Zamami Island Okinawa Japan"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -54,14 +54,14 @@
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "金沢・雪吊りイルミネーション",
-      "area": "石川県金沢市・片町きらら",
-      "date_info": "2026年11月3日〜2027年2月14日",
-      "post_text": "金沢の冬を彩る、片町きららの雪吊りイルミネーション。約9mのツリーが、雪吊りを思わせる白い光の景色に変わります。開催期間は2026年11月3日〜2027年2月14日。城下町の夜さんぽに立ち寄りたい一景です。#金沢夜景 #イルミネーション",
-      "source_url": "https://visitkanazawa.jp/en/spot/detail_50486.html",
-      "source_title": "Katamachi Christmas Tree / Yukitsuri Illumination｜VISIT KANAZAWA, JAPAN",
+      "title": "秋田の小正月「雪ざくら＊かくのだて」",
+      "area": "秋田県仙北市・角館武家屋敷ポケットパーク、JR角館駅前ほか",
+      "date_info": "2027年2月14日（日）",
+      "post_text": "雪国の小正月を、角館で体験。2027年2月14日（日）は「雪ざくら＊かくのだて」と火振りかまくらが開催されます。雪景色の武家屋敷や伝統行事をめぐり、秋田ならではの冬に出会う一日を。#秋田旅行 #角館",
+      "source_url": "https://tazawako-kakunodate.com/events/14847/",
+      "source_title": "秋田の小正月「雪ざくら＊かくのだて」2027｜田沢湖・角館観光協会",
       "pexels_queries": [
-        "Katamachi Kanazawa Ishikawa Japan winter illumination yukitsuri"
+        "Kakunodate snow festival Akita Japan"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -79,14 +79,14 @@
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "どんがら汁",
-      "area": "山形県庄内地方・鶴岡市、酒田市など",
-      "date_info": "冬季・寒鱈の旬の時期",
-      "post_text": "寒い庄内で食べたい冬の郷土料理、どんがら汁。寒鱈の身だけでなく、アラや白子まで味噌仕立ての汁に入れる豪快な一杯です。日本海の冬を感じるなら、鶴岡や酒田の食堂・料理店で味わってみてください。#庄内グルメ #冬の味覚",
+      "title": "鯨のハリハリ鍋",
+      "area": "大阪府・大阪市など関西の郷土料理店",
+      "date_info": "冬に食べたい郷土料理",
+      "post_text": "大阪の冬に味わいたい、鯨のハリハリ鍋。鯨肉と水菜をだしで煮る、関西らしい鍋料理です。水菜のシャキシャキ感と鯨の力強い旨みを、湯気ごと楽しみたい一品。寒い日の大阪旅にぜひ。#大阪グルメ #郷土料理",
       "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
-      "source_title": "うちの郷土料理・冬｜農林水産省",
+      "source_title": "冬の郷土料理｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "Tsuruoka Yamagata Japan dongara jiru cod hot pot winter"
+        "whale meat haribari hot pot Osaka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
@@ -104,14 +104,14 @@
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬の東京・庭園と下町の夜景めぐり",
-      "area": "東京都・浅草、谷中、清澄白河、皇居東御苑周辺",
-      "date_info": "2026年12月〜2027年2月",
-      "post_text": "冬の東京は、空気が澄んで街歩きにぴったり。浅草の夕景、谷中の路地、清澄白河のカフェ、庭園の静けさを一日で楽しめます。年末年始は休館や営業時間の変更もあるので、予定を立てる前に公式情報を確認して出かけましょう。#東京散歩 #冬の東京",
-      "source_url": "https://www.gotokyo.org/jp/story/guide/winter/index.html",
-      "source_title": "冬の東京｜東京の観光公式サイト GO TOKYO",
+      "title": "冬の奈良・ならまちと山里温泉めぐり",
+      "area": "奈良県奈良市・奈良公園、ならまち、洞川温泉周辺",
+      "date_info": "12月〜2月の冬旅におすすめ",
+      "post_text": "冬の奈良は、静かな古都を歩く季節。奈良公園やならまちをゆっくりめぐり、時間があれば洞川温泉へ。観光客の少ない寺社、熱燗、湯けむりに包まれる山里で、混雑とは違う奈良の表情を楽しめます。#奈良旅行 #冬旅",
+      "source_url": "https://www.visitnara.jp/seasons/",
+      "source_title": "Experiencing Nara Through the Seasons｜Official Nara Travel Guide",
       "pexels_queries": [
-        "Tokyo Japan winter evening Asakusa temple city street"
+        "Nara Park winter temple town Japan"
       ],
       "image_prompt": "",
       "image_paths": [

@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-10",
-      "category": "event",
-      "title": "吉野ヶ里 光の響 2026",
-      "area": "佐賀県神埼郡吉野ヶ里町・吉野ヶ里歴史公園",
-      "source_url": "https://www.yoshinogari.jp/"
-    },
-    {
-      "date": "2026-11-10",
-      "category": "destination",
-      "title": "金沢・兼六園の雪吊りと冬の城下町",
-      "area": "石川県金沢市・兼六園、金沢城公園、ひがし茶屋街",
-      "source_url": "https://www.kanazawa-kankoukyoukai.or.jp/article/detail_136.html"
-    },
-    {
-      "date": "2026-11-10",
-      "category": "event",
-      "title": "さがみ湖イルミリオン 2026-2027",
-      "area": "神奈川県相模原市緑区・さがみ湖MORI MORI",
-      "source_url": "https://www.kanagawa-kankou.or.jp/event/list"
-    },
-    {
-      "date": "2026-11-10",
-      "category": "food",
-      "title": "まんばのけんちゃん",
-      "area": "香川県・県内の郷土料理店や家庭料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
-    },
-    {
-      "date": "2026-11-10",
-      "category": "destination",
-      "title": "日光の社寺と晩秋の紅葉",
-      "area": "栃木県日光市・日光東照宮、日光二荒山神社、神橋周辺",
-      "source_url": "https://www.nikko-kankou.org/public/flowering/autumn-leaves?sort=access"
-    },
-    {
       "date": "2026-11-11",
       "category": "event",
       "title": "見浜園灯ろうまつり2026",
@@ -1259,6 +1224,41 @@
       "title": "冬の東京・庭園と下町の夜景めぐり",
       "area": "東京都・浅草、谷中、清澄白河、皇居東御苑周辺",
       "source_url": "https://www.gotokyo.org/jp/story/guide/winter/index.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "event",
+      "title": "本州最南端の火まつり",
+      "area": "和歌山県東牟婁郡串本町・潮岬望楼の芝",
+      "source_url": "https://www.wakayama-kanko.or.jp/events/detail_4058.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "destination",
+      "title": "沖縄・慶良間諸島のホエールウォッチング",
+      "area": "沖縄県・那覇市、座間味島、渡嘉敷島周辺",
+      "source_url": "https://visitokinawajapan.com/travel-inspiration/whale-watching-in-okinawa/"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "event",
+      "title": "秋田の小正月「雪ざくら＊かくのだて」",
+      "area": "秋田県仙北市・角館武家屋敷ポケットパーク、JR角館駅前ほか",
+      "source_url": "https://tazawako-kakunodate.com/events/14847/"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "food",
+      "title": "鯨のハリハリ鍋",
+      "area": "大阪府・大阪市など関西の郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "destination",
+      "title": "冬の奈良・ならまちと山里温泉めぐり",
+      "area": "奈良県奈良市・奈良公園、ならまち、洞川温泉周辺",
+      "source_url": "https://www.visitnara.jp/seasons/"
     }
   ]
 }
