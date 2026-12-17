@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-11",
-      "category": "event",
-      "title": "見浜園灯ろうまつり2026",
-      "area": "千葉県千葉市・県立幕張海浜公園 見浜園",
-      "source_url": "https://www.seibu-la.co.jp/makuhari/event/202610141205309405.html"
-    },
-    {
-      "date": "2026-11-11",
-      "category": "destination",
-      "title": "大内宿の雪景色と茅葺き街道",
-      "area": "福島県南会津郡下郷町・大内宿",
-      "source_url": "https://www.ouchi-juku.com/"
-    },
-    {
-      "date": "2026-11-11",
-      "category": "event",
-      "title": "ヨルノヨ2026",
-      "area": "神奈川県横浜市・横浜都心臨海部",
-      "source_url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9092"
-    },
-    {
-      "date": "2026-11-11",
-      "category": "food",
-      "title": "氷見の寒ぶり",
-      "area": "富山県氷見市・氷見漁港周辺の飲食店",
-      "source_url": "https://visit-toyama-japan.com/en/travel-inspiration/toyama-gourmet"
-    },
-    {
-      "date": "2026-11-11",
-      "category": "destination",
-      "title": "八甲田の雪景色と酸ヶ湯温泉",
-      "area": "青森県青森市・八甲田山、酸ヶ湯温泉",
-      "source_url": "https://www.ana.co.jp/ja/in/japan-travel-planner/traditional-culture/japan-snow-guide/"
-    },
-    {
       "date": "2026-11-12",
       "category": "event",
       "title": "善光寺表参道イルミネーション",
@@ -1259,6 +1224,41 @@
       "title": "冬の奈良・ならまちと山里温泉めぐり",
       "area": "奈良県奈良市・奈良公園、ならまち、洞川温泉周辺",
       "source_url": "https://www.visitnara.jp/seasons/"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "event",
+      "title": "節季市（チンコロ市）",
+      "area": "新潟県十日町市・諏訪町通り周辺",
+      "source_url": "https://niigata-kankou.or.jp/spot/detail_2089.html"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "destination",
+      "title": "気仙沼の気嵐と冬の海鮮旅",
+      "area": "宮城県気仙沼市・気仙沼湾、内湾エリア",
+      "source_url": "https://kesennuma-kanko.jp/winter2026/"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "event",
+      "title": "妙高大煙火須弥山まつり",
+      "area": "新潟県妙高市・妙高高原周辺",
+      "source_url": "https://niigata-kankou.or.jp/event/detail_45262.html"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "food",
+      "title": "丹波篠山のぼたん鍋",
+      "area": "兵庫県丹波篠山市・市内の郷土料理店",
+      "source_url": "https://tourism.sasayama.jp/kyoudoryouri/"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "destination",
+      "title": "冬の阿蘇・内牧温泉と草原の旅",
+      "area": "熊本県阿蘇市・内牧温泉、阿蘇五岳周辺",
+      "source_url": "https://kumamoto.guide/document/pdf/04houkoku_20250624.pdf"
     }
   ]
 }

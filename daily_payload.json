@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "本州最南端の火まつり",
-      "area": "和歌山県東牟婁郡串本町・潮岬望楼の芝",
-      "date_info": "2027年1月16日（土）",
-      "post_text": "潮岬の広大な芝生に火矢が放たれ、炎が一気に広がる「本州最南端の火まつり」。串本節や地元グルメも楽しめます。開催は2027年1月16日（土）。冬の和歌山で、春を呼ぶ火の絶景を。#和歌山旅行 #火まつり",
-      "source_url": "https://www.wakayama-kanko.or.jp/events/detail_4058.html",
-      "source_title": "本州最南端の火まつり｜和歌山県公式観光サイト",
+      "title": "節季市（チンコロ市）",
+      "area": "新潟県十日町市・諏訪町通り周辺",
+      "date_info": "2027年1月10日（日）・1月17日（日）",
+      "post_text": "米どころ・十日町の冬の風物詩「節季市」。小さな土人形“チンコロ”や手づくりの縁起物が並びます。雪国の町を歩きながら、ここでしか出会えない素朴な冬の彩りを探してみては。2027年1月10日・17日開催。#新潟旅行 #冬旅",
+      "source_url": "https://niigata-kankou.or.jp/spot/detail_2089.html",
+      "source_title": "節季市（チンコロ市）｜にいがた観光ナビ",
       "pexels_queries": [
-        "Honshu Southernmost Fire Festival Kushimoto Wakayama Japan"
+        "Tokamachi Niigata Japan winter traditional market snow"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-16/upcoming_event_1_1.png"
+        "generated_media/2026-12-17/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-16/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-17/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-16/upcoming_event_1_1.png",
-      "generated_date": "2026-12-16"
+      "image_path": "generated_media/2026-12-17/upcoming_event_1_1.png",
+      "generated_date": "2026-12-17"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "沖縄・慶良間諸島のホエールウォッチング",
-      "area": "沖縄県・那覇市、座間味島、渡嘉敷島周辺",
-      "date_info": "12月〜3月が観察シーズン",
-      "post_text": "冬の沖縄は、ザトウクジラに出会う旅へ。1〜3月、慶良間諸島周辺では親子のクジラや豪快なブリーチングを狙えます。暖かな海風を感じながら、夏とは違う沖縄の野生に会いに行きませんか。#沖縄旅行 #ホエールウォッチング",
-      "source_url": "https://visitokinawajapan.com/travel-inspiration/whale-watching-in-okinawa/",
-      "source_title": "Your Guide to Whale Watching in Okinawa｜VISIT OKINAWA JAPAN",
+      "title": "気仙沼の気嵐と冬の海鮮旅",
+      "area": "宮城県気仙沼市・気仙沼湾、内湾エリア",
+      "date_info": "冬季（2026年12月〜2027年2月）",
+      "post_text": "冷え込む朝、海面から立ち上る幻想的な「気嵐」を見に気仙沼へ。牡蠣、メカジキ、フカヒレなど冬の海の幸も充実し、港町ならではの朝時間を楽しめます。寒い季節だからこそ訪れたい、三陸の冬旅です。#気仙沼 #宮城旅行",
+      "source_url": "https://kesennuma-kanko.jp/winter2026/",
+      "source_title": "気仙沼 冬特集2026｜気仙沼さ来てけらいん",
       "pexels_queries": [
-        "whale watching Zamami Island Okinawa Japan"
+        "Kesennuma Miyagi Japan winter fishing port sea mist"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-16/destination_1_1.png"
+        "generated_media/2026-12-17/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-16/destination_1_1.png"
+          "path": "generated_media/2026-12-17/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-16/destination_1_1.png",
-      "generated_date": "2026-12-16"
+      "image_path": "generated_media/2026-12-17/destination_1_1.png",
+      "generated_date": "2026-12-17"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "秋田の小正月「雪ざくら＊かくのだて」",
-      "area": "秋田県仙北市・角館武家屋敷ポケットパーク、JR角館駅前ほか",
-      "date_info": "2027年2月14日（日）",
-      "post_text": "雪国の小正月を、角館で体験。2027年2月14日（日）は「雪ざくら＊かくのだて」と火振りかまくらが開催されます。雪景色の武家屋敷や伝統行事をめぐり、秋田ならではの冬に出会う一日を。#秋田旅行 #角館",
-      "source_url": "https://tazawako-kakunodate.com/events/14847/",
-      "source_title": "秋田の小正月「雪ざくら＊かくのだて」2027｜田沢湖・角館観光協会",
+      "title": "妙高大煙火須弥山まつり",
+      "area": "新潟県妙高市・妙高高原周辺",
+      "date_info": "2027年1月23日（土）",
+      "post_text": "雪深い妙高の夜空を彩る「妙高大煙火須弥山まつり」。白銀の山々を背景に打ち上がる冬花火は、夏とは違う凛とした美しさが魅力です。温泉や雪景色と合わせて、妙高ならではの冬の夜を楽しみませんか。2027年1月23日開催。#妙高 #冬花火",
+      "source_url": "https://niigata-kankou.or.jp/event/detail_45262.html",
+      "source_title": "妙高大煙火須弥山まつり｜にいがた観光ナビ",
       "pexels_queries": [
-        "Kakunodate snow festival Akita Japan"
+        "Myoko Niigata Japan winter fireworks snow mountains"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-16/upcoming_event_2_1.png"
+        "generated_media/2026-12-17/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-16/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-17/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-16/upcoming_event_2_1.png",
-      "generated_date": "2026-12-16"
+      "image_path": "generated_media/2026-12-17/upcoming_event_2_1.png",
+      "generated_date": "2026-12-17"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "鯨のハリハリ鍋",
-      "area": "大阪府・大阪市など関西の郷土料理店",
-      "date_info": "冬に食べたい郷土料理",
-      "post_text": "大阪の冬に味わいたい、鯨のハリハリ鍋。鯨肉と水菜をだしで煮る、関西らしい鍋料理です。水菜のシャキシャキ感と鯨の力強い旨みを、湯気ごと楽しみたい一品。寒い日の大阪旅にぜひ。#大阪グルメ #郷土料理",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html",
-      "source_title": "冬の郷土料理｜農林水産省「うちの郷土料理」",
+      "title": "丹波篠山のぼたん鍋",
+      "area": "兵庫県丹波篠山市・市内の郷土料理店",
+      "date_info": "旬の時期：11月〜3月頃",
+      "post_text": "寒い季節の丹波篠山で味わいたい、名物ぼたん鍋。猪肉を味噌仕立てのだしで煮込む、山里ならではの滋味深い一品です。冬の城下町散策と合わせて、体の芯から温まる郷土料理をどうぞ。#丹波篠山 #郷土料理",
+      "source_url": "https://tourism.sasayama.jp/kyoudoryouri/",
+      "source_title": "地元で愛される丹波篠山の郷土料理｜ぐるり！丹波篠山",
       "pexels_queries": [
-        "whale meat haribari hot pot Osaka Japan"
+        "Tamba Sasayama Hyogo Japan wild boar hot pot"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-16/local_food_1_1.png"
+        "generated_media/2026-12-17/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-16/local_food_1_1.png"
+          "path": "generated_media/2026-12-17/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-16/local_food_1_1.png",
-      "generated_date": "2026-12-16"
+      "image_path": "generated_media/2026-12-17/local_food_1_1.png",
+      "generated_date": "2026-12-17"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬の奈良・ならまちと山里温泉めぐり",
-      "area": "奈良県奈良市・奈良公園、ならまち、洞川温泉周辺",
-      "date_info": "12月〜2月の冬旅におすすめ",
-      "post_text": "冬の奈良は、静かな古都を歩く季節。奈良公園やならまちをゆっくりめぐり、時間があれば洞川温泉へ。観光客の少ない寺社、熱燗、湯けむりに包まれる山里で、混雑とは違う奈良の表情を楽しめます。#奈良旅行 #冬旅",
-      "source_url": "https://www.visitnara.jp/seasons/",
-      "source_title": "Experiencing Nara Through the Seasons｜Official Nara Travel Guide",
+      "title": "冬の阿蘇・内牧温泉と草原の旅",
+      "area": "熊本県阿蘇市・内牧温泉、阿蘇五岳周辺",
+      "date_info": "冬季（12月〜2月）",
+      "post_text": "澄んだ空気の冬こそ、阿蘇の雄大な景色に会いに行きたい。内牧温泉の町湯をめぐり、湯けむりに包まれながら、草原と五岳を眺めるひとときを。冷えた体には、阿蘇の高菜めしやだご汁もよく合います。#阿蘇旅行 #温泉旅",
+      "source_url": "https://kumamoto.guide/document/pdf/04houkoku_20250624.pdf",
+      "source_title": "くまもっと旅行社。冬の阿蘇でぽかぽか。内牧温泉で町湯めぐりを",
       "pexels_queries": [
-        "Nara Park winter temple town Japan"
+        "Aso Kumamoto Japan winter mountains hot spring town"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-16/destination_2_1.png"
+        "generated_media/2026-12-17/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-16/destination_2_1.png"
+          "path": "generated_media/2026-12-17/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-16/destination_2_1.png",
-      "generated_date": "2026-12-16"
+      "image_path": "generated_media/2026-12-17/destination_2_1.png",
+      "generated_date": "2026-12-17"
     }
   ]
 }
