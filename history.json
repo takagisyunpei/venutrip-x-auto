@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-12",
-      "category": "event",
-      "title": "善光寺表参道イルミネーション",
-      "area": "長野県長野市・長野駅前から善光寺表参道周辺",
-      "source_url": "https://db.go-nagano.net/topics_detail11/id%3D23125"
-    },
-    {
-      "date": "2026-11-12",
-      "category": "destination",
-      "title": "南紀熊野ジオパークと那智の滝",
-      "area": "和歌山県東牟婁郡那智勝浦町・那智山、熊野エリア",
-      "source_url": "https://visitwakayama.jp/lsc/upfile/pamphlet/0000/0168/168_201_file.pdf"
-    },
-    {
-      "date": "2026-11-12",
-      "category": "event",
-      "title": "KOKURA CHRISTMAS MARKET&CASTLE 2026",
-      "area": "福岡県北九州市・紫川親水広場、小倉城周辺",
-      "source_url": "https://www.crossroadfukuoka.jp/feature/advent"
-    },
-    {
-      "date": "2026-11-12",
-      "category": "food",
-      "title": "ひっつみ",
-      "area": "岩手県北部・盛岡市、二戸市、八幡平市など",
-      "source_url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine1_3.html"
-    },
-    {
-      "date": "2026-11-12",
-      "category": "destination",
-      "title": "阿蘇くじゅうの冬景色と温泉めぐり",
-      "area": "熊本県阿蘇市・阿蘇五岳、内牧温泉周辺",
-      "source_url": "https://kumamoto.guide/"
-    },
-    {
       "date": "2026-11-13",
       "category": "event",
       "title": "光のページェント TWINKLE JOYO 2026",
@@ -1259,6 +1224,41 @@
       "title": "冬の阿蘇・内牧温泉と草原の旅",
       "area": "熊本県阿蘇市・内牧温泉、阿蘇五岳周辺",
       "source_url": "https://kumamoto.guide/document/pdf/04houkoku_20250624.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "event",
+      "title": "冬の津山まなびの鉄道館「ヒカリノテツドウカン」",
+      "area": "岡山県津山市・津山まなびの鉄道館",
+      "source_url": "https://www.okayama-kanko.jp/feature/detail_1896.html"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "destination",
+      "title": "流氷のオホーツク・知床冬旅",
+      "area": "北海道網走市・斜里町・知床ウトロ温泉周辺",
+      "source_url": "https://www.visit-hokkaido.jp/plan/detail_22.html"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "event",
+      "title": "松を寿く 徳川園のお正月",
+      "area": "愛知県名古屋市東区・徳川園",
+      "source_url": "https://aichinow.pref.aichi.jp/features/detail/132/"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "food",
+      "title": "あんもち雑煮",
+      "area": "香川県高松市・香川県内の郷土料理店",
+      "source_url": "https://www.my-kagawa.jp/gourmet/feature/gourmet/taste"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "destination",
+      "title": "冬の阿蘇・白銀の草千里と雲海めぐり",
+      "area": "熊本県阿蘇市・草千里ヶ浜、大観峰、阿蘇神社周辺",
+      "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/7d3a7357-db9c-4a1c-aae0-223514e78609"
     }
   ]
 }

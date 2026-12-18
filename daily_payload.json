@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "節季市（チンコロ市）",
-      "area": "新潟県十日町市・諏訪町通り周辺",
-      "date_info": "2027年1月10日（日）・1月17日（日）",
-      "post_text": "米どころ・十日町の冬の風物詩「節季市」。小さな土人形“チンコロ”や手づくりの縁起物が並びます。雪国の町を歩きながら、ここでしか出会えない素朴な冬の彩りを探してみては。2027年1月10日・17日開催。#新潟旅行 #冬旅",
-      "source_url": "https://niigata-kankou.or.jp/spot/detail_2089.html",
-      "source_title": "節季市（チンコロ市）｜にいがた観光ナビ",
+      "title": "冬の津山まなびの鉄道館「ヒカリノテツドウカン」",
+      "area": "岡山県津山市・津山まなびの鉄道館",
+      "date_info": "2026年12月18日（金）〜20日（日）9:00〜19:30",
+      "post_text": "鉄道ファン必見の冬景色。津山まなびの鉄道館で、貴重な扇形機関車庫や車両が光に包まれる「ヒカリノテツドウカン」を開催。津山横野和紙のランプシェードも彩りを添えます。開催は2026年12月18日〜20日。#岡山旅行 #冬イベント",
+      "source_url": "https://www.okayama-kanko.jp/feature/detail_1896.html",
+      "source_title": "2026-2027 秋から冬へ、光と紅葉を楽しむ津山旅｜岡山観光WEB",
       "pexels_queries": [
-        "Tokamachi Niigata Japan winter traditional market snow"
+        "Tsuyama Manabi Railway Museum illuminated train depot Okayama Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-17/upcoming_event_1_1.png"
+        "generated_media/2026-12-18/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-17/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-18/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-17/upcoming_event_1_1.png",
-      "generated_date": "2026-12-17"
+      "image_path": "generated_media/2026-12-18/upcoming_event_1_1.png",
+      "generated_date": "2026-12-18"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "気仙沼の気嵐と冬の海鮮旅",
-      "area": "宮城県気仙沼市・気仙沼湾、内湾エリア",
-      "date_info": "冬季（2026年12月〜2027年2月）",
-      "post_text": "冷え込む朝、海面から立ち上る幻想的な「気嵐」を見に気仙沼へ。牡蠣、メカジキ、フカヒレなど冬の海の幸も充実し、港町ならではの朝時間を楽しめます。寒い季節だからこそ訪れたい、三陸の冬旅です。#気仙沼 #宮城旅行",
-      "source_url": "https://kesennuma-kanko.jp/winter2026/",
-      "source_title": "気仙沼 冬特集2026｜気仙沼さ来てけらいん",
+      "title": "流氷のオホーツク・知床冬旅",
+      "area": "北海道網走市・斜里町・知床ウトロ温泉周辺",
+      "date_info": "流氷シーズンの目安：1月下旬〜3月頃",
+      "post_text": "冬の北海道でしか出会えない、白い海へ。網走の流氷観光と知床の雪景色、ウトロ温泉をめぐるオホーツク旅は、厳冬期ならではの特別感たっぷり。流氷の上を歩く体験や新鮮な海の幸も楽しめます。#北海道旅行 #知床",
+      "source_url": "https://www.visit-hokkaido.jp/plan/detail_22.html",
+      "source_title": "女満別空港IN＆OUT／2泊3日 流氷の上を歩く！オホーツク・知床旅｜HOKKAIDO LOVE!",
       "pexels_queries": [
-        "Kesennuma Miyagi Japan winter fishing port sea mist"
+        "Shiretoko drift ice sea winter Hokkaido Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-17/destination_1_1.png"
+        "generated_media/2026-12-18/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-17/destination_1_1.png"
+          "path": "generated_media/2026-12-18/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-17/destination_1_1.png",
-      "generated_date": "2026-12-17"
+      "image_path": "generated_media/2026-12-18/destination_1_1.png",
+      "generated_date": "2026-12-18"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "妙高大煙火須弥山まつり",
-      "area": "新潟県妙高市・妙高高原周辺",
-      "date_info": "2027年1月23日（土）",
-      "post_text": "雪深い妙高の夜空を彩る「妙高大煙火須弥山まつり」。白銀の山々を背景に打ち上がる冬花火は、夏とは違う凛とした美しさが魅力です。温泉や雪景色と合わせて、妙高ならではの冬の夜を楽しみませんか。2027年1月23日開催。#妙高 #冬花火",
-      "source_url": "https://niigata-kankou.or.jp/event/detail_45262.html",
-      "source_title": "妙高大煙火須弥山まつり｜にいがた観光ナビ",
+      "title": "松を寿く 徳川園のお正月",
+      "area": "愛知県名古屋市東区・徳川園",
+      "date_info": "2026年12月13日（日）〜2027年1月11日（月・祝）※12月29日〜1月1日は休園",
+      "post_text": "新春の名古屋で、冬牡丹と日本庭園を楽しむ。徳川園の恒例行事「松を寿く 徳川園のお正月」では、黒門の松飾りや射初め式、わら囲いの冬牡丹が見どころです。開催は2026年12月13日〜2027年1月11日。#名古屋旅行 #お正月",
+      "source_url": "https://aichinow.pref.aichi.jp/features/detail/132/",
+      "source_title": "愛知の年末年始イベント特集2026-2027｜Aichi Now",
       "pexels_queries": [
-        "Myoko Niigata Japan winter fireworks snow mountains"
+        "Tokugawa Garden winter peonies Nagoya Aichi Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-17/upcoming_event_2_1.png"
+        "generated_media/2026-12-18/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-17/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-18/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-17/upcoming_event_2_1.png",
-      "generated_date": "2026-12-17"
+      "image_path": "generated_media/2026-12-18/upcoming_event_2_1.png",
+      "generated_date": "2026-12-18"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "丹波篠山のぼたん鍋",
-      "area": "兵庫県丹波篠山市・市内の郷土料理店",
-      "date_info": "旬の時期：11月〜3月頃",
-      "post_text": "寒い季節の丹波篠山で味わいたい、名物ぼたん鍋。猪肉を味噌仕立てのだしで煮込む、山里ならではの滋味深い一品です。冬の城下町散策と合わせて、体の芯から温まる郷土料理をどうぞ。#丹波篠山 #郷土料理",
-      "source_url": "https://tourism.sasayama.jp/kyoudoryouri/",
-      "source_title": "地元で愛される丹波篠山の郷土料理｜ぐるり！丹波篠山",
+      "title": "あんもち雑煮",
+      "area": "香川県高松市・香川県内の郷土料理店",
+      "date_info": "冬・正月の郷土料理",
+      "post_text": "香川のお正月に欠かせない「あんもち雑煮」。いりこだしの白味噌汁に、甘いあん入り丸餅を合わせる uniqueな一杯です。白味噌のコクと餡の甘さが意外にも好相性。香川を訪れたら、冬だけの郷土の味をぜひ。#香川旅行 #郷土料理",
+      "source_url": "https://www.my-kagawa.jp/gourmet/feature/gourmet/taste",
+      "source_title": "受け継がれる郷土の味覚｜うどん県旅ネット",
       "pexels_queries": [
-        "Tamba Sasayama Hyogo Japan wild boar hot pot"
+        "Anもち雑煮 white miso soup sweet red bean mochi Takamatsu Kagawa Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-17/local_food_1_1.png"
+        "generated_media/2026-12-18/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-17/local_food_1_1.png"
+          "path": "generated_media/2026-12-18/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-17/local_food_1_1.png",
-      "generated_date": "2026-12-17"
+      "image_path": "generated_media/2026-12-18/local_food_1_1.png",
+      "generated_date": "2026-12-18"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬の阿蘇・内牧温泉と草原の旅",
-      "area": "熊本県阿蘇市・内牧温泉、阿蘇五岳周辺",
-      "date_info": "冬季（12月〜2月）",
-      "post_text": "澄んだ空気の冬こそ、阿蘇の雄大な景色に会いに行きたい。内牧温泉の町湯をめぐり、湯けむりに包まれながら、草原と五岳を眺めるひとときを。冷えた体には、阿蘇の高菜めしやだご汁もよく合います。#阿蘇旅行 #温泉旅",
-      "source_url": "https://kumamoto.guide/document/pdf/04houkoku_20250624.pdf",
-      "source_title": "くまもっと旅行社。冬の阿蘇でぽかぽか。内牧温泉で町湯めぐりを",
+      "title": "冬の阿蘇・白銀の草千里と雲海めぐり",
+      "area": "熊本県阿蘇市・草千里ヶ浜、大観峰、阿蘇神社周辺",
+      "date_info": "冬季、特に晴れた早朝がおすすめ",
+      "post_text": "冬の阿蘇は、草原が白銀に染まり、早朝には雲海に浮かぶ阿蘇五岳を望めることも。草千里ヶ浜の雪景色、大観峰の大パノラマ、阿蘇神社への参拝を組み合わせれば、静かな冬の絶景旅になります。#熊本旅行 #阿蘇",
+      "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/7d3a7357-db9c-4a1c-aae0-223514e78609",
+      "source_title": "大観峰展望ルート｜くまもっと旅スポ",
       "pexels_queries": [
-        "Aso Kumamoto Japan winter mountains hot spring town"
+        "Kusasenrigahama snow winter Aso Kumamoto Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-17/destination_2_1.png"
+        "generated_media/2026-12-18/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-17/destination_2_1.png"
+          "path": "generated_media/2026-12-18/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-17/destination_2_1.png",
-      "generated_date": "2026-12-17"
+      "image_path": "generated_media/2026-12-18/destination_2_1.png",
+      "generated_date": "2026-12-18"
     }
   ]
 }
