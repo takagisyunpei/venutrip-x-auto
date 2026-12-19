@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "第32回神戸ルミナリエ",
-      "area": "兵庫県神戸市・メリケンパーク、東遊園地、旧居留地",
-      "date_info": "2027年1月29日（金）〜2月7日（日）",
-      "post_text": "港町・神戸を光で彩る「神戸ルミナリエ」。2027年はメリケンパーク、東遊園地、旧居留地を舞台に開催されます。冬の夜、祈りと希望を託した光の回廊を歩いてみませんか。1月29日〜2月7日開催。#神戸ルミナリエ #神戸旅行",
-      "source_url": "https://www.city.kobe.lg.jp/a64051/850149924402.html",
-      "source_title": "神戸市：第32回神戸ルミナリエ 開催概要と作品テーマが決定！",
+      "title": "湯西川温泉 かまくら祭",
+      "area": "栃木県日光市・湯西川温泉 沢口河川敷会場、平家の里",
+      "date_info": "2027年1月29日（金）〜2月28日（日）",
+      "post_text": "雪深い湯西川温泉に、小さなかまくらの灯りがともる冬の風物詩。17:30〜21:00に広がる幻想的な雪景色は、温泉街の散策と一緒に楽しみたい。開催は2027年1月29日〜2月28日。#湯西川温泉 #冬旅",
+      "source_url": "https://www.nikko-kankou.org/event/list?sort=update",
+      "source_title": "日光旅ナビ｜湯西川温泉 かまくら祭",
       "pexels_queries": [
-        "Kobe Luminarie winter lights Meriken Park Kobe Japan"
+        "Yunishigawa Onsen Nikko Tochigi Japan winter snow lanterns"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-19/upcoming_event_1_1.png"
+        "generated_media/2026-12-20/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-19/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-20/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-19/upcoming_event_1_1.png",
-      "generated_date": "2026-12-19"
+      "image_path": "generated_media/2026-12-20/upcoming_event_1_1.png",
+      "generated_date": "2026-12-20"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "沖縄・冬のホエールウォッチング旅",
-      "area": "沖縄県・那覇市、慶良間諸島、沖縄本島海域",
-      "date_info": "ホエールウォッチングのシーズン：12月下旬〜4月上旬",
-      "post_text": "冬の沖縄で出会いたい、ザトウクジラのダイナミックな姿。12月下旬〜4月上旬は沖縄本島周辺や慶良間諸島にクジラが訪れる季節です。海の青さと潮風を感じる、冬ならではの沖縄旅へ。#沖縄旅行 #ホエールウォッチング",
-      "source_url": "https://www.okinawastory.jp/spot/600011640",
-      "source_title": "ホエールウォッチング（12月下旬〜4月上旬）｜おきなわ物語",
+      "title": "城崎温泉の雪見外湯めぐり",
+      "area": "兵庫県豊岡市・城崎温泉街",
+      "date_info": "冬季（2026年12月〜2027年2月）",
+      "post_text": "柳並木と石橋が続く城崎温泉は、雪の日にこそ歩きたい温泉街。外湯めぐりで体を温め、湯上がりに浴衣でそぞろ歩き。冬の日本らしい情緒を気軽に味わえる旅先です。#城崎温泉 #兵庫旅行",
+      "source_url": "https://kinosaki-spa.gr.jp/",
+      "source_title": "城崎温泉観光協会 公式サイト",
       "pexels_queries": [
-        "humpback whale Kerama Islands Okinawa Japan ocean"
+        "Kinosaki Onsen Toyooka Hyogo Japan snowy street traditional ryokan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-19/destination_1_1.png"
+        "generated_media/2026-12-20/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-19/destination_1_1.png"
+          "path": "generated_media/2026-12-20/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-19/destination_1_1.png",
-      "generated_date": "2026-12-19"
+      "image_path": "generated_media/2026-12-20/destination_1_1.png",
+      "generated_date": "2026-12-20"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "第37回 河津桜まつり",
-      "area": "静岡県賀茂郡河津町・河津川沿い、河津桜観光交流館周辺",
-      "date_info": "2027年2月6日（土）〜3月7日（日）",
-      "post_text": "ひと足早い春を探しに、伊豆・河津町へ。河津川沿いを濃いピンクの河津桜が彩る「河津桜まつり」が、2027年2月6日〜3月7日に開催されます。温泉と早咲きの桜を楽しむ週末旅に。#河津桜 #伊豆旅行",
-      "source_url": "https://kawazuzakura.jp/%E6%B2%B3%E6%B4%A5%E6%A1%9C%E3%81%BE%E3%81%A4%E3%82%8A%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88/",
-      "source_title": "河津桜まつり公式サイト｜第37回 河津桜まつり",
+      "title": "上田氷灯ろう夢まつり",
+      "area": "長野県上田市・別所温泉 北向観音堂周辺",
+      "date_info": "2027年2月6日（土）〜2月11日（木・祝）18:00〜21:00",
+      "post_text": "別所温泉の夜を、氷灯ろうとライトアップが静かに彩る「上田氷灯ろう夢まつり」。温泉街の参道を歩きながら、冬ならではの光景に出会えます。開催は2027年2月6日〜11日。#上田氷灯ろう夢まつり #別所温泉",
+      "source_url": "https://ueda-kanko.or.jp/event",
+      "source_title": "信州上田観光協会｜第8回 上田氷灯ろう夢まつり",
       "pexels_queries": [
-        "Kawazu cherry blossoms Kawazu River Shizuoka Japan"
+        "Bessho Onsen Ueda Nagano Japan winter ice lantern festival night"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-19/upcoming_event_2_1.png"
+        "generated_media/2026-12-20/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-19/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-20/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-19/upcoming_event_2_1.png",
-      "generated_date": "2026-12-19"
+      "image_path": "generated_media/2026-12-20/upcoming_event_2_1.png",
+      "generated_date": "2026-12-20"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "がめ煮",
-      "area": "福岡県・福岡市、筑前地方の郷土料理店",
-      "date_info": "冬の家庭料理・正月料理として親しまれる福岡の郷土料理",
-      "post_text": "福岡の食卓で受け継がれてきた「がめ煮」。鶏肉やごぼう、れんこんなど具材を炒めて煮込む、筑前地方の具だくさんの煮物です。博多の街歩きでは、郷土料理店で滋味深い一皿を味わってみて。#福岡グルメ #郷土料理",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/gameni_gukuoka.html",
-      "source_title": "がめ煮 福岡県｜うちの郷土料理：農林水産省",
+      "title": "しっぽくうどん",
+      "area": "香川県・県内のうどん店",
+      "date_info": "秋〜冬（特に12月〜2月）",
+      "post_text": "香川の冬に食べたい「しっぽくうどん」。大根やにんじん、油揚げなどを煮干しだしで煮込み、もちもちのうどんにたっぷりかける郷土料理です。具だくさんの一杯で、体の芯から温まります。#香川グルメ #しっぽくうどん",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/sippoku_udon_kagawa.html",
+      "source_title": "農林水産省｜うちの郷土料理 しっぽくうどん 香川県",
       "pexels_queries": [
-        "Gameni chicken vegetable stew Fukuoka Japan traditional food"
+        "Shippoku udon Kagawa Japan winter local noodle dish vegetables"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-19/local_food_1_1.png"
+        "generated_media/2026-12-20/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-19/local_food_1_1.png"
+          "path": "generated_media/2026-12-20/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-19/local_food_1_1.png",
-      "generated_date": "2026-12-19"
+      "image_path": "generated_media/2026-12-20/local_food_1_1.png",
+      "generated_date": "2026-12-20"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "雪の白川郷と合掌造りの冬景色",
-      "area": "岐阜県大野郡白川村・白川郷合掌造り集落",
-      "date_info": "雪景色の見頃：12月下旬〜3月上旬",
-      "post_text": "白く染まる山々と合掌造りの家々。白川郷は12月下旬〜3月上旬に雪景色が広がり、冬ならではの幻想的な風景に出会えます。温かい服装と滑りにくい靴を準備して、雪国の原風景を歩きたい季節です。#白川郷 #冬旅",
-      "source_url": "https://www.vill.shirakawa.lg.jp/1195.htm",
-      "source_title": "歳時記冬／白川郷｜白川村役場",
+      "title": "冬の松江・宍道湖夕景と城下町",
+      "area": "島根県松江市・松江城、堀川、宍道湖周辺",
+      "date_info": "冬季（2026年12月〜2027年2月）",
+      "post_text": "空気が澄む冬は、松江の城下町歩きにぴったり。松江城や堀川をめぐったあとは、宍道湖の夕日を眺める時間を。静かな水辺の風景と温かいしじみ料理で、山陰らしい冬旅を楽しめます。#松江旅行 #島根旅",
+      "source_url": "https://www.visit-matsue.com/",
+      "source_title": "松江観光協会｜VISIT MATSUE",
       "pexels_queries": [
-        "snowy Shirakawa-go gassho village Gifu Japan winter"
+        "Matsue Castle Lake Shinji Shimane Japan winter sunset cityscape"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-19/destination_2_1.png"
+        "generated_media/2026-12-20/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-19/destination_2_1.png"
+          "path": "generated_media/2026-12-20/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-19/destination_2_1.png",
-      "generated_date": "2026-12-19"
+      "image_path": "generated_media/2026-12-20/destination_2_1.png",
+      "generated_date": "2026-12-20"
     }
   ]
 }
