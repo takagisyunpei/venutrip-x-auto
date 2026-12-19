@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-13",
-      "category": "event",
-      "title": "光のページェント TWINKLE JOYO 2026",
-      "area": "京都府城陽市・城陽市総合運動公園（鴻ノ巣山運動公園）",
-      "source_url": "https://www.pref.kyoto.jp/kyotoyamashirokanko/event/r8december.html"
-    },
-    {
-      "date": "2026-11-13",
-      "category": "destination",
-      "title": "雪の奥入瀬渓流と十和田湖の冬景色",
-      "area": "青森県十和田市・奥入瀬渓流、十和田湖",
-      "source_url": "https://aomori-tourism.com/aomori-hakodate-spot/detail_9464.html"
-    },
-    {
-      "date": "2026-11-13",
-      "category": "event",
-      "title": "一宮イルミネーション2026",
-      "area": "愛知県一宮市・JR尾張一宮駅、名鉄一宮駅周辺",
-      "source_url": "https://www.aichinow.pref.aichi.jp/events/calendar/2027-01-01/"
-    },
-    {
-      "date": "2026-11-13",
-      "category": "food",
-      "title": "いしる煮",
-      "area": "石川県能登地域・能登の郷土料理店",
-      "source_url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/cuisine/cuisine3_3.html"
-    },
-    {
-      "date": "2026-11-13",
-      "category": "destination",
-      "title": "白川郷の雪景色と合掌造り集落",
-      "area": "岐阜県大野郡白川村・荻町合掌造り集落",
-      "source_url": "https://shirakawa-go.gr.jp/highlights/"
-    },
-    {
       "date": "2026-11-14",
       "category": "event",
       "title": "国宝松本城氷彫フェスティバル2027",
@@ -1259,6 +1224,41 @@
       "title": "冬の阿蘇・白銀の草千里と雲海めぐり",
       "area": "熊本県阿蘇市・草千里ヶ浜、大観峰、阿蘇神社周辺",
       "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/7d3a7357-db9c-4a1c-aae0-223514e78609"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "event",
+      "title": "第32回神戸ルミナリエ",
+      "area": "兵庫県神戸市・メリケンパーク、東遊園地、旧居留地",
+      "source_url": "https://www.city.kobe.lg.jp/a64051/850149924402.html"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "destination",
+      "title": "沖縄・冬のホエールウォッチング旅",
+      "area": "沖縄県・那覇市、慶良間諸島、沖縄本島海域",
+      "source_url": "https://www.okinawastory.jp/spot/600011640"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "event",
+      "title": "第37回 河津桜まつり",
+      "area": "静岡県賀茂郡河津町・河津川沿い、河津桜観光交流館周辺",
+      "source_url": "https://kawazuzakura.jp/%E6%B2%B3%E6%B4%A5%E6%A1%9C%E3%81%BE%E3%81%A4%E3%82%8A%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88/"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "food",
+      "title": "がめ煮",
+      "area": "福岡県・福岡市、筑前地方の郷土料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/gameni_gukuoka.html"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "destination",
+      "title": "雪の白川郷と合掌造りの冬景色",
+      "area": "岐阜県大野郡白川村・白川郷合掌造り集落",
+      "source_url": "https://www.vill.shirakawa.lg.jp/1195.htm"
     }
   ]
 }

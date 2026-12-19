@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "冬の津山まなびの鉄道館「ヒカリノテツドウカン」",
-      "area": "岡山県津山市・津山まなびの鉄道館",
-      "date_info": "2026年12月18日（金）〜20日（日）9:00〜19:30",
-      "post_text": "鉄道ファン必見の冬景色。津山まなびの鉄道館で、貴重な扇形機関車庫や車両が光に包まれる「ヒカリノテツドウカン」を開催。津山横野和紙のランプシェードも彩りを添えます。開催は2026年12月18日〜20日。#岡山旅行 #冬イベント",
-      "source_url": "https://www.okayama-kanko.jp/feature/detail_1896.html",
-      "source_title": "2026-2027 秋から冬へ、光と紅葉を楽しむ津山旅｜岡山観光WEB",
+      "title": "第32回神戸ルミナリエ",
+      "area": "兵庫県神戸市・メリケンパーク、東遊園地、旧居留地",
+      "date_info": "2027年1月29日（金）〜2月7日（日）",
+      "post_text": "港町・神戸を光で彩る「神戸ルミナリエ」。2027年はメリケンパーク、東遊園地、旧居留地を舞台に開催されます。冬の夜、祈りと希望を託した光の回廊を歩いてみませんか。1月29日〜2月7日開催。#神戸ルミナリエ #神戸旅行",
+      "source_url": "https://www.city.kobe.lg.jp/a64051/850149924402.html",
+      "source_title": "神戸市：第32回神戸ルミナリエ 開催概要と作品テーマが決定！",
       "pexels_queries": [
-        "Tsuyama Manabi Railway Museum illuminated train depot Okayama Japan"
+        "Kobe Luminarie winter lights Meriken Park Kobe Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-18/upcoming_event_1_1.png"
+        "generated_media/2026-12-19/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-18/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-19/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-18/upcoming_event_1_1.png",
-      "generated_date": "2026-12-18"
+      "image_path": "generated_media/2026-12-19/upcoming_event_1_1.png",
+      "generated_date": "2026-12-19"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "流氷のオホーツク・知床冬旅",
-      "area": "北海道網走市・斜里町・知床ウトロ温泉周辺",
-      "date_info": "流氷シーズンの目安：1月下旬〜3月頃",
-      "post_text": "冬の北海道でしか出会えない、白い海へ。網走の流氷観光と知床の雪景色、ウトロ温泉をめぐるオホーツク旅は、厳冬期ならではの特別感たっぷり。流氷の上を歩く体験や新鮮な海の幸も楽しめます。#北海道旅行 #知床",
-      "source_url": "https://www.visit-hokkaido.jp/plan/detail_22.html",
-      "source_title": "女満別空港IN＆OUT／2泊3日 流氷の上を歩く！オホーツク・知床旅｜HOKKAIDO LOVE!",
+      "title": "沖縄・冬のホエールウォッチング旅",
+      "area": "沖縄県・那覇市、慶良間諸島、沖縄本島海域",
+      "date_info": "ホエールウォッチングのシーズン：12月下旬〜4月上旬",
+      "post_text": "冬の沖縄で出会いたい、ザトウクジラのダイナミックな姿。12月下旬〜4月上旬は沖縄本島周辺や慶良間諸島にクジラが訪れる季節です。海の青さと潮風を感じる、冬ならではの沖縄旅へ。#沖縄旅行 #ホエールウォッチング",
+      "source_url": "https://www.okinawastory.jp/spot/600011640",
+      "source_title": "ホエールウォッチング（12月下旬〜4月上旬）｜おきなわ物語",
       "pexels_queries": [
-        "Shiretoko drift ice sea winter Hokkaido Japan"
+        "humpback whale Kerama Islands Okinawa Japan ocean"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-18/destination_1_1.png"
+        "generated_media/2026-12-19/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-18/destination_1_1.png"
+          "path": "generated_media/2026-12-19/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-18/destination_1_1.png",
-      "generated_date": "2026-12-18"
+      "image_path": "generated_media/2026-12-19/destination_1_1.png",
+      "generated_date": "2026-12-19"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "松を寿く 徳川園のお正月",
-      "area": "愛知県名古屋市東区・徳川園",
-      "date_info": "2026年12月13日（日）〜2027年1月11日（月・祝）※12月29日〜1月1日は休園",
-      "post_text": "新春の名古屋で、冬牡丹と日本庭園を楽しむ。徳川園の恒例行事「松を寿く 徳川園のお正月」では、黒門の松飾りや射初め式、わら囲いの冬牡丹が見どころです。開催は2026年12月13日〜2027年1月11日。#名古屋旅行 #お正月",
-      "source_url": "https://aichinow.pref.aichi.jp/features/detail/132/",
-      "source_title": "愛知の年末年始イベント特集2026-2027｜Aichi Now",
+      "title": "第37回 河津桜まつり",
+      "area": "静岡県賀茂郡河津町・河津川沿い、河津桜観光交流館周辺",
+      "date_info": "2027年2月6日（土）〜3月7日（日）",
+      "post_text": "ひと足早い春を探しに、伊豆・河津町へ。河津川沿いを濃いピンクの河津桜が彩る「河津桜まつり」が、2027年2月6日〜3月7日に開催されます。温泉と早咲きの桜を楽しむ週末旅に。#河津桜 #伊豆旅行",
+      "source_url": "https://kawazuzakura.jp/%E6%B2%B3%E6%B4%A5%E6%A1%9C%E3%81%BE%E3%81%A4%E3%82%8A%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88/",
+      "source_title": "河津桜まつり公式サイト｜第37回 河津桜まつり",
       "pexels_queries": [
-        "Tokugawa Garden winter peonies Nagoya Aichi Japan"
+        "Kawazu cherry blossoms Kawazu River Shizuoka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-18/upcoming_event_2_1.png"
+        "generated_media/2026-12-19/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-18/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-19/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-18/upcoming_event_2_1.png",
-      "generated_date": "2026-12-18"
+      "image_path": "generated_media/2026-12-19/upcoming_event_2_1.png",
+      "generated_date": "2026-12-19"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "あんもち雑煮",
-      "area": "香川県高松市・香川県内の郷土料理店",
-      "date_info": "冬・正月の郷土料理",
-      "post_text": "香川のお正月に欠かせない「あんもち雑煮」。いりこだしの白味噌汁に、甘いあん入り丸餅を合わせる uniqueな一杯です。白味噌のコクと餡の甘さが意外にも好相性。香川を訪れたら、冬だけの郷土の味をぜひ。#香川旅行 #郷土料理",
-      "source_url": "https://www.my-kagawa.jp/gourmet/feature/gourmet/taste",
-      "source_title": "受け継がれる郷土の味覚｜うどん県旅ネット",
+      "title": "がめ煮",
+      "area": "福岡県・福岡市、筑前地方の郷土料理店",
+      "date_info": "冬の家庭料理・正月料理として親しまれる福岡の郷土料理",
+      "post_text": "福岡の食卓で受け継がれてきた「がめ煮」。鶏肉やごぼう、れんこんなど具材を炒めて煮込む、筑前地方の具だくさんの煮物です。博多の街歩きでは、郷土料理店で滋味深い一皿を味わってみて。#福岡グルメ #郷土料理",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/gameni_gukuoka.html",
+      "source_title": "がめ煮 福岡県｜うちの郷土料理：農林水産省",
       "pexels_queries": [
-        "Anもち雑煮 white miso soup sweet red bean mochi Takamatsu Kagawa Japan"
+        "Gameni chicken vegetable stew Fukuoka Japan traditional food"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-18/local_food_1_1.png"
+        "generated_media/2026-12-19/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-18/local_food_1_1.png"
+          "path": "generated_media/2026-12-19/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-18/local_food_1_1.png",
-      "generated_date": "2026-12-18"
+      "image_path": "generated_media/2026-12-19/local_food_1_1.png",
+      "generated_date": "2026-12-19"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬の阿蘇・白銀の草千里と雲海めぐり",
-      "area": "熊本県阿蘇市・草千里ヶ浜、大観峰、阿蘇神社周辺",
-      "date_info": "冬季、特に晴れた早朝がおすすめ",
-      "post_text": "冬の阿蘇は、草原が白銀に染まり、早朝には雲海に浮かぶ阿蘇五岳を望めることも。草千里ヶ浜の雪景色、大観峰の大パノラマ、阿蘇神社への参拝を組み合わせれば、静かな冬の絶景旅になります。#熊本旅行 #阿蘇",
-      "source_url": "https://sports.kumamoto.guide/cycling-courses/detail/7d3a7357-db9c-4a1c-aae0-223514e78609",
-      "source_title": "大観峰展望ルート｜くまもっと旅スポ",
+      "title": "雪の白川郷と合掌造りの冬景色",
+      "area": "岐阜県大野郡白川村・白川郷合掌造り集落",
+      "date_info": "雪景色の見頃：12月下旬〜3月上旬",
+      "post_text": "白く染まる山々と合掌造りの家々。白川郷は12月下旬〜3月上旬に雪景色が広がり、冬ならではの幻想的な風景に出会えます。温かい服装と滑りにくい靴を準備して、雪国の原風景を歩きたい季節です。#白川郷 #冬旅",
+      "source_url": "https://www.vill.shirakawa.lg.jp/1195.htm",
+      "source_title": "歳時記冬／白川郷｜白川村役場",
       "pexels_queries": [
-        "Kusasenrigahama snow winter Aso Kumamoto Japan"
+        "snowy Shirakawa-go gassho village Gifu Japan winter"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-18/destination_2_1.png"
+        "generated_media/2026-12-19/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-18/destination_2_1.png"
+          "path": "generated_media/2026-12-19/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-18/destination_2_1.png",
-      "generated_date": "2026-12-18"
+      "image_path": "generated_media/2026-12-19/destination_2_1.png",
+      "generated_date": "2026-12-19"
     }
   ]
 }
