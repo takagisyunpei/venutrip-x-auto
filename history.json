@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-15",
-      "category": "event",
-      "title": "さっぽろホワイトイルミネーション2026-2027",
-      "area": "北海道札幌市・大通公園、駅前通、南一条通ほか",
-      "source_url": "https://www.visit-hokkaido.jp/event/detail_11003.html"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "destination",
-      "title": "小浜のカニ街道と若狭の冬旅",
-      "area": "福井県小浜市・小浜湾、若狭鯖街道周辺",
-      "source_url": "https://wakasa-obama.jp/special/wakasa-crab-road-fair/"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "event",
-      "title": "はこだてクリスマスファンタジー2026",
-      "area": "北海道函館市・函館ベイエリア",
-      "source_url": "https://www.visit-hokkaido.jp/event/index.html"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "food",
-      "title": "越前がに",
-      "area": "福井県小浜市・若狭地方の料理店、旅館、鮮魚店",
-      "source_url": "https://wakasa-obama.jp/special/wakasa-crab-road-fair/"
-    },
-    {
-      "date": "2026-11-15",
-      "category": "destination",
-      "title": "高山の冬の町並みと郷土料理めぐり",
-      "area": "岐阜県高山市・古い町並、宮川朝市、高山陣屋周辺",
-      "source_url": "https://www.kankou-gifu.jp/article/detail_234.html"
-    },
-    {
       "date": "2026-11-16",
       "category": "event",
       "title": "ヨルノヨ2026",
@@ -1259,6 +1224,41 @@
       "title": "冬の松江・宍道湖夕景と城下町",
       "area": "島根県松江市・松江城、堀川、宍道湖周辺",
       "source_url": "https://www.visit-matsue.com/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "event",
+      "title": "名古屋城冬まつり",
+      "area": "愛知県名古屋市・名古屋城",
+      "source_url": "https://www.aichinow.pref.aichi.jp/events/detail/2444/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "destination",
+      "title": "冬の釧路・タンチョウと湿原の旅",
+      "area": "北海道釧路市・鶴居村・阿寒町周辺",
+      "source_url": "https://www.kushiro.pref.hokkaido.lg.jp/ts/tss/navi/tanchou/tanchou01.html"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "event",
+      "title": "秋田の小正月「雪ざくら＊かくのだて」",
+      "area": "秋田県仙北市・角館武家屋敷ポケットパーク、JR角館駅前ほか",
+      "source_url": "https://tazawako-kakunodate.com/events/14847/"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "food",
+      "title": "大分のだんご汁",
+      "area": "大分県大分市・県内の郷土料理店",
+      "source_url": "https://www.visit-oita.jp/topics/detail/293"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "destination",
+      "title": "蔵王の樹氷と温泉街の冬旅",
+      "area": "山形県山形市・蔵王温泉、蔵王ロープウェイ周辺",
+      "source_url": "https://yamagatakanko.com/attractions/detail_2721.html"
     }
   ]
 }
