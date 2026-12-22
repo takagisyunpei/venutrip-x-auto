@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-16",
-      "category": "event",
-      "title": "ヨルノヨ2026",
-      "area": "神奈川県横浜市・横浜港大さん橋国際客船ターミナル、山下公園など都心臨海部",
-      "source_url": "https://www.welcome.city.yokohama.jp/hottopics/illumination/"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "destination",
-      "title": "道後温泉と冬の温泉街さんぽ",
-      "area": "愛媛県松山市・道後温泉本館、道後ハイカラ通り、道後温泉駅周辺",
-      "source_url": "https://shikoku-tourism.com/spot/10016"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "event",
-      "title": "とべZOOイルミネーション2026",
-      "area": "愛媛県伊予郡砥部町・愛媛県立とべ動物園",
-      "source_url": "https://shikoku-tourism.com/event/24600"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "food",
-      "title": "かぶらずし",
-      "area": "石川県金沢市・加賀地域の郷土料理店、発酵食品店",
-      "source_url": "https://www.maff.go.jp/hokuriku/food/attach/pdf/wasyoku-76.pdf"
-    },
-    {
-      "date": "2026-11-16",
-      "category": "destination",
-      "title": "天橋立と冬の丹後旅",
-      "area": "京都府宮津市・天橋立、傘松公園、智恩寺周辺",
-      "source_url": "https://global.kyoto.travel/resource/global/download/12-pdf.pdf"
-    },
-    {
       "date": "2026-11-17",
       "category": "event",
       "title": "嵐山渓谷紅葉まつり2026",
@@ -1259,6 +1224,41 @@
       "title": "蔵王の樹氷と温泉街の冬旅",
       "area": "山形県山形市・蔵王温泉、蔵王ロープウェイ周辺",
       "source_url": "https://yamagatakanko.com/attractions/detail_2721.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "event",
+      "title": "九州レイルウェイフェスタ",
+      "area": "熊本県熊本市・熊本駅前アミュひろば",
+      "source_url": "https://www.jrkyushu.co.jp/byarea/kumamoto/info/__icsFiles/afieldfile/2026/12/21/261221_kyushu_railway_fes_2026.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "destination",
+      "title": "雪化粧の大内宿と湯野上温泉",
+      "area": "福島県南会津郡下郷町・大内宿、湯野上温泉",
+      "source_url": "https://www.ouchi-juku.com/detail/622/news/news-273106.html"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "event",
+      "title": "SIAF2027 札幌国際芸術祭",
+      "area": "北海道札幌市・札幌市内11会場",
+      "source_url": "https://siaf.jp/2027/"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "food",
+      "title": "大分の鶏めし",
+      "area": "大分県大分市・吉野地区を中心とした県内の郷土料理店",
+      "source_url": "https://www.visit-oita.jp/topics/detail/293"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "destination",
+      "title": "琵琶湖の冬景色と水鳥観察",
+      "area": "滋賀県長浜市・湖北水鳥公園、琵琶湖東北部",
+      "source_url": "https://www.biwako-visitors.jp/"
     }
   ]
 }

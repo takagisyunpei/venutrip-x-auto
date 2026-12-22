@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "名古屋城冬まつり",
-      "area": "愛知県名古屋市・名古屋城",
-      "date_info": "2027年1月2日（土）〜1月11日（月・祝）",
-      "post_text": "新春の名古屋城へ。初開門や和凧の絵付け、書き初めなど、お正月らしい催しが楽しめる「名古屋城冬まつり」が2027年1月2日〜11日に開催。城下町の新年を満喫しよう。 #名古屋城 #愛知旅行",
-      "source_url": "https://www.aichinow.pref.aichi.jp/events/detail/2444/",
-      "source_title": "名古屋城冬まつり｜Aichi Now",
+      "title": "九州レイルウェイフェスタ",
+      "area": "熊本県熊本市・熊本駅前アミュひろば",
+      "date_info": "2027年1月16日（土）〜17日（日）10:00〜17:00",
+      "post_text": "九州の鉄道ファン必見！「九州レイルウェイフェスタ」が2027年1月16日（土）〜17日（日）、熊本駅前アミュひろばで開催。各地の交通事業者や鉄道企画、熊本の復興グルメが集まります。入場無料（一部有料）。#熊本 #鉄道イベント",
+      "source_url": "https://www.jrkyushu.co.jp/byarea/kumamoto/info/__icsFiles/afieldfile/2026/12/21/261221_kyushu_railway_fes_2026.pdf",
+      "source_title": "令和8年度熊本地震復興イベント 九州レイルウェイフェスタ",
       "pexels_queries": [
-        "Nagoya Castle winter festival Nagoya Aichi Japan"
+        "Kumamoto Station railway trains Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-21/upcoming_event_1_1.png"
+        "generated_media/2026-12-22/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-21/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-22/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-21/upcoming_event_1_1.png",
-      "generated_date": "2026-12-21"
+      "image_path": "generated_media/2026-12-22/upcoming_event_1_1.png",
+      "generated_date": "2026-12-22"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "冬の釧路・タンチョウと湿原の旅",
-      "area": "北海道釧路市・鶴居村・阿寒町周辺",
-      "date_info": "冬季（11月〜3月）",
-      "post_text": "雪原を舞うタンチョウに会いに、冬の釧路へ。給餌場に姿を見せる優雅な鳥、凍てつく湿原、阿寒の静かな森。寒さがつくる、ここだけの絶景をめぐる旅です。 #釧路 #北海道旅行",
-      "source_url": "https://www.kushiro.pref.hokkaido.lg.jp/ts/tss/navi/tanchou/tanchou01.html",
-      "source_title": "タンチョウに逢える場所｜釧路総合振興局",
+      "title": "雪化粧の大内宿と湯野上温泉",
+      "area": "福島県南会津郡下郷町・大内宿、湯野上温泉",
+      "date_info": "2026年12月〜2027年2月ごろ",
+      "post_text": "茅葺き屋根の宿場町が雪に包まれる、冬の大内宿へ。静かな町並みを歩いた後は、湯野上温泉で雪見の湯。名物のねぎそばも味わえる、会津ならではの冬旅です。#福島旅行 #大内宿",
+      "source_url": "https://www.ouchi-juku.com/detail/622/news/news-273106.html",
+      "source_title": "大内宿観光協会「雪景色となっております」",
       "pexels_queries": [
-        "red crowned cranes snowy Kushiro Hokkaido Japan"
+        "Ouchi-juku Shimogo Fukushima snowy thatched houses Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-21/destination_1_1.png"
+        "generated_media/2026-12-22/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-21/destination_1_1.png"
+          "path": "generated_media/2026-12-22/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-21/destination_1_1.png",
-      "generated_date": "2026-12-21"
+      "image_path": "generated_media/2026-12-22/destination_1_1.png",
+      "generated_date": "2026-12-22"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "秋田の小正月「雪ざくら＊かくのだて」",
-      "area": "秋田県仙北市・角館武家屋敷ポケットパーク、JR角館駅前ほか",
-      "date_info": "2027年2月13日（土）・14日（日）10:00〜16:00",
-      "post_text": "雪景色の角館で、秋田の小正月を体験。2027年2月13日・14日は「雪ざくら＊かくのだて」を開催。雪あそびや伝統行事、武家屋敷の町並みを一緒に楽しめます。 #角館 #秋田旅行",
-      "source_url": "https://tazawako-kakunodate.com/events/14847/",
-      "source_title": "秋田の小正月「雪ざくら＊かくのだて」｜田沢湖・角館観光協会",
+      "title": "SIAF2027 札幌国際芸術祭",
+      "area": "北海道札幌市・札幌市内11会場",
+      "date_info": "2027年1月16日（土）〜2月21日（日）",
+      "post_text": "雪の札幌がアートの舞台に変わる「SIAF2027 札幌国際芸術祭」。2027年1月16日（土）〜2月21日（日）、市内11会場で現代アートやメディアアートを展開します。冬の街歩きと一緒に楽しみたい祭典です。#札幌 #芸術祭",
+      "source_url": "https://siaf.jp/2027/",
+      "source_title": "SIAF2027 札幌国際芸術祭 公式サイト",
       "pexels_queries": [
-        "Kakunodate samurai district snow winter Senboku Akita Japan"
+        "Sapporo snow city contemporary art Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-21/upcoming_event_2_1.png"
+        "generated_media/2026-12-22/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-21/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-22/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-21/upcoming_event_2_1.png",
-      "generated_date": "2026-12-21"
+      "image_path": "generated_media/2026-12-22/upcoming_event_2_1.png",
+      "generated_date": "2026-12-22"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "大分のだんご汁",
-      "area": "大分県大分市・県内の郷土料理店",
-      "date_info": "冬に食べたい大分の郷土料理",
-      "post_text": "大分の冬旅で味わいたい、だんご汁。手で薄くのばしたもちもちのだんごを、里芋やごぼう、椎茸など具だくさんの味噌汁でいただく郷土料理です。冷えた体にしみる一杯。 #大分グルメ #郷土料理",
+      "title": "大分の鶏めし",
+      "area": "大分県大分市・吉野地区を中心とした県内の郷土料理店",
+      "date_info": "通年、特に冬の旅の食事におすすめ",
+      "post_text": "大分で食べたい郷土の味、鶏めし。甘辛く煮た鶏肉とごぼうを炊きたてのご飯に混ぜる、素朴で滋味深い一品です。温泉旅の昼食や、地元の惣菜探しにもぴったり。#大分グルメ #郷土料理",
       "source_url": "https://www.visit-oita.jp/topics/detail/293",
-      "source_title": "大分に来たらぜひ食べて！！おおいたのご当地グルメ｜公式大分県観光情報",
+      "source_title": "大分県観光情報公式サイト「大分に来たらぜひ食べて！！ご当地グルメ」",
       "pexels_queries": [
-        "Oita dango jiru miso soup local food Oita Japan"
+        "Oita torimeshi chicken rice bowl Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-21/local_food_1_1.png"
+        "generated_media/2026-12-22/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-21/local_food_1_1.png"
+          "path": "generated_media/2026-12-22/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-21/local_food_1_1.png",
-      "generated_date": "2026-12-21"
+      "image_path": "generated_media/2026-12-22/local_food_1_1.png",
+      "generated_date": "2026-12-22"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "蔵王の樹氷と温泉街の冬旅",
-      "area": "山形県山形市・蔵王温泉、蔵王ロープウェイ周辺",
-      "date_info": "樹氷の見頃：例年12月下旬〜2月下旬頃",
-      "post_text": "冬の蔵王で出会う、雪と氷のスノーモンスター。ロープウェイで樹氷原を眺めたら、帰りは蔵王温泉でひと休み。白銀の絶景と湯けむりを一度に楽しめる季節です。 #蔵王 #山形旅行",
-      "source_url": "https://yamagatakanko.com/attractions/detail_2721.html",
-      "source_title": "蔵王の樹氷｜やまがたへの旅",
+      "title": "琵琶湖の冬景色と水鳥観察",
+      "area": "滋賀県長浜市・湖北水鳥公園、琵琶湖東北部",
+      "date_info": "2026年12月〜2027年2月ごろ",
+      "post_text": "冬の琵琶湖は、水鳥たちが集まる静かな自然観察の季節。湖北の湖畔では、朝の光に浮かぶ山並みや渡来する鳥たちを眺めながら、落ち着いた滋賀旅を楽しめます。防寒して、ゆっくり歩きたい destination です。#滋賀旅行 #琵琶湖",
+      "source_url": "https://www.biwako-visitors.jp/",
+      "source_title": "びわこビジターズビューロー公式観光サイト",
       "pexels_queries": [
-        "Zao snow monsters winter Yamagata Japan"
+        "Lake Biwa Nagahama winter waterfowl Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-21/destination_2_1.png"
+        "generated_media/2026-12-22/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-21/destination_2_1.png"
+          "path": "generated_media/2026-12-22/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-21/destination_2_1.png",
-      "generated_date": "2026-12-21"
+      "image_path": "generated_media/2026-12-22/destination_2_1.png",
+      "generated_date": "2026-12-22"
     }
   ]
 }
