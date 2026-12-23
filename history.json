@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-17",
-      "category": "event",
-      "title": "嵐山渓谷紅葉まつり2026",
-      "area": "埼玉県比企郡嵐山町・嵐山渓谷バーベキュー場、嵐山渓谷周辺",
-      "source_url": "https://www.town.ranzan.saitama.jp/0000008033.html"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "destination",
-      "title": "湯西川温泉の雪景色と冬のかまくら旅",
-      "area": "栃木県日光市・湯西川温泉、平家の里周辺",
-      "source_url": "https://www.reiwatravel.co.jp/news/261116"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "event",
-      "title": "光と音のページェント2026",
-      "area": "山口県防府市・表参道、天神参道、アスピラート、ルルサス、駅周辺",
-      "source_url": "https://visit-hofu.jp/wp-content/uploads/2026/04/2026eventcalendar-3.pdf"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "food",
-      "title": "打ち込み汁",
-      "area": "香川県・讃岐地方の郷土料理店、うどん店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
-    },
-    {
-      "date": "2026-11-17",
-      "category": "destination",
-      "title": "定山渓温泉の雪見露天と冬の渓谷散策",
-      "area": "北海道札幌市南区・定山渓温泉、豊平川沿い",
-      "source_url": "https://www.ana.co.jp/ja/jp/japan-travel-planner/experiences/winter-onsen/"
-    },
-    {
       "date": "2026-11-18",
       "category": "event",
       "title": "さっぽろホワイトイルミネーション2026",
@@ -1259,6 +1224,41 @@
       "title": "琵琶湖の冬景色と水鳥観察",
       "area": "滋賀県長浜市・湖北水鳥公園、琵琶湖東北部",
       "source_url": "https://www.biwako-visitors.jp/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "event",
+      "title": "国宝松本城氷彫フェスティバル2027",
+      "area": "長野県松本市・国宝松本城、花時計公園、松本市美術館、松本駅前広場、中町・蔵シック館",
+      "source_url": "https://visitmatsumoto.com/event/detail_3002.html"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "destination",
+      "title": "冬の富山・宇奈月温泉と立山連峰の絶景旅",
+      "area": "富山県黒部市・宇奈月温泉、富山湾沿岸、立山連峰遠望スポット",
+      "source_url": "https://www.info-toyama.com/stories/winter-toyama"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "event",
+      "title": "第26回 遠野どべっこ祭り",
+      "area": "岩手県遠野市・遠野ふるさと村",
+      "source_url": "https://tonojikan.jp/activity/dobekko2026/"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "food",
+      "title": "茨城・北茨城のあんこう鍋",
+      "area": "茨城県北茨城市・北茨城市内の郷土料理店",
+      "source_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/syun/20261216.html"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "destination",
+      "title": "飛騨高山・雪の古い町並みと奥飛騨温泉郷",
+      "area": "岐阜県高山市・古い町並、赤い中橋、奥飛騨温泉郷",
+      "source_url": "https://www.hidatakayama.or.jp/event/index_1_1__36__0__%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97__.html"
     }
   ]
 }
