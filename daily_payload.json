@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "国宝松本城氷彫フェスティバル2027",
-      "area": "長野県松本市・国宝松本城、花時計公園、松本市美術館、松本駅前広場、中町・蔵シック館",
-      "date_info": "2027年1月22日（金）〜1月24日（日）",
-      "post_text": "氷彫師の技が、松本の街を冬だけの美術館に変える。国宝松本城を舞台に、迫力ある氷像の制作風景や展示、氷のジャンボすべり台まで楽しめる「国宝松本城氷彫フェスティバル2027」。開催は2027年1月22日〜24日。#松本市 #冬イベント",
-      "source_url": "https://visitmatsumoto.com/event/detail_3002.html",
-      "source_title": "国宝松本城氷彫フェスティバル2027｜松本市公式観光サイト",
+      "title": "長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、眼鏡橋周辺ほか",
+      "date_info": "2027年2月5日（金）～2月21日（日）",
+      "post_text": "長崎の冬を彩る、約1万5,000個のランタン。新地中華街や眼鏡橋を歩けば、異国情緒あふれる光景に出会えます。2027年2月5日（金）～2月21日（日）開催。夜の長崎へ。 #長崎ランタンフェスティバル #長崎旅行",
+      "source_url": "https://www.at-nagasaki.jp/event/51795",
+      "source_title": "長崎ランタンフェスティバル｜長崎市公式観光サイト",
       "pexels_queries": [
-        "Matsumoto Nagano Japan ice sculpture festival winter castle"
+        "Nagasaki Lantern Festival Nagasaki Japan night lanterns"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-23/upcoming_event_1_1.png"
+        "generated_media/2026-12-24/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-23/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-24/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-23/upcoming_event_1_1.png",
-      "generated_date": "2026-12-23"
+      "image_path": "generated_media/2026-12-24/upcoming_event_1_1.png",
+      "generated_date": "2026-12-24"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "冬の富山・宇奈月温泉と立山連峰の絶景旅",
-      "area": "富山県黒部市・宇奈月温泉、富山湾沿岸、立山連峰遠望スポット",
-      "date_info": "2026年12月〜2027年3月頃",
-      "post_text": "雪景色を眺めながら温泉に浸かり、富山湾越しに白銀の立山連峰を望む冬の富山へ。冷え込みが増す年末から春先は、海越しの山並みがいっそう鮮やか。寒ブリや白えびなど、旬の味覚も旅の楽しみです。#富山旅行 #宇奈月温泉",
-      "source_url": "https://www.info-toyama.com/stories/winter-toyama",
-      "source_title": "冬の富山で温まる、大切な人と温泉・グルメの旅へ。｜とやま観光ナビ",
+      "title": "あたみ桜と梅の早春旅",
+      "area": "静岡県熱海市・糸川遊歩道、梅園、MOA美術館周辺",
+      "date_info": "2027年1月～2月",
+      "post_text": "冬の熱海は、ひと足早い春に出会える季節。糸川沿いのあたみ桜と梅園の花をめぐり、温泉と海景色でゆったり過ごせます。1月から楽しめる早春旅へ。 #熱海旅行 #あたみ桜",
+      "source_url": "https://atami-tb.com/press-release/press-release2026_11_26/",
+      "source_title": "【熱海市】“あたみ桜”と梅の花が彩る早春の熱海へ｜熱海観光局",
       "pexels_queries": [
-        "Unazuki Onsen Toyama Japan snowy mountains winter hot spring town"
+        "Atami cherry blossoms Ito River Atami Shizuoka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-23/destination_1_1.png"
+        "generated_media/2026-12-24/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-23/destination_1_1.png"
+          "path": "generated_media/2026-12-24/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-23/destination_1_1.png",
-      "generated_date": "2026-12-23"
+      "image_path": "generated_media/2026-12-24/destination_1_1.png",
+      "generated_date": "2026-12-24"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "第26回 遠野どべっこ祭り",
-      "area": "岩手県遠野市・遠野ふるさと村",
-      "date_info": "2027年1月16日（土）、1月30日（土）、2月13日（土）、2月20日（土）、2月27日（土）",
-      "post_text": "茅葺きの南部曲り家で、どぶろく「どべっこ」と郷土料理を味わう遠野の冬祭り。語り部の昔話や神楽に耳を傾けながら、雪国の夜をゆっくり楽しめます。開催日は2027年1月16日、30日、2月13日、20日、27日。#遠野 #岩手旅行",
-      "source_url": "https://tonojikan.jp/activity/dobekko2026/",
-      "source_title": "第26回 遠野どべっこ祭り｜遠野時間",
+      "title": "第12回 徳之島観光・物産フェア in 東京",
+      "area": "東京都渋谷区・代々木公園イベント広場、野外ステージ",
+      "date_info": "2027年2月14日（日）",
+      "post_text": "徳之島の味と文化が東京に集結。新じゃが料理など島の食材を使ったグルメ、物産、音楽を代々木公園で楽しめます。開催は2027年2月14日（日）。南の島へ食旅気分。 #徳之島 #代々木公園",
+      "source_url": "https://tokufes.com/",
+      "source_title": "第12回 徳之島観光・物産フェア in 東京 公式サイト",
       "pexels_queries": [
-        "Tono Iwate Japan traditional thatched house winter festival"
+        "Tokunoshima food festival Yoyogi Park Tokyo Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-23/upcoming_event_2_1.png"
+        "generated_media/2026-12-24/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-23/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-24/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-23/upcoming_event_2_1.png",
-      "generated_date": "2026-12-23"
+      "image_path": "generated_media/2026-12-24/upcoming_event_2_1.png",
+      "generated_date": "2026-12-24"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "茨城・北茨城のあんこう鍋",
-      "area": "茨城県北茨城市・北茨城市内の郷土料理店",
-      "date_info": "冬季・11月頃〜3月頃",
-      "post_text": "茨城の冬旅で食べたい、あんこう鍋。身だけでなく、肝や皮、胃袋など“七つ道具”を味わえるのが魅力です。濃厚なあん肝の旨みが溶け込んだ鍋は、冷たい海風にさらされた体を芯から温めてくれます。#茨城グルメ #あんこう鍋",
-      "source_url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/syun/20261216.html",
-      "source_title": "いばらき冬の味覚特集2026｜茨城県",
+      "title": "山の芋鍋",
+      "area": "秋田県仙北市・田沢湖、角館周辺の郷土料理店",
+      "date_info": "冬に食べたい秋田の郷土料理",
+      "post_text": "田沢湖エリアで味わいたい冬の郷土料理、山の芋鍋。つなぎなしでも団子になる山の芋に、味噌や醤油のつゆが染み込みます。雪景色の秋田で、体の芯から温まる一杯を。 #秋田グルメ #田沢湖",
+      "source_url": "https://tazawako-kakunodate.com/faq/2355/",
+      "source_title": "おすすめの食べ物（郷土料理）は何ですか？｜田沢湖・角館観光協会",
       "pexels_queries": [
-        "Ankounabe hot pot Kitaibaraki Ibaraki Japan winter local food"
+        "Yamanoinonabe Akita Tazawako Japan traditional hot pot"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-23/local_food_1_1.png"
+        "generated_media/2026-12-24/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-23/local_food_1_1.png"
+          "path": "generated_media/2026-12-24/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-23/local_food_1_1.png",
-      "generated_date": "2026-12-23"
+      "image_path": "generated_media/2026-12-24/local_food_1_1.png",
+      "generated_date": "2026-12-24"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "飛騨高山・雪の古い町並みと奥飛騨温泉郷",
-      "area": "岐阜県高山市・古い町並、赤い中橋、奥飛騨温泉郷",
-      "date_info": "2026年12月26日（土）〜2027年2月28日（日）頃",
-      "post_text": "雪の中で赤い中橋が浮かび上がる、冬の飛騨高山へ。夜の古い町並を歩き、奥飛騨温泉郷では凍りついた水の造形「青だる」に出会えます。雪見風呂と飛騨牛、朴葉味噌も楽しみたい季節です。#飛騨高山 #奥飛騨温泉郷",
-      "source_url": "https://www.hidatakayama.or.jp/event/index_1_1__36__0__%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97__.html",
-      "source_title": "イベント｜飛騨高山旅ガイド｜高山市観光公式サイト",
+      "title": "越後湯沢・雪国温泉と魚沼の食",
+      "area": "新潟県南魚沼市・湯沢町・松之山温泉周辺",
+      "date_info": "2026年12月～2027年3月",
+      "post_text": "雪国の冬を満喫するなら、越後湯沢から魚沼へ。白銀の温泉街を歩き、温泉熱で仕上げる湯治豚や魚沼産コシヒカリを味わう旅です。雪景色と食の記憶をつくりに。 #越後湯沢 #新潟旅行",
+      "source_url": "https://niigata-kankou.or.jp/areaguide/yuzawa-uonuma/",
+      "source_title": "湯沢・魚沼エリア｜新潟県公式観光情報 にいがた観光ナビ",
       "pexels_queries": [
-        "Hida Takayama Gifu Japan snowy old town red bridge winter"
+        "Echigo Yuzawa snowy onsen town Niigata Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-23/destination_2_1.png"
+        "generated_media/2026-12-24/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-23/destination_2_1.png"
+          "path": "generated_media/2026-12-24/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-23/destination_2_1.png",
-      "generated_date": "2026-12-23"
+      "image_path": "generated_media/2026-12-24/destination_2_1.png",
+      "generated_date": "2026-12-24"
     }
   ]
 }

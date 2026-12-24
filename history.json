@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-18",
-      "category": "event",
-      "title": "さっぽろホワイトイルミネーション2026",
-      "area": "北海道札幌市・大通公園、駅前通、南一条通、札幌駅南口駅前広場ほか",
-      "source_url": "https://www.sapporo.travel/white-illumination/"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "destination",
-      "title": "黒川温泉の湯あかりと雪見風呂",
-      "area": "熊本県阿蘇郡南小国町・黒川温泉",
-      "source_url": "https://www.kurokawaonsen.or.jp/schedule/"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "event",
-      "title": "ひろしまドリミネーション2026",
-      "area": "広島県広島市・平和大通り、市内中心部商店街ほか",
-      "source_url": "https://www.dreamination.com/summary/"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "food",
-      "title": "味噌煮込みうどん",
-      "area": "愛知県名古屋市を中心とした県内各地",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/misonikomiudon_aichi.html"
-    },
-    {
-      "date": "2026-11-18",
-      "category": "destination",
-      "title": "小樽運河と冬の青の運河",
-      "area": "北海道小樽市・小樽運河、浅草橋〜中央橋",
-      "source_url": "https://otaru.gr.jp/citizen/winter-bluecanal-2026"
-    },
-    {
       "date": "2026-11-19",
       "category": "event",
       "title": "アリタ・マシュマロ・クリスマス2026 with FINLAND FAIR",
@@ -1259,6 +1224,41 @@
       "title": "飛騨高山・雪の古い町並みと奥飛騨温泉郷",
       "area": "岐阜県高山市・古い町並、赤い中橋、奥飛騨温泉郷",
       "source_url": "https://www.hidatakayama.or.jp/event/index_1_1__36__0__%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97__.html"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "event",
+      "title": "長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、眼鏡橋周辺ほか",
+      "source_url": "https://www.at-nagasaki.jp/event/51795"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "destination",
+      "title": "あたみ桜と梅の早春旅",
+      "area": "静岡県熱海市・糸川遊歩道、梅園、MOA美術館周辺",
+      "source_url": "https://atami-tb.com/press-release/press-release2026_11_26/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "event",
+      "title": "第12回 徳之島観光・物産フェア in 東京",
+      "area": "東京都渋谷区・代々木公園イベント広場、野外ステージ",
+      "source_url": "https://tokufes.com/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "food",
+      "title": "山の芋鍋",
+      "area": "秋田県仙北市・田沢湖、角館周辺の郷土料理店",
+      "source_url": "https://tazawako-kakunodate.com/faq/2355/"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "destination",
+      "title": "越後湯沢・雪国温泉と魚沼の食",
+      "area": "新潟県南魚沼市・湯沢町・松之山温泉周辺",
+      "source_url": "https://niigata-kankou.or.jp/areaguide/yuzawa-uonuma/"
     }
   ]
 }
