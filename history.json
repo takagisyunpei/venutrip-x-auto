@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-19",
-      "category": "event",
-      "title": "アリタ・マシュマロ・クリスマス2026 with FINLAND FAIR",
-      "area": "佐賀県西松浦郡有田町・アリタセラ",
-      "source_url": "https://www.asobo-saga.jp/events/detail/c6f56145-d9a2-441e-a794-197bdfe5683b"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "destination",
-      "title": "黒部峡谷・宇奈月温泉の紅葉と温泉旅",
-      "area": "富山県黒部市・黒部峡谷、宇奈月温泉",
-      "source_url": "https://www.kurobe-unazuki.jp/event/2021/09/23/7039/"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "event",
-      "title": "みなと大通り公園イルミネーション",
-      "area": "鹿児島県鹿児島市・みなと大通り公園",
-      "source_url": "https://www.kagoshima-kankou.com/feature/ilumi/top1"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "food",
-      "title": "かきの土手鍋",
-      "area": "広島県広島市・宮島・県内の郷土料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_4_hiroshima.html"
-    },
-    {
-      "date": "2026-11-19",
-      "category": "destination",
-      "title": "久留米の紅葉と庭園さんぽ",
-      "area": "福岡県久留米市・石橋文化センター",
-      "source_url": "https://welcome-kurume.com/season/season_11.html"
-    },
-    {
       "date": "2026-11-20",
       "category": "event",
       "title": "ウポポイイルミネーション2026",
@@ -1259,6 +1224,41 @@
       "title": "越後湯沢・雪国温泉と魚沼の食",
       "area": "新潟県南魚沼市・湯沢町・松之山温泉周辺",
       "source_url": "https://niigata-kankou.or.jp/areaguide/yuzawa-uonuma/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "event",
+      "title": "横手のかまくら",
+      "area": "秋田県横手市・市内各会場",
+      "source_url": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "destination",
+      "title": "五島福江島・冬の椿と鬼岳の海景色",
+      "area": "長崎県五島市・五島椿園、鬼岳周辺",
+      "source_url": "https://goto.nagasaki-tabinet.com/spot/51674"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "event",
+      "title": "河口湖冬花火",
+      "area": "山梨県南都留郡富士河口湖町・河口湖畔",
+      "source_url": "https://fujisan.ne.jp/wp/wp-content/uploads/2026/11/河口湖冬花火2027チラシ_5_軽.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "food",
+      "title": "下関ふく刺し",
+      "area": "山口県下関市・ふぐ料理店",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_16_yamaguchi.html"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "destination",
+      "title": "柳川のこたつ舟と冬の水郷",
+      "area": "福岡県柳川市・掘割、沖端周辺",
+      "source_url": "https://www.crossroadfukuoka.jp/event/17473"
     }
   ]
 }

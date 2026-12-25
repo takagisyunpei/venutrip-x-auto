@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "長崎ランタンフェスティバル",
-      "area": "長崎県長崎市・新地中華街、眼鏡橋周辺ほか",
-      "date_info": "2027年2月5日（金）～2月21日（日）",
-      "post_text": "長崎の冬を彩る、約1万5,000個のランタン。新地中華街や眼鏡橋を歩けば、異国情緒あふれる光景に出会えます。2027年2月5日（金）～2月21日（日）開催。夜の長崎へ。 #長崎ランタンフェスティバル #長崎旅行",
-      "source_url": "https://www.at-nagasaki.jp/event/51795",
-      "source_title": "長崎ランタンフェスティバル｜長崎市公式観光サイト",
+      "title": "横手のかまくら",
+      "area": "秋田県横手市・市内各会場",
+      "date_info": "2027年2月12日（金）〜2月13日（土）",
+      "post_text": "雪国の夜を彩る、横手のかまくら。雪室の中で水神様をまつり、甘酒「あまえこ」を味わう、みちのくの冬の風物詩です。開催は2027年2月12日〜13日。#横手のかまくら #秋田旅行",
+      "source_url": "https://www.city.yokote.lg.jp/kanko/1004035/1004590.html",
+      "source_title": "（冬）横手のかまくら｜横手市公式サイト",
       "pexels_queries": [
-        "Nagasaki Lantern Festival Nagasaki Japan night lanterns"
+        "Yokote Kamakura snow huts Akita Japan winter festival"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-24/upcoming_event_1_1.png"
+        "generated_media/2026-12-25/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-24/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-25/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-24/upcoming_event_1_1.png",
-      "generated_date": "2026-12-24"
+      "image_path": "generated_media/2026-12-25/upcoming_event_1_1.png",
+      "generated_date": "2026-12-25"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "あたみ桜と梅の早春旅",
-      "area": "静岡県熱海市・糸川遊歩道、梅園、MOA美術館周辺",
-      "date_info": "2027年1月～2月",
-      "post_text": "冬の熱海は、ひと足早い春に出会える季節。糸川沿いのあたみ桜と梅園の花をめぐり、温泉と海景色でゆったり過ごせます。1月から楽しめる早春旅へ。 #熱海旅行 #あたみ桜",
-      "source_url": "https://atami-tb.com/press-release/press-release2026_11_26/",
-      "source_title": "【熱海市】“あたみ桜”と梅の花が彩る早春の熱海へ｜熱海観光局",
+      "title": "五島福江島・冬の椿と鬼岳の海景色",
+      "area": "長崎県五島市・五島椿園、鬼岳周辺",
+      "date_info": "椿の見頃：例年2月頃",
+      "post_text": "冬の五島福江島で、約3,000本の椿が咲く五島椿園へ。鬼岳のなだらかな稜線と、遠くに広がる海を眺めながら、島ならではの静かな早春を感じる旅です。#五島列島 #長崎旅行",
+      "source_url": "https://goto.nagasaki-tabinet.com/spot/51674",
+      "source_title": "五島椿園｜五島の島たび 公式",
       "pexels_queries": [
-        "Atami cherry blossoms Ito River Atami Shizuoka Japan"
+        "Goto Island camellia flowers Mount Onidake Nagasaki Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-24/destination_1_1.png"
+        "generated_media/2026-12-25/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-24/destination_1_1.png"
+          "path": "generated_media/2026-12-25/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-24/destination_1_1.png",
-      "generated_date": "2026-12-24"
+      "image_path": "generated_media/2026-12-25/destination_1_1.png",
+      "generated_date": "2026-12-25"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "第12回 徳之島観光・物産フェア in 東京",
-      "area": "東京都渋谷区・代々木公園イベント広場、野外ステージ",
-      "date_info": "2027年2月14日（日）",
-      "post_text": "徳之島の味と文化が東京に集結。新じゃが料理など島の食材を使ったグルメ、物産、音楽を代々木公園で楽しめます。開催は2027年2月14日（日）。南の島へ食旅気分。 #徳之島 #代々木公園",
-      "source_url": "https://tokufes.com/",
-      "source_title": "第12回 徳之島観光・物産フェア in 東京 公式サイト",
+      "title": "河口湖冬花火",
+      "area": "山梨県南都留郡富士河口湖町・河口湖畔",
+      "date_info": "2027年2月6日（土）〜2月14日（日）",
+      "post_text": "冬の澄んだ夜空に、河口湖の花火が開きます。雪化粧の富士山と湖面、夜空を一度に楽しめる冬限定の絶景。開催は2027年2月6日〜14日です。#河口湖冬花火 #山梨旅行",
+      "source_url": "https://fujisan.ne.jp/wp/wp-content/uploads/2026/11/河口湖冬花火2027チラシ_5_軽.pdf",
+      "source_title": "河口湖冬花火2027｜富士河口湖町観光連盟",
       "pexels_queries": [
-        "Tokunoshima food festival Yoyogi Park Tokyo Japan"
+        "Lake Kawaguchiko winter fireworks Mount Fuji Yamanashi Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-24/upcoming_event_2_1.png"
+        "generated_media/2026-12-25/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-24/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-25/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-24/upcoming_event_2_1.png",
-      "generated_date": "2026-12-24"
+      "image_path": "generated_media/2026-12-25/upcoming_event_2_1.png",
+      "generated_date": "2026-12-25"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "山の芋鍋",
-      "area": "秋田県仙北市・田沢湖、角館周辺の郷土料理店",
-      "date_info": "冬に食べたい秋田の郷土料理",
-      "post_text": "田沢湖エリアで味わいたい冬の郷土料理、山の芋鍋。つなぎなしでも団子になる山の芋に、味噌や醤油のつゆが染み込みます。雪景色の秋田で、体の芯から温まる一杯を。 #秋田グルメ #田沢湖",
-      "source_url": "https://tazawako-kakunodate.com/faq/2355/",
-      "source_title": "おすすめの食べ物（郷土料理）は何ですか？｜田沢湖・角館観光協会",
+      "title": "下関ふく刺し",
+      "area": "山口県下関市・ふぐ料理店",
+      "date_info": "冬の味覚として秋から春にかけておすすめ",
+      "post_text": "山口・下関で食べたい冬の名物、ふく刺し。透けるほど薄く引いた身を菊盛りにし、もみじおろしと ponzu で味わいます。本場ならではの職人技を旅の一皿で。#下関ふく #山口グルメ",
+      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_16_yamaguchi.html",
+      "source_title": "ふく刺し 山口県｜農林水産省「うちの郷土料理」",
       "pexels_queries": [
-        "Yamanoinonabe Akita Tazawako Japan traditional hot pot"
+        "fugu sashimi chrysanthemum platter Shimonoseki Yamaguchi Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-24/local_food_1_1.png"
+        "generated_media/2026-12-25/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-24/local_food_1_1.png"
+          "path": "generated_media/2026-12-25/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-24/local_food_1_1.png",
-      "generated_date": "2026-12-24"
+      "image_path": "generated_media/2026-12-25/local_food_1_1.png",
+      "generated_date": "2026-12-25"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "越後湯沢・雪国温泉と魚沼の食",
-      "area": "新潟県南魚沼市・湯沢町・松之山温泉周辺",
-      "date_info": "2026年12月～2027年3月",
-      "post_text": "雪国の冬を満喫するなら、越後湯沢から魚沼へ。白銀の温泉街を歩き、温泉熱で仕上げる湯治豚や魚沼産コシヒカリを味わう旅です。雪景色と食の記憶をつくりに。 #越後湯沢 #新潟旅行",
-      "source_url": "https://niigata-kankou.or.jp/areaguide/yuzawa-uonuma/",
-      "source_title": "湯沢・魚沼エリア｜新潟県公式観光情報 にいがた観光ナビ",
+      "title": "柳川のこたつ舟と冬の水郷",
+      "area": "福岡県柳川市・掘割、沖端周辺",
+      "date_info": "こたつ舟：2026年12月1日（火）〜2027年2月28日（日）",
+      "post_text": "こたつに入り、船頭の舟歌を聴きながら冬の柳川を水上散歩。水鳥が遊ぶ静かな掘割や白壁の町並みを、足元あたたかく眺められる季節限定の旅です。#柳川 #福岡旅行",
+      "source_url": "https://www.crossroadfukuoka.jp/event/17473",
+      "source_title": "柳川川下り「こたつ舟」｜クロスロードふくおか",
       "pexels_queries": [
-        "Echigo Yuzawa snowy onsen town Niigata Japan"
+        "Yanagawa kotatsu boat winter canal Fukuoka Japan"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-24/destination_2_1.png"
+        "generated_media/2026-12-25/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-24/destination_2_1.png"
+          "path": "generated_media/2026-12-25/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-24/destination_2_1.png",
-      "generated_date": "2026-12-24"
+      "image_path": "generated_media/2026-12-25/destination_2_1.png",
+      "generated_date": "2026-12-25"
     }
   ]
 }
