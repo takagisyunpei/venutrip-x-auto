@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-20",
-      "category": "event",
-      "title": "ウポポイイルミネーション2026",
-      "area": "北海道白老郡白老町・ウポポイ（民族共生象徴空間）",
-      "source_url": "https://ainu-upopoy.go.jp/event/upopoyillumination2026-12/"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "destination",
-      "title": "美山かやぶきの里の雪景色",
-      "area": "京都府南丹市・美山かやぶきの里",
-      "source_url": "https://ja.kyoto.travel/times/morning/article/single.php?id=535"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "event",
-      "title": "江戸東京伝統芸能祭",
-      "area": "東京都中央区・中央区立日本橋公会堂ほか",
-      "source_url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026102202"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "food",
-      "title": "ふく刺し",
-      "area": "山口県下関市・下関地域のふぐ料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_16_yamaguchi.html"
-    },
-    {
-      "date": "2026-11-20",
-      "category": "destination",
-      "title": "支笏湖温泉と冬の湖畔散策",
-      "area": "北海道千歳市・支笏湖温泉、支笏湖畔",
-      "source_url": "https://www.visit-hokkaido.jp/spot/detail_10607.html"
-    },
-    {
       "date": "2026-11-21",
       "category": "event",
       "title": "軽井沢ウィンターフェスティバル2026-27 ― 冬ものがたり ―",
@@ -1259,6 +1224,41 @@
       "title": "柳川のこたつ舟と冬の水郷",
       "area": "福岡県柳川市・掘割、沖端周辺",
       "source_url": "https://www.crossroadfukuoka.jp/event/17473"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "event",
+      "title": "2027長崎ランタンフェスティバル",
+      "area": "長崎県長崎市・新地中華街、眼鏡橋周辺ほか",
+      "source_url": "https://www.at-nagasaki.jp/lantern-festival"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "destination",
+      "title": "冬の松江・城下町と宍道湖の夕景めぐり",
+      "area": "島根県松江市・松江城、堀川、宍道湖、玉造温泉",
+      "source_url": "https://winter.kankou-matsue.jp/"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "event",
+      "title": "第35回いぶすき菜の花マーチ",
+      "area": "鹿児島県指宿市・フラワーパークかごしま",
+      "source_url": "https://visit-ibusuki.com/"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "food",
+      "title": "山梨のほうとう",
+      "area": "山梨県・甲府市、河口湖周辺、郡内地域など",
+      "source_url": "https://www.yamanashi-kankou.jp/pamphlet/documents/shun_to_shun.pdf"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "destination",
+      "title": "冬の宮崎・青島と日南海岸の南国旅",
+      "area": "宮崎県宮崎市・青島、鵜戸神宮、日南海岸",
+      "source_url": "https://www.miyazaki-city.tourism.or.jp/course/course_winter"
     }
   ]
 }
