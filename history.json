@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-11-21",
-      "category": "event",
-      "title": "軽井沢ウィンターフェスティバル2026-27 ― 冬ものがたり ―",
-      "area": "長野県北佐久郡軽井沢町・軽井沢駅北口、矢ケ崎公園ほか町内各所",
-      "source_url": "https://www.town.karuizawa.lg.jp/site/kanko/26323.html"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "destination",
-      "title": "雲仙温泉と冬の霧氷",
-      "area": "長崎県雲仙市・雲仙温泉、雲仙地獄、仁田峠",
-      "source_url": "https://www.discover-nagasaki.com/en/sightseeing/532"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "event",
-      "title": "第61回 京の冬の旅",
-      "area": "京都府京都市・市内15か所の寺院、神社、文化財など",
-      "source_url": "https://ja.kyoto.travel/specialopening/winter/"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "food",
-      "title": "七とこずし",
-      "area": "宮崎県都城市・都城地域の郷土料理店",
-      "source_url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/season/winter.html"
-    },
-    {
-      "date": "2026-11-21",
-      "category": "destination",
-      "title": "四万十川の冬景色と清流さんぽ",
-      "area": "高知県四万十市・四万十川、中村駅周辺、沈下橋",
-      "source_url": "https://visitkochijapan.com/zh_TW/topics/1342"
-    },
-    {
       "date": "2026-11-22",
       "category": "event",
       "title": "札幌国際芸術祭2027",
@@ -1259,6 +1224,41 @@
       "title": "冬の宮崎・青島と日南海岸の南国旅",
       "area": "宮崎県宮崎市・青島、鵜戸神宮、日南海岸",
       "source_url": "https://www.miyazaki-city.tourism.or.jp/course/course_winter"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "event",
+      "title": "2027さっぽろ雪まつり",
+      "area": "北海道札幌市・大通会場、つどーむ会場、すすきの会場",
+      "source_url": "https://www.snowfes.com/news/948.html"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "destination",
+      "title": "雪景色の地獄谷野猿公苑と湯田中渋温泉郷",
+      "area": "長野県下高井郡山ノ内町・地獄谷野猿公苑、湯田中温泉、渋温泉",
+      "source_url": "https://jigokudani-yaenkoen.co.jp/flow/"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "event",
+      "title": "2027小樽雪あかりの路",
+      "area": "北海道小樽市・小樽運河、旧国鉄手宮線周辺ほか",
+      "source_url": "https://otaru.gr.jp/event/yukiakari2027"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "food",
+      "title": "青森のせんべい汁",
+      "area": "青森県八戸市・南部地方の郷土料理店",
+      "source_url": "https://aomori-tourism.com/feature/detail_288.html"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "destination",
+      "title": "伊豆大島・椿咲く火山島の冬旅",
+      "area": "東京都大島町・大島公園椿園、三原山、元町港周辺",
+      "source_url": "https://www.izu-oshima.or.jp/event_list.html"
     }
   ]
 }

@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
       "slot": "upcoming_event_1",
       "category": "event",
-      "title": "2027長崎ランタンフェスティバル",
-      "area": "長崎県長崎市・新地中華街、眼鏡橋周辺ほか",
-      "date_info": "2027年2月5日（金）〜2月21日（日）",
-      "post_text": "約15,000個のランタンが長崎の街を彩る冬の風物詩。新地中華街や眼鏡橋周辺を歩けば、会場ごとに異なる色と中国文化の華やかな催しに出会えます。開催は2027年2月5日〜21日。#長崎ランタンフェスティバル #長崎旅行",
-      "source_url": "https://www.at-nagasaki.jp/lantern-festival",
-      "source_title": "長崎ランタンフェスティバル｜長崎市公式観光サイト「travel nagasaki」",
+      "title": "2027さっぽろ雪まつり",
+      "area": "北海道札幌市・大通会場、つどーむ会場、すすきの会場",
+      "date_info": "2027年2月4日（木）〜2月11日（木・祝）",
+      "post_text": "雪と氷の大迫力に出会う、札幌の冬の風物詩。大通公園を中心に、巨大雪像や氷像、雪遊びのアクティビティが街を彩ります。開催は2027年2月4日〜2月11日。夜のライトアップも必見です。#さっぽろ雪まつり #札幌旅行",
+      "source_url": "https://www.snowfes.com/news/948.html",
+      "source_title": "2027さっぽろ雪まつり（第77回）の開催概要について",
       "pexels_queries": [
-        "Nagasaki Lantern Festival lanterns Nagasaki Japan night street"
+        "Sapporo Hokkaido Japan snow festival giant snow sculpture night"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-26/upcoming_event_1_1.png"
+        "generated_media/2026-12-27/upcoming_event_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-26/upcoming_event_1_1.png"
+          "path": "generated_media/2026-12-27/upcoming_event_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-26/upcoming_event_1_1.png",
-      "generated_date": "2026-12-26"
+      "image_path": "generated_media/2026-12-27/upcoming_event_1_1.png",
+      "generated_date": "2026-12-27"
     },
     {
       "slot": "destination_1",
       "category": "destination",
-      "title": "冬の松江・城下町と宍道湖の夕景めぐり",
-      "area": "島根県松江市・松江城、堀川、宍道湖、玉造温泉",
-      "date_info": "冬季（2026年12月〜2027年2月）",
-      "post_text": "冬の松江は、雪や雨の日でも楽しめる堀川遊覧船と、澄んだ空気に映える宍道湖の夕景が魅力。松江城を歩いた後は、玉造温泉で体を温める城下町旅へ。冬ならではの松葉がにも味わえます。#松江旅行 #島根旅",
-      "source_url": "https://winter.kankou-matsue.jp/",
-      "source_title": "冬こそ、松江。｜松江観光協会公式サイト",
+      "title": "雪景色の地獄谷野猿公苑と湯田中渋温泉郷",
+      "area": "長野県下高井郡山ノ内町・地獄谷野猿公苑、湯田中温泉、渋温泉",
+      "date_info": "2026年12月〜2027年3月ごろ",
+      "post_text": "雪深い谷で、湯に浸かるニホンザルを眺める冬の長野旅。地獄谷野猿公苑から湯田中・渋温泉へ足を延ばせば、雪見の外湯めぐりも楽しめます。冬ならではの静けさと温泉のぬくもりを求めて。#長野旅行 #スノーモンキー",
+      "source_url": "https://jigokudani-yaenkoen.co.jp/flow/",
+      "source_title": "地獄谷野猿公苑公式「初めての方へ 野猿公苑の楽しみ方」",
       "pexels_queries": [
-        "Matsue Castle Lake Shinji sunset winter Shimane Japan"
+        "Jigokudani Snow Monkey Park Nagano Japan snow macaque hot spring"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-26/destination_1_1.png"
+        "generated_media/2026-12-27/destination_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-26/destination_1_1.png"
+          "path": "generated_media/2026-12-27/destination_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-26/destination_1_1.png",
-      "generated_date": "2026-12-26"
+      "image_path": "generated_media/2026-12-27/destination_1_1.png",
+      "generated_date": "2026-12-27"
     },
     {
       "slot": "upcoming_event_2",
       "category": "event",
-      "title": "第35回いぶすき菜の花マーチ",
-      "area": "鹿児島県指宿市・フラワーパークかごしま",
-      "date_info": "2027年2月6日（土）・7日（日）",
-      "post_text": "南国・指宿で一足早い春を感じるウォーキングイベント。黄色い菜の花が広がる池田湖畔や開聞岳を望むコースを歩き、冬の温泉街と南薩の風景を満喫できます。開催は2027年2月6日・7日。#いぶすき菜の花マーチ #指宿旅行",
-      "source_url": "https://visit-ibusuki.com/",
-      "source_title": "公益社団法人 指宿市観光協会 公式サイト",
+      "title": "2027小樽雪あかりの路",
+      "area": "北海道小樽市・小樽運河、旧国鉄手宮線周辺ほか",
+      "date_info": "2027年2月6日（土）〜2月13日（土）",
+      "post_text": "小樽の街が、無数のスノーキャンドルでやさしく輝く8日間。小樽運河や旧国鉄手宮線を歩けば、雪とろうそくがつくる幻想的な夜景に出会えます。開催は2027年2月6日〜2月13日。港町の冬を歩きに行きませんか。#小樽雪あかりの路 #小樽旅行",
+      "source_url": "https://otaru.gr.jp/event/yukiakari2027",
+      "source_title": "2027小樽雪あかりの路",
       "pexels_queries": [
-        "Nanohana March Ibusuki yellow rapeseed flower fields Kagoshima Japan"
+        "Otaru Snow Light Path Hokkaido Japan canal snow candles night"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-26/upcoming_event_2_1.png"
+        "generated_media/2026-12-27/upcoming_event_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-26/upcoming_event_2_1.png"
+          "path": "generated_media/2026-12-27/upcoming_event_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-26/upcoming_event_2_1.png",
-      "generated_date": "2026-12-26"
+      "image_path": "generated_media/2026-12-27/upcoming_event_2_1.png",
+      "generated_date": "2026-12-27"
     },
     {
       "slot": "local_food_1",
       "category": "food",
-      "title": "山梨のほうとう",
-      "area": "山梨県・甲府市、河口湖周辺、郡内地域など",
-      "date_info": "冬季（12月〜2月）",
-      "post_text": "幅広の麺と、かぼちゃや根菜を味噌仕立てで煮込む山梨の郷土食・ほうとう。冷えた体を芯から温める、富士山麓の冬旅にぴったりの一杯です。店ごとの具材や味噌の違いも楽しんで。#ほうとう #山梨グルメ",
-      "source_url": "https://www.yamanashi-kankou.jp/pamphlet/documents/shun_to_shun.pdf",
-      "source_title": "旬と巡る山梨｜やまなし観光推進機構",
+      "title": "青森のせんべい汁",
+      "area": "青森県八戸市・南部地方の郷土料理店",
+      "date_info": "冬に食べたい南部地方の郷土料理",
+      "post_text": "鶏だしの醤油スープに、野菜やきのこと南部せんべいを煮込む青森のせんべい汁。汁を吸ったせんべいは、もちもちとした独特の食感に変わります。寒い日に、八戸でしか出会えない郷土の一杯を。#青森グルメ #せんべい汁",
+      "source_url": "https://aomori-tourism.com/feature/detail_288.html",
+      "source_title": "青森のあったかグルメ5選",
       "pexels_queries": [
-        "Hoto noodles pumpkin miso hot pot Yamanashi Japan"
+        "Hachinohe Aomori Japan senbei jiru hot soup rice crackers"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-26/local_food_1_1.png"
+        "generated_media/2026-12-27/local_food_1_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-26/local_food_1_1.png"
+          "path": "generated_media/2026-12-27/local_food_1_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-26/local_food_1_1.png",
-      "generated_date": "2026-12-26"
+      "image_path": "generated_media/2026-12-27/local_food_1_1.png",
+      "generated_date": "2026-12-27"
     },
     {
       "slot": "destination_2",
       "category": "destination",
-      "title": "冬の宮崎・青島と日南海岸の南国旅",
-      "area": "宮崎県宮崎市・青島、鵜戸神宮、日南海岸",
-      "date_info": "冬季（2026年12月〜2027年2月）",
-      "post_text": "冬の宮崎は、青島の海景色や南国の花、日南海岸のドライブを暖かな気候の中で楽しめる季節。青島神社や鵜戸神宮を巡り、温泉と地元グルメでゆったり過ごす南国リトリートへ。#宮崎旅行 #日南海岸",
-      "source_url": "https://www.miyazaki-city.tourism.or.jp/course/course_winter",
-      "source_title": "1泊2日 冬の宮崎を満喫！｜宮崎市観光サイト",
+      "title": "伊豆大島・椿咲く火山島の冬旅",
+      "area": "東京都大島町・大島公園椿園、三原山、元町港周辺",
+      "date_info": "2027年1月31日（日）〜3月28日（日）ごろの椿シーズン",
+      "post_text": "冬の伊豆大島は、赤やピンクの椿が島を彩る季節。大島公園椿園を歩き、三原山の火山景観や海辺の風景をめぐれば、東京から船で行けるとは思えない旅情を味わえます。椿の見頃に、島の自然と温泉を楽しんで。#伊豆大島 #冬旅",
+      "source_url": "https://www.izu-oshima.or.jp/event_list.html",
+      "source_title": "一般社団法人大島観光協会 年間イベント",
       "pexels_queries": [
-        "Aoshima Island Nichinan Coast tropical winter Miyazaki Japan"
+        "Izu Oshima Tokyo Japan camellia flowers volcanic island landscape"
       ],
       "image_prompt": "",
       "image_paths": [
-        "generated_media/2026-12-26/destination_2_1.png"
+        "generated_media/2026-12-27/destination_2_1.png"
       ],
       "image_sources": [
         {
           "type": "ai",
-          "path": "generated_media/2026-12-26/destination_2_1.png"
+          "path": "generated_media/2026-12-27/destination_2_1.png"
         }
       ],
-      "image_path": "generated_media/2026-12-26/destination_2_1.png",
-      "generated_date": "2026-12-26"
+      "image_path": "generated_media/2026-12-27/destination_2_1.png",
+      "generated_date": "2026-12-27"
     }
   ]
 }
